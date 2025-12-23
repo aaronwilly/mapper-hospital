@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "6596685",
+    "dob": "1961-03-02",
+    "gender": "F",
+    "address": "3888 Oak Ave, Milton, Pa 91207",
+    "phone": "(649)982-2567",
+    "name": "Betty Johnson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-26 01:40:01",
+    "encounter_number": "26361"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "26361",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-08-31 20:22:40",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-31 20:37:40",
+    "reported_datetime": "2025-08-31 21:07:40",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.75,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "H",
+      "notes": "High"
+    }
+  ]
+}

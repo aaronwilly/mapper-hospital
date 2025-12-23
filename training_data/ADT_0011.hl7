@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301101100||ADT^A03|MSG000011|P|2.3
+EVN|A03|20250301101100
+PID|1||PAT000011||Last11^First11||19700101|M|||11 Main St^^City11^ST^80000||5550011
+PV1|1|I|WARD1^11^1|ICU||||1234^Physician11^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Asthma. Treatment provided: Rest. Condition improved and the patient was discharged.
+IN1|1|EPO|PLN00011|Blue Cross|100 Health Ln^^Denver^CO^80202|3035550011|Blue Cross Support|Blue Cross Group|20250301101100|20250301101100|PAT000011|Self|20250301101100|Active
+IN2|11|SUB000011|SubscriberLast11^SubscriberFirst11|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00011|EmployerName11
+IN3|11|CERT00011|20250301101100|20250301101100|Blue Cross Certification|Eligible|Full Coverage|EPO

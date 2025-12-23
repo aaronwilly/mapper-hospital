@@ -1,0 +1,66 @@
+{
+  "patient": {
+    "patient_id": "PAT000068",
+    "name": "First68 Last68",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "68 Main St, City68, ST 80000",
+    "phone": "5550068"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD8",
+    "referring_provider": "Dr. PHYSICIAN68 (ID: 1234)",
+    "admission_datetime": "2025-03-01 11:08:00"
+  },
+  "order": {
+    "special_note": "Patient treated for Hypertension. Treatment provided: Antibiotics. Condition improved and the patient was discharged.",
+    "order_control": "ADT Event (Discharge)",
+    "collection_datetime": "2025-03-01 11:08:00",
+    "observation_identifier": {
+      "code": "DSUM",
+      "description": "DischargeSummary"
+    }
+  },
+  "insurance_results": [
+    {
+      "plan_type": "PPO",
+      "plan_id": "PLN00068",
+      "insurance_company": "Blue Cross",
+      "insurance_address": "100 Health Ln, Denver, CO 80202",
+      "policy_effective_date": "2025-03-01 11:08:00",
+      "segment_type": "IN1"
+    },
+    {
+      "subscriber_id": "SUB000068",
+      "subscriber_name": "Subscriberfirst68 Subscriberlast68",
+      "subscriber_dob": "1970-01-01",
+      "subscriber_gender": "M",
+      "subscriber_address": "123 Employer Rd, Denver, CO 80203",
+      "employer_id": "EMP00068",
+      "employer_name": "EmployerName68",
+      "segment_type": "IN2"
+    },
+    {
+      "certification_number": "CERT00068",
+      "certification_begin_date": "2025-03-01 11:08:00",
+      "certification_end_date": "2025-03-01 11:08:00",
+      "certification_agency": "Blue Cross Certification",
+      "certification_status": "Eligible",
+      "coverage_type": "Full Coverage",
+      "plan_type": "PPO",
+      "segment_type": "IN3"
+    }
+  ],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-03-01 11:08:00",
+    "message_type": "ADT^A03",
+    "message_control_id": "MSG000068",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

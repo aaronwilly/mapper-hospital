@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054813||ORU^R01|MSG99123762|P|2.5.1
+PID|1||MR079551^^^HospitalMRN||Martin^Olivia||20251118|F||||||PH5100604368
+PV1|1|O
+ORC|RE|ORD31880162
+OBR|1|ORD31197962|ACC78893931|PET^Chest|||20251118054813|||||||||Radiologist^Reporting||||||||||20251118054813
+OBX|1|TX|RADREPORT||Findings suspicious for acute appendicitis.||||||F
+OBX|2|TX|IMPRESSION||Impression: Findings suspicious for acute appendicitis.||||||F

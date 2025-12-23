@@ -1,0 +1,29 @@
+{
+  "patient": {
+    "patient_id": "MR808001",
+    "name": "Daniel Johnson",
+    "dob": "2025-11-18",
+    "gender": "M"
+  },
+  "visit": {
+    "visit_type": "Outpatient"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "ORD54075245",
+    "lab_test_ordered": "Neck (NM)",
+    "collection_datetime": "2025-11-18 05:47:56",
+    "ordering_provider": "Dr. Reporting (ID: Radiologist)",
+    "cpt_loinc_code": "NM"
+  },
+  "lab_results": [
+    {
+      "test_name": "Radiology Report",
+      "notes": "Mild degenerative changes without acute osseous abnormality."
+    },
+    {
+      "test_name": "Impression",
+      "notes": "Impression: Mild degenerative changes without acute osseous abnormality."
+    }
+  ]
+}

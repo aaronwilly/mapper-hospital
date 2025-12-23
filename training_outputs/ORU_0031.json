@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "6569946",
+    "dob": "1998-10-14",
+    "gender": "M",
+    "address": "7223 Oak Ave, Centerville, Ne 12011",
+    "phone": "(939)347-7717",
+    "name": "Robert Thomas"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-10-06 20:01:16",
+    "encounter_number": "71537"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "71537",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-07-19 19:49:16",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-19 20:04:16",
+    "reported_datetime": "2025-07-19 20:34:16",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.0,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

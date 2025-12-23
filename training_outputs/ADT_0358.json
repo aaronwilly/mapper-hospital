@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000258",
+    "name": "First258 Last258",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "258 Main St, City258, ST 80000",
+    "phone": "5550258"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD8",
+    "referring_provider": "Dr. PHYSICIAN258 (ID: 1234)",
+    "admission_datetime": "2025-01-01 12:18:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Update)",
+    "collection_datetime": "2025-01-01 12:18:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 12:18:00",
+    "message_type": "ADT^A08",
+    "message_control_id": "MSG000258",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

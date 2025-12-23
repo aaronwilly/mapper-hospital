@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000275",
+    "name": "First275 Last275",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "275 Main St, City275, ST 80000",
+    "phone": "5550275"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD5",
+    "referring_provider": "Dr. PHYSICIAN275 (ID: 1234)",
+    "admission_datetime": "2025-01-01 12:35:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Pre-admit)",
+    "collection_datetime": "2025-01-01 12:35:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 12:35:00",
+    "message_type": "ADT^A05",
+    "message_control_id": "MSG000275",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

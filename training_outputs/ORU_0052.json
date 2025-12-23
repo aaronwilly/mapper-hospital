@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "2436363",
+    "dob": "1960-10-28",
+    "gender": "F",
+    "address": "5918 Oak Ave, Centerville, Ny 76496",
+    "phone": "(719)767-1333",
+    "name": "Linda Perez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-13 05:37:42",
+    "encounter_number": "15706"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "15706",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-07-07 22:09:15",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-07 22:24:15",
+    "reported_datetime": "2025-07-07 22:54:15",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 168.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

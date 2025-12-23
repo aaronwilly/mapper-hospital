@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "1733490",
+    "dob": "1979-08-10",
+    "gender": "F",
+    "address": "5738 4Th St, Ashland, In 48327",
+    "phone": "(332)820-7517",
+    "name": "Linda Martinez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-19 18:17:23",
+    "encounter_number": "96060"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "96060",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-09-14 04:43:32",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-14 04:58:32",
+    "reported_datetime": "2025-09-14 05:28:32",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 1.64,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

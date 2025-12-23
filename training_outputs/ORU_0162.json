@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "9919792",
+    "dob": "1973-03-21",
+    "gender": "M",
+    "address": "3114 Maple Dr, Centerville, Tn 42605",
+    "phone": "(783)840-3931",
+    "name": "Matthew Davis"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-17 02:25:27",
+    "encounter_number": "64419"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "64419",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-08-26 06:02:38",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-26 06:17:38",
+    "reported_datetime": "2025-08-26 06:47:38",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 1.08,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

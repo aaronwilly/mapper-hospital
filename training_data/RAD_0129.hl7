@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054920||ORU^R01|MSG050212129|P|2.5.1
+PID|1||MR902573^^^HospitalMRN||Smith^Grace||20251118|M||||||PH4913322191
+PV1|1|O
+ORC|RE|ORD117750129
+OBR|1|ORD810846129|ACC12639452|XR^Pelvis|||20251118054920|||||||||Radiologist^Reporting||||||||||20251118054920
+OBX|1|TX|RADREPORT||Normal study for age and technique.||||||F
+OBX|2|TX|IMPRESSION||Impression: Normal study for age and technique.||||||F

@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "4064676",
+    "dob": "1984-11-10",
+    "gender": "M",
+    "address": "1478 Pine Rd, Greenville, Mt 98946",
+    "phone": "(373)260-6329",
+    "name": "William Jones"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-10-10 20:36:56",
+    "encounter_number": "49062"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "49062",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-08-19 10:56:28",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-19 11:11:28",
+    "reported_datetime": "2025-08-19 11:41:28",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 66.82,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "L",
+      "notes": "Low"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 104.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 141.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 3.93,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

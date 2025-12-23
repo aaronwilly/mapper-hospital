@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "6788681",
+    "dob": "1964-02-10",
+    "gender": "F",
+    "address": "7908 Highland Ave, Arlington, Al 75776",
+    "phone": "(342)650-3713",
+    "name": "Betty Ramirez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-10-08 04:00:42",
+    "encounter_number": "94341"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "94341",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-09-20 09:33:26",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-20 09:48:26",
+    "reported_datetime": "2025-09-20 10:18:26",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 80.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 103.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 142.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 3.76,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

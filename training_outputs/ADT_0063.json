@@ -1,0 +1,66 @@
+{
+  "patient": {
+    "patient_id": "PAT000063",
+    "name": "First63 Last63",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "63 Main St, City63, ST 80000",
+    "phone": "5550063"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD3",
+    "referring_provider": "Dr. PHYSICIAN63 (ID: 1234)",
+    "admission_datetime": "2025-03-01 11:03:00"
+  },
+  "order": {
+    "special_note": "Patient treated for Allergy. Treatment provided: Steroids. Condition improved and the patient was discharged.",
+    "order_control": "ADT Event (Discharge)",
+    "collection_datetime": "2025-03-01 11:03:00",
+    "observation_identifier": {
+      "code": "DSUM",
+      "description": "DischargeSummary"
+    }
+  },
+  "insurance_results": [
+    {
+      "plan_type": "HMO",
+      "plan_id": "PLN00063",
+      "insurance_company": "Cigna",
+      "insurance_address": "100 Health Ln, Denver, CO 80202",
+      "policy_effective_date": "2025-03-01 11:03:00",
+      "segment_type": "IN1"
+    },
+    {
+      "subscriber_id": "SUB000063",
+      "subscriber_name": "Subscriberfirst63 Subscriberlast63",
+      "subscriber_dob": "1970-01-01",
+      "subscriber_gender": "M",
+      "subscriber_address": "123 Employer Rd, Denver, CO 80203",
+      "employer_id": "EMP00063",
+      "employer_name": "EmployerName63",
+      "segment_type": "IN2"
+    },
+    {
+      "certification_number": "CERT00063",
+      "certification_begin_date": "2025-03-01 11:03:00",
+      "certification_end_date": "2025-03-01 11:03:00",
+      "certification_agency": "Cigna Certification",
+      "certification_status": "Eligible",
+      "coverage_type": "Full Coverage",
+      "plan_type": "HMO",
+      "segment_type": "IN3"
+    }
+  ],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-03-01 11:03:00",
+    "message_type": "ADT^A03",
+    "message_control_id": "MSG000063",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

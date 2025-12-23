@@ -1,0 +1,66 @@
+{
+  "patient": {
+    "patient_id": "PAT000040",
+    "name": "First40 Last40",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "40 Main St, City40, ST 80000",
+    "phone": "5550040"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD0",
+    "referring_provider": "Dr. PHYSICIAN40 (ID: 1234)",
+    "admission_datetime": "2025-03-01 10:40:00"
+  },
+  "order": {
+    "special_note": "Patient treated for COPD. Treatment provided: Bronchodilators. Condition improved and the patient was discharged.",
+    "order_control": "ADT Event (Discharge)",
+    "collection_datetime": "2025-03-01 10:40:00",
+    "observation_identifier": {
+      "code": "DSUM",
+      "description": "DischargeSummary"
+    }
+  },
+  "insurance_results": [
+    {
+      "plan_type": "HMO",
+      "plan_id": "PLN00040",
+      "insurance_company": "Humana",
+      "insurance_address": "100 Health Ln, Denver, CO 80202",
+      "policy_effective_date": "2025-03-01 10:40:00",
+      "segment_type": "IN1"
+    },
+    {
+      "subscriber_id": "SUB000040",
+      "subscriber_name": "Subscriberfirst40 Subscriberlast40",
+      "subscriber_dob": "1970-01-01",
+      "subscriber_gender": "M",
+      "subscriber_address": "123 Employer Rd, Denver, CO 80203",
+      "employer_id": "EMP00040",
+      "employer_name": "EmployerName40",
+      "segment_type": "IN2"
+    },
+    {
+      "certification_number": "CERT00040",
+      "certification_begin_date": "2025-03-01 10:40:00",
+      "certification_end_date": "2025-03-01 10:40:00",
+      "certification_agency": "Humana Certification",
+      "certification_status": "Eligible",
+      "coverage_type": "Full Coverage",
+      "plan_type": "HMO",
+      "segment_type": "IN3"
+    }
+  ],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-03-01 10:40:00",
+    "message_type": "ADT^A03",
+    "message_control_id": "MSG000040",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

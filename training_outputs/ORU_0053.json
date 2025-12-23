@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "3937508",
+    "dob": "1937-11-21",
+    "gender": "F",
+    "address": "7622 Sunset Blvd, Clinton, Sc 33891",
+    "phone": "(338)264-8498",
+    "name": "Betty Lee"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-10-01 15:24:21",
+    "encounter_number": "15741"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "15741",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-08-06 08:14:47",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-06 08:29:47",
+    "reported_datetime": "2025-08-06 08:59:47",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 215.72,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "H",
+      "notes": "High"
+    }
+  ]
+}

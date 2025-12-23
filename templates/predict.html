@@ -1,0 +1,380 @@
+{% extends "base.html" %}
+
+{% block title %}Predict Mapping{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h2>Predict Database Mapping</h2>
+    
+    {% if error %}
+    <div class="alert alert-error">{{ error }}</div>
+    {% endif %}
+    
+    {% if success %}
+    <div class="alert alert-success">{{ success }}</div>
+    {% endif %}
+    
+    {% if available_models %}
+    <div class="alert alert-info">
+        <strong>Available Models:</strong> {{ available_models|length }} trained model(s) found
+        {% if selected_model and selected_model != 'current' %}
+        <br><strong>Currently Selected:</strong> {{ selected_model }}
+        {% endif %}
+        <div style="margin-top: 0.5rem;">
+            <a href="/prediction/models" class="btn" style="background: #95a5a6; padding: 0.25rem 0.5rem; font-size: 0.8rem;">
+                Manage Models
+            </a>
+            <button type="button" onclick="window.location.reload()" class="btn" style="background: #3498db; padding: 0.25rem 0.5rem; font-size: 0.8rem; margin-left: 0.5rem;">
+                Refresh
+            </button>
+        </div>
+    </div>
+    {% endif %}
+    
+    <form method="POST" action="/prediction/predict">
+        <div class="form-group">
+            <label for="selected_model">Select Model:</label>
+            <div style="display: flex; gap: 1rem; align-items: center;">
+                <select id="selected_model" name="selected_model" style="flex: 1;">
+                    <option value="current">Use Currently Loaded Model</option>
+                    {% for model in available_models %}
+                    <option value="{{ model.name }}" {% if selected_model == model.name %}selected{% endif %}>
+                        {{ model.name }} ({% if model.model_type == 'BERT' or model.model_type == 'bert' or 'BERT' in model.model_type %}LSTM (Legacy){% elif model.model_type == 'HL7_LSTM' %}LSTM{% else %}{{ model.model_type }}{% endif %}) - {{ model.created_at[:10] }}
+                    </option>
+                    {% endfor %}
+                </select>
+                <button type="button" onclick="loadSelectedModel()" class="btn" style="background: #3498db;">
+                    Load Model
+                </button>
+            </div>
+            {% if available_models %}
+            <small style="color: #666;">Select a trained model to use for predictions</small>
+            {% else %}
+            <small style="color: #e74c3c;">No trained models available. Please train a model first.</small>
+            {% endif %}
+        </div>
+        
+        <div class="form-group">
+            <label for="message_type">Message Type:</label>
+            <select id="message_type" name="message_type">
+                <option value="hl7">HL7 Text</option>
+                <option value="xml">XML</option>
+            </select>
+        </div>
+        
+        <div class="form-group">
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" placeholder="Paste your HL7 or XML message here...">{{ message if message else '' }}</textarea>
+            <div style="margin-top: 0.5rem;">
+                <button type="button" onclick="loadSampleMessage()" class="btn" style="background: #95a5a6; padding: 0.25rem 0.5rem; font-size: 0.8rem;">
+                    Load Sample HL7
+                </button>
+            </div>
+        </div>
+        
+        <button type="submit" class="btn">Predict Mapping</button>
+        <a href="/prediction/results" class="btn" style="background: #95a5a6; margin-left: 1rem;">View All Results</a>
+    </form>
+</div>
+
+<!-- Bulk Insert Section -->
+<div class="card" style="margin-top: 2rem;">
+    <h2>Bulk Insert to Database</h2>
+    <p style="color: #666; margin-bottom: 1rem;">Upload multiple HL7 files and insert structured data into database tables (patient, visit, lab_order, lab_result)</p>
+    
+    <form id="bulkForm" method="POST" action="/prediction/bulk_insert" enctype="multipart/form-data">
+        <div class="form-group">
+            <label for="bulk_model">Select Model for Bulk Processing:</label>
+            <div style="display: flex; gap: 1rem; align-items: center;">
+                <select id="bulk_model" name="bulk_model" style="flex: 1;" required>
+                    <option value="">Select a trained model...</option>
+                    {% for model in available_models %}
+                    <option value="{{ model.name }}">
+                        {{ model.name }} ({% if model.model_type == 'BERT' or model.model_type == 'bert' or 'BERT' in model.model_type %}LSTM (Legacy){% elif model.model_type == 'HL7_LSTM' %}LSTM{% else %}{{ model.model_type }}{% endif %}) - {{ model.created_at[:10] }}
+                    </option>
+                    {% endfor %}
+                </select>
+            </div>
+            {% if not available_models %}
+            <small style="color: #e74c3c;">No trained models available. Please train a model first.</small>
+            {% endif %}
+        </div>
+        
+        <div class="form-group">
+            <label for="hl7_files">Select HL7 Files:</label>
+            <input type="file" id="hl7_files" name="hl7_files" multiple accept=".hl7,.txt" required>
+            <small style="color: #666;">Select multiple .hl7 or .txt files to process</small>
+        </div>
+        
+        <div class="form-group">
+            <label>
+                <input type="checkbox" id="quality_check" name="quality_check" checked>
+                Only insert data with 100% completeness (recommended)
+            </label>
+            <small style="color: #666; display: block; margin-top: 0.25rem;">Uncheck to insert all data regardless of quality</small>
+        </div>
+        
+        <button type="submit" class="btn" style="background: #27ae60;" {% if not available_models %}disabled{% endif %}>
+            Process & Insert Files
+        </button>
+        
+        {% if not available_models %}
+        <small style="color: #e74c3c; margin-left: 1rem;">Please train a model first to enable bulk processing</small>
+        {% endif %}
+    </form>
+    
+    <div id="bulkProgress" style="display: none; margin-top: 1rem;">
+        <div style="background: #f8f9fa; padding: 1rem; border-radius: 4px;">
+            <h4>Processing Files...</h4>
+            <div style="background: #e9ecef; border-radius: 4px; overflow: hidden;">
+                <div id="progressBar" style="background: #3498db; height: 20px; width: 0%; transition: width 0.3s;"></div>
+            </div>
+            <div id="progressText" style="margin-top: 0.5rem; font-size: 0.9rem;">Starting...</div>
+        </div>
+    </div>
+</div>
+
+{% if predictions %}
+<div class="card">
+    <h3>Prediction Results</h3>
+    {% if selected_model and selected_model != 'current' %}
+    <p><strong>Model Used:</strong> {{ selected_model }}</p>
+    {% endif %}
+    {% if message_type %}
+    <p><strong>Message Type:</strong> 
+        <span style="padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: bold; 
+                     {% if message_type == 'ORU' %}background: #e3f2fd; color: #1976d2;
+                     {% elif message_type == 'RAD' %}background: #f3e5f5; color: #9c27b0;
+                     {% else %}background: #fff3e0; color: #f57c00;{% endif %}">
+            {{ message_type }}
+        </span>
+        {% if message_type == 'ORU' %}(Lab Report){% elif message_type == 'RAD' %}(Radiology){% elif message_type == 'ADT' %}(Event){% endif %}
+    </p>
+    {% endif %}
+    <p><strong>Confidence Score:</strong> {{ "%.2f"|format(confidence * 100) }}%</p>
+    
+    <h4 style="margin-top: 1.5rem;">Predicted Database Records:</h4>
+    <div class="code-block">
+        <pre>{{ predictions|tojson(indent=2) }}</pre>
+    </div>
+    
+    <h4 style="margin-top: 1.5rem;">Original Message:</h4>
+    <div class="code-block">
+        <pre>{{ message[:500] }}{% if message|length > 500 %}...{% endif %}</pre>
+    </div>
+</div>
+
+{% if outlier_analysis %}
+<div class="card">
+    <h3>Outlier Analysis</h3>
+    
+    {% if outlier_analysis.warnings %}
+    <div class="alert alert-warning" style="margin-bottom: 1rem;">
+        <h4>⚠️ Warnings</h4>
+        <ul style="margin: 0.5rem 0 0 1rem;">
+            {% for warning in outlier_analysis.warnings %}
+            <li>{{ warning }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+    {% endif %}
+    
+    {% if outlier_analysis.outliers %}
+    <div style="margin-bottom: 1rem;">
+        <h4>🔍 Detected Outliers ({{ outlier_analysis.outliers|length }})</h4>
+        {% for outlier in outlier_analysis.outliers %}
+        <div class="outlier-item" style="margin: 0.5rem 0; padding: 0.5rem; border-left: 4px solid 
+            {% if outlier.severity == 'high' %}#e74c3c{% elif outlier.severity == 'medium' %}#f39c12{% else %}#95a5a6{% endif %}; 
+            background: #f8f9fa;">
+            <strong>{{ outlier.type|replace('_', ' ')|title }}</strong>
+            <span style="float: right; font-size: 0.8rem; color: #666;">
+                {{ outlier.severity|upper }}
+            </span>
+            <br>
+            <small>{{ outlier.description }}</small>
+            {% if outlier.field %}
+            <br><small><strong>Field:</strong> {{ outlier.field }}</small>
+            {% endif %}
+            {% if outlier.value %}
+            <br><small><strong>Value:</strong> {{ outlier.value }}</small>
+            {% endif %}
+        </div>
+        {% endfor %}
+    </div>
+    {% endif %}
+    
+    {% if outlier_analysis.recommendations %}
+    <div style="margin-bottom: 1rem;">
+        <h4>💡 Recommendations</h4>
+        <ul style="margin: 0.5rem 0 0 1rem;">
+            {% for recommendation in outlier_analysis.recommendations %}
+            <li>{{ recommendation }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+    {% endif %}
+    
+    <div style="margin-top: 1rem;">
+        <h4>📊 Field Analysis</h4>
+        
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 0.5rem;">
+            <div>
+                <h5>Completeness Scores</h5>
+                {% for section, data in outlier_analysis.field_analysis.completeness.items() %}
+                <div style="margin: 0.25rem 0;">
+                    <strong>{{ section|title }}:</strong> 
+                    <span style="color: {% if data.completeness_score >= 0.8 %}#27ae60{% elif data.completeness_score >= 0.5 %}#f39c12{% else %}#e74c3c{% endif %};">
+                        {{ "%.1f"|format(data.completeness_score * 100) }}%
+                    </span>
+                    {% if data.required_fields_present is defined %}
+                    ({{ data.required_fields_present }}/{{ data.required_fields_total }} fields)
+                    {% endif %}
+                </div>
+                {% endfor %}
+            </div>
+            
+            <div>
+                <h5>Quality Metrics</h5>
+                <div style="margin: 0.25rem 0;">
+                    <strong>Confidence:</strong> 
+                    <span style="color: {% if outlier_analysis.quality_metrics.confidence.is_high_confidence %}#27ae60{% elif outlier_analysis.quality_metrics.confidence.is_low_confidence %}#e74c3c{% else %}#f39c12{% endif %};">
+                        {{ "%.1f"|format(outlier_analysis.quality_metrics.confidence.current_confidence * 100) }}%
+                    </span>
+                </div>
+                {% if outlier_analysis.quality_metrics.confidence.historical_comparison %}
+                <div style="margin: 0.25rem 0;">
+                    <strong>vs Historical Average:</strong> 
+                    <span style="color: {% if outlier_analysis.quality_metrics.confidence.historical_comparison.is_above_average %}#27ae60{% elif outlier_analysis.quality_metrics.confidence.historical_comparison.is_below_average %}#e74c3c{% else %}#95a5a6{% endif %};">
+                        {{ "+" if outlier_analysis.quality_metrics.confidence.historical_comparison.confidence_vs_mean > 0 else "" }}{{ "%.1f"|format(outlier_analysis.quality_metrics.confidence.historical_comparison.confidence_vs_mean * 100) }}%
+                    </span>
+                </div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+    
+    <div style="margin-top: 1rem; font-size: 0.8rem; color: #666;">
+        Analysis performed at: {{ outlier_analysis.timestamp[:19] }}
+    </div>
+</div>
+{% endif %}
+{% endif %}
+
+<script>
+function loadSelectedModel() {
+    const selectedModel = document.getElementById('selected_model').value;
+    if (selectedModel === 'current') {
+        alert('Using currently loaded model');
+        return;
+    }
+    
+    // Show loading state
+    const loadBtn = event.target;
+    const originalText = loadBtn.textContent;
+    loadBtn.textContent = 'Loading...';
+    loadBtn.disabled = true;
+    
+    // Submit form to load the model
+    const form = document.querySelector('form');
+    const formData = new FormData(form);
+    formData.set('load_model_only', 'true');
+    
+    fetch('/prediction/predict', {
+        method: 'POST',
+        body: formData
+    })
+    .then(response => response.text())
+    .then(html => {
+        // Reload the page to show updated state
+        window.location.reload();
+    })
+    .catch(error => {
+        console.error('Error loading model:', error);
+        alert('Error loading model: ' + error.message);
+        loadBtn.textContent = originalText;
+        loadBtn.disabled = false;
+    });
+}
+
+function loadSampleMessage() {
+    const sampleMessage = `MSH|^~\\&|SendingApp|SendingFac|ReceivingApp|ReceivingFac|20120411070545||ORU^R01|59689|P|2.3
+PID|1|12345|12345^^^MIE&1.2.840.114398.1.100&ISO^MR||MOUSE^MINNIE^S||19240101|F|||123 MOUSEHOLE LN^^FORT WAYNE^IN^46808|||||||||||||||||||
+PV1|1|O|||||71^DUCK^DONALD||||||||||||12376|||||||||||||||||||||||||20120410160227||||||
+ORC|RE||12376|||||||100^DUCK^DASIY||71^DUCK^DONALD|^^^||20120411070545|||||
+OBR|1||12376|cbc^CBC|R||20120410160227|||22^GOOF^GOOFY|||Fasting: No|201204101625||71^DUCK^DONALD||||||201204101630|||F||^^^^^R|||||||||||||||||85025|
+OBX|1|NM|wbc^Wbc^Local^6690-2^Wbc^LN||7.0|/nl|3.8-11.0||||F|||20120410160227|lab|12^XYZ LAB|
+OBX|2|NM|neutros^Neutros^Local^770-8^Neutros^LN||68|%|40-82||||F|||20120410160227|lab|12^XYZ LAB|
+OBX|3|NM|lymphs^Lymphs^Local^736-9^Lymphs^LN||20|%|11-47||||F|||20120410160227|lab|12^XYZ LAB|`;
+    
+    document.getElementById('message').value = sampleMessage;
+}
+
+// Bulk processing functionality
+document.getElementById('bulkForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    const formData = new FormData(this);
+    const files = document.getElementById('hl7_files').files;
+    
+    if (files.length === 0) {
+        alert('Please select at least one file to process.');
+        return;
+    }
+    
+    // Show progress
+    document.getElementById('bulkProgress').style.display = 'block';
+    updateProgress(0, `Starting processing of ${files.length} files...`);
+    
+    // Disable form
+    const submitBtn = this.querySelector('button[type="submit"]');
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Processing...';
+    
+    // Process files
+    processBulkFiles(formData);
+});
+
+function updateProgress(percent, text) {
+    document.getElementById('progressBar').style.width = percent + '%';
+    document.getElementById('progressText').textContent = text;
+}
+
+function processBulkFiles(formData) {
+    fetch('/prediction/bulk_insert', {
+        method: 'POST',
+        body: formData
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.success) {
+            updateProgress(100, `Completed! Processed ${data.processed_files} files, inserted ${data.inserted_records} records.`);
+            
+            // Show success message
+            setTimeout(() => {
+                alert(`Bulk processing completed!\n\nProcessed: ${data.processed_files} files\nInserted: ${data.inserted_records} records\nSkipped: ${data.skipped_files} files (quality issues)\nErrors: ${data.error_files} files`);
+                
+                // Reset form
+                document.getElementById('bulkForm').reset();
+                document.getElementById('bulkProgress').style.display = 'none';
+                const submitBtn = document.querySelector('#bulkForm button[type="submit"]');
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Process & Insert Files';
+            }, 1000);
+        } else {
+            throw new Error(data.error || 'Unknown error occurred');
+        }
+    })
+    .catch(error => {
+        console.error('Bulk processing error:', error);
+        updateProgress(0, 'Error occurred during processing');
+        alert('Error during bulk processing: ' + error.message);
+        
+        // Reset form
+        document.getElementById('bulkProgress').style.display = 'none';
+        const submitBtn = document.querySelector('#bulkForm button[type="submit"]');
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Process & Insert Files';
+    });
+}
+</script>
+{% endblock %}

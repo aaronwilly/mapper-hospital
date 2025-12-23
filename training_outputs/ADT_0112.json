@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000012",
+    "name": "First12 Last12",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "12 Main St, City12, ST 80000",
+    "phone": "5550012"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD2",
+    "referring_provider": "Dr. PHYSICIAN12 (ID: 1234)",
+    "admission_datetime": "2025-01-01 08:12:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Update)",
+    "collection_datetime": "2025-01-01 08:12:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 08:12:00",
+    "message_type": "ADT^A08",
+    "message_control_id": "MSG000012",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

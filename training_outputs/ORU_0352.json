@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "9677962",
+    "dob": "1981-01-12",
+    "gender": "M",
+    "address": "1663 Oak Ave, Clinton, Il 16747",
+    "phone": "(815)753-6421",
+    "name": "Robert Sanchez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-10-03 12:11:26",
+    "encounter_number": "42949"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "42949",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-09-04 20:01:22",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-04 20:16:22",
+    "reported_datetime": "2025-09-04 20:46:22",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 99.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 100.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 135.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 4.93,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

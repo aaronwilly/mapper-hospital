@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "3163157",
+    "dob": "1981-10-20",
+    "gender": "M",
+    "address": "754 4Th St, Springfield, Wy 34928",
+    "phone": "(958)607-9110",
+    "name": "Charles Rodriguez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-23 04:03:00",
+    "encounter_number": "19828"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "19828",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-07-31 08:32:13",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-31 08:47:13",
+    "reported_datetime": "2025-07-31 09:17:13",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.01,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

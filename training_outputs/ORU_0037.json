@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "7162857",
+    "dob": "1958-12-10",
+    "gender": "F",
+    "address": "5886 Main St, Georgetown, Ky 34878",
+    "phone": "(325)665-2501",
+    "name": "Patricia Perez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-10-03 23:22:54",
+    "encounter_number": "93819"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "93819",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-09-09 18:09:38",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-09 18:24:38",
+    "reported_datetime": "2025-09-09 18:54:38",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 141.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

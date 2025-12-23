@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "9902483",
+    "dob": "1982-09-19",
+    "gender": "M",
+    "address": "4082 Elm St, Clinton, Ri 99939",
+    "phone": "(874)686-9436",
+    "name": "Charles Brown"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-19 15:54:10",
+    "encounter_number": "10410"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "10410",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-06-21 21:04:46",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-21 21:19:46",
+    "reported_datetime": "2025-06-21 21:49:46",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 124.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

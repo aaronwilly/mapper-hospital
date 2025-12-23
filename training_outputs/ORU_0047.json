@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "7485471",
+    "dob": "1982-04-19",
+    "gender": "F",
+    "address": "4138 Sunset Blvd, Clayton, Tn 88997",
+    "phone": "(353)541-2335",
+    "name": "Patricia Moore"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-19 17:35:46",
+    "encounter_number": "55851"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "55851",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-07-26 19:39:39",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-26 19:54:39",
+    "reported_datetime": "2025-07-26 20:24:39",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 80.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 106.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 145.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 3.65,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

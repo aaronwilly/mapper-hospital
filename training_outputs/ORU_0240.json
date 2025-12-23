@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4203013",
+    "dob": "2000-01-24",
+    "gender": "M",
+    "address": "4940 Hillcrest Rd, Clinton, Fl 72126",
+    "phone": "(632)222-2908",
+    "name": "Richard Clark"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-12 17:11:45",
+    "encounter_number": "68361"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "68361",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-07-28 13:54:42",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-28 14:09:42",
+    "reported_datetime": "2025-07-28 14:39:42",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 3.82,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "L",
+      "notes": "Low"
+    }
+  ]
+}

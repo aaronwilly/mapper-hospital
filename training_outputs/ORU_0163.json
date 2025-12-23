@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "6287423",
+    "dob": "1958-06-09",
+    "gender": "F",
+    "address": "5329 Riverview Dr, Madison, Mt 93000",
+    "phone": "(640)943-6299",
+    "name": "Helen Lopez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-10-03 02:14:31",
+    "encounter_number": "81516"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "81516",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-08-25 06:16:26",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-25 06:31:26",
+    "reported_datetime": "2025-08-25 07:01:26",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 72.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

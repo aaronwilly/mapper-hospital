@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "8113803",
+    "dob": "1989-08-25",
+    "gender": "M",
+    "address": "4571 Main St, Georgetown, La 61088",
+    "phone": "(734)631-8807",
+    "name": "Thomas Walker"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-30 17:47:22",
+    "encounter_number": "49320"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "49320",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-07-17 11:24:01",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-17 11:39:01",
+    "reported_datetime": "2025-07-17 12:09:01",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 0.14,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "L",
+      "notes": "Low"
+    }
+  ]
+}

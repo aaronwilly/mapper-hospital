@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301101700||ADT^A03|MSG000017|P|2.3
+EVN|A03|20250301101700
+PID|1||PAT000017||Last17^First17||19700101|M|||17 Main St^^City17^ST^80000||5550017
+PV1|1|I|WARD7^17^2|ICU||||1234^Physician17^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Asthma. Treatment provided: Insulin. Condition improved and the patient was discharged.
+IN1|1|PPO|PLN00017|Blue Cross|100 Health Ln^^Denver^CO^80202|3035550017|Blue Cross Support|Blue Cross Group|20250301101700|20250301101700|PAT000017|Self|20250301101700|Active
+IN2|17|SUB000017|SubscriberLast17^SubscriberFirst17|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00017|EmployerName17
+IN3|17|CERT00017|20250301101700|20250301101700|Blue Cross Certification|Eligible|Full Coverage|PPO

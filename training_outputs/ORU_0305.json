@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "6396217",
+    "dob": "1988-10-08",
+    "gender": "M",
+    "address": "4684 2Nd St, Greenville, Pa 23207",
+    "phone": "(641)389-5133",
+    "name": "John Johnson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-29 10:34:28",
+    "encounter_number": "49892"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "49892",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-07-04 18:00:04",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-04 18:15:04",
+    "reported_datetime": "2025-07-04 18:45:04",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 2.81,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000433",
+    "name": "First433 Last433",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "433 Main St, City433, ST 80000",
+    "phone": "5550433"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD3",
+    "referring_provider": "Dr. PHYSICIAN433 (ID: 1234)",
+    "admission_datetime": "2025-01-01 15:13:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Admit)",
+    "collection_datetime": "2025-01-01 15:13:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 15:13:00",
+    "message_type": "ADT^A01",
+    "message_control_id": "MSG000433",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

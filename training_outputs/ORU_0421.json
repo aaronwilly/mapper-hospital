@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "9175606",
+    "dob": "1939-09-29",
+    "gender": "F",
+    "address": "4779 Maple Dr, Centerville, Ct 21609",
+    "phone": "(949)817-6940",
+    "name": "Dorothy Garcia"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-13 04:44:24",
+    "encounter_number": "66685"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "66685",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-06-22 12:32:37",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-22 12:47:37",
+    "reported_datetime": "2025-06-22 13:17:37",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 13.81,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 4.5,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 156.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 9.64,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

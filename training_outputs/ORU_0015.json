@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "4940441",
+    "dob": "1947-06-06",
+    "gender": "M",
+    "address": "5095 Maple Dr, Milton, Ia 29313",
+    "phone": "(225)247-5011",
+    "name": "Mark Walker"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-21 20:05:38",
+    "encounter_number": "69692"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "69692",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-07-11 08:45:55",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-11 09:00:55",
+    "reported_datetime": "2025-07-11 09:30:55",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 92.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 107.27,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "H",
+      "notes": "High"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 141.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 4.79,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

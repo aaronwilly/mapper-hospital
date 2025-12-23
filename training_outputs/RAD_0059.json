@@ -1,0 +1,29 @@
+{
+  "patient": {
+    "patient_id": "MR028484",
+    "name": "David Williams",
+    "dob": "2025-11-18",
+    "gender": "M"
+  },
+  "visit": {
+    "visit_type": "Outpatient"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "ORD93834259",
+    "lab_test_ordered": "Chest (MR)",
+    "collection_datetime": "2025-11-18 05:48:10",
+    "ordering_provider": "Dr. Reporting (ID: Radiologist)",
+    "cpt_loinc_code": "MR"
+  },
+  "lab_results": [
+    {
+      "test_name": "Radiology Report",
+      "notes": "Moderate cardiomegaly; recommend clinical correlation."
+    },
+    {
+      "test_name": "Impression",
+      "notes": "Impression: Moderate cardiomegaly; recommend clinical correlation."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "5302415",
+    "dob": "1940-09-28",
+    "gender": "F",
+    "address": "7859 Maple Dr, Franklin, Ny 45537",
+    "phone": "(775)912-5450",
+    "name": "Helen Anderson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-10-07 00:19:45",
+    "encounter_number": "86917"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "86917",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-09-11 23:31:07",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-11 23:46:07",
+    "reported_datetime": "2025-09-12 00:16:07",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 3.34,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

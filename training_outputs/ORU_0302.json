@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "5779824",
+    "dob": "2004-03-05",
+    "gender": "M",
+    "address": "2200 Park Ave, Georgetown, Wa 53412",
+    "phone": "(232)364-4260",
+    "name": "James Miller"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-10 13:04:05",
+    "encounter_number": "25570"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "25570",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-06-30 18:06:20",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-30 18:21:20",
+    "reported_datetime": "2025-06-30 18:51:20",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.53,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

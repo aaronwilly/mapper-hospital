@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "2655084",
+    "dob": "1966-10-08",
+    "gender": "M",
+    "address": "3052 Highland Ave, Franklin, Va 51983",
+    "phone": "(274)931-4335",
+    "name": "Paul Miller"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-10-04 01:57:02",
+    "encounter_number": "93941"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "93941",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-09-14 18:30:36",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-14 18:45:36",
+    "reported_datetime": "2025-09-14 19:15:36",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.46,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

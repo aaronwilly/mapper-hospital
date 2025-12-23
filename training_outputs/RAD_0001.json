@@ -1,0 +1,29 @@
+{
+  "patient": {
+    "patient_id": "MR500265",
+    "name": "Grace Williams",
+    "dob": "2025-11-18",
+    "gender": "F"
+  },
+  "visit": {
+    "visit_type": "Outpatient"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "ORD0086871",
+    "lab_test_ordered": "Head (NM)",
+    "collection_datetime": "2025-11-18 05:47:12",
+    "ordering_provider": "Dr. Reporting (ID: Radiologist)",
+    "cpt_loinc_code": "NM"
+  },
+  "lab_results": [
+    {
+      "test_name": "Radiology Report",
+      "notes": "Right lower lobe consolidation consistent with pneumonia."
+    },
+    {
+      "test_name": "Impression",
+      "notes": "Impression: Right lower lobe consolidation consistent with pneumonia."
+    }
+  ]
+}

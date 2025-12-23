@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "5530705",
+    "dob": "1991-09-25",
+    "gender": "M",
+    "address": "1867 Hillcrest Rd, Clinton, Me 25917",
+    "phone": "(712)984-9758",
+    "name": "James Harris"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-24 18:18:00",
+    "encounter_number": "73077"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "73077",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-08-26 19:23:41",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-26 19:38:41",
+    "reported_datetime": "2025-08-26 20:08:41",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 15.0,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 4.04,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 194.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 5.14,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054840||ORU^R01|MSG83388589|P|2.5.1
+PID|1||MR175371^^^HospitalMRN||Taylor^David||20251118|F||||||PH4553619646
+PV1|1|O
+ORC|RE|ORD02536289
+OBR|1|ORD82115289|ACC24634273|NM^Abdomen|||20251118054840|||||||||Radiologist^Reporting||||||||||20251118054840
+OBX|1|TX|RADREPORT||No acute cardiopulmonary disease identified.||||||F
+OBX|2|TX|IMPRESSION||Impression: No acute cardiopulmonary disease identified.||||||C

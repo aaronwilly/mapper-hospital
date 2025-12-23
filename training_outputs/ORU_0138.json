@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "5882155",
+    "dob": "1995-10-11",
+    "gender": "F",
+    "address": "7623 3Rd St, Centerville, Co 62007",
+    "phone": "(572)714-1173",
+    "name": "Maria Davis"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-10-03 00:23:21",
+    "encounter_number": "99674"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "99674",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-09-20 16:13:23",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-20 16:28:23",
+    "reported_datetime": "2025-09-20 16:58:23",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.77,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

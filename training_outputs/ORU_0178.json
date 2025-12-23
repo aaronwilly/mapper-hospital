@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "2983186",
+    "dob": "2005-08-21",
+    "gender": "F",
+    "address": "7626 5Th Ave, Milton, Dc 37175",
+    "phone": "(830)624-7783",
+    "name": "Barbara Smith"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-30 10:00:54",
+    "encounter_number": "83454"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "83454",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-07-14 12:29:30",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-14 12:44:30",
+    "reported_datetime": "2025-07-14 13:14:30",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 87.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 96.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 140.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 4.66,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

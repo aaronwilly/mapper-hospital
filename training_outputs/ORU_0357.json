@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "8232405",
+    "dob": "1960-01-07",
+    "gender": "F",
+    "address": "866 5Th Ave, Greenville, Az 80981",
+    "phone": "(981)556-1425",
+    "name": "Linda Perez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-16 10:30:15",
+    "encounter_number": "44410"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "44410",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-07-10 00:06:58",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-10 00:21:58",
+    "reported_datetime": "2025-07-10 00:51:58",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 141.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

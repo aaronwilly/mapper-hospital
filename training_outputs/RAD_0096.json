@@ -1,0 +1,29 @@
+{
+  "patient": {
+    "patient_id": "MR634650",
+    "name": "Mary Martin",
+    "dob": "2025-11-18",
+    "gender": "M"
+  },
+  "visit": {
+    "visit_type": "Outpatient"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "ORD94378296",
+    "lab_test_ordered": "Extremity (CT)",
+    "collection_datetime": "2025-11-18 05:48:47",
+    "ordering_provider": "Dr. Reporting (ID: Radiologist)",
+    "cpt_loinc_code": "CT"
+  },
+  "lab_results": [
+    {
+      "test_name": "Radiology Report",
+      "notes": "No acute cardiopulmonary disease identified."
+    },
+    {
+      "test_name": "Impression",
+      "notes": "Impression: No acute cardiopulmonary disease identified."
+    }
+  ]
+}

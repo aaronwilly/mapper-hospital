@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "9563838",
+    "dob": "1964-01-20",
+    "gender": "F",
+    "address": "7332 Highland Ave, Riverton, Mo 90434",
+    "phone": "(493)674-3373",
+    "name": "Jennifer Hernandez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-20 10:27:41",
+    "encounter_number": "65288"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "65288",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-06-24 20:08:52",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-24 20:23:52",
+    "reported_datetime": "2025-06-24 20:53:52",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.51,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

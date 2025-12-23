@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "6167511",
+    "dob": "1951-02-18",
+    "gender": "F",
+    "address": "2608 Elm St, Ashland, Ma 99660",
+    "phone": "(833)639-2996",
+    "name": "Susan Smith"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-10-06 03:27:43",
+    "encounter_number": "46948"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "46948",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-07-30 05:30:18",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-30 05:45:18",
+    "reported_datetime": "2025-07-30 06:15:18",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 63.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

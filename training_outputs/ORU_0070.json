@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "1759836",
+    "dob": "1969-10-11",
+    "gender": "M",
+    "address": "5654 Sunset Blvd, Riverton, Ny 17897",
+    "phone": "(270)683-1519",
+    "name": "Charles Williams"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-27 16:11:33",
+    "encounter_number": "27750"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "27750",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-06-18 08:49:11",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-18 09:04:11",
+    "reported_datetime": "2025-06-18 09:34:11",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 227.49,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "H",
+      "notes": "High"
+    }
+  ]
+}

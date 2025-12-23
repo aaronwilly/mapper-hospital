@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "4654790",
+    "dob": "1971-02-17",
+    "gender": "F",
+    "address": "969 4Th St, Riverton, Ky 89996",
+    "phone": "(764)521-2049",
+    "name": "Susan Lee"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-10-05 13:21:06",
+    "encounter_number": "46194"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "46194",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-07-22 16:23:32",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-22 16:38:32",
+    "reported_datetime": "2025-07-22 17:08:32",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 90.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 107.36,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "H",
+      "notes": "High"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 135.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 3.86,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "7331646",
+    "dob": "1938-12-20",
+    "gender": "M",
+    "address": "3315 Highland Ave, Franklin, Mn 41265",
+    "phone": "(404)293-1262",
+    "name": "John Harris"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-10-10 22:12:55",
+    "encounter_number": "54186"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "54186",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-06-20 19:13:42",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-06-20 19:28:42",
+    "reported_datetime": "2025-06-20 19:58:42",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 102.82,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "H",
+      "notes": "High"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 106.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 138.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 4.13,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

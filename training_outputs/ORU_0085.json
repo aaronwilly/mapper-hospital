@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "8153291",
+    "dob": "1966-05-03",
+    "gender": "M",
+    "address": "3808 Hillcrest Rd, Georgetown, Sc 34176",
+    "phone": "(390)855-8080",
+    "name": "David Moore"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-10-10 00:23:11",
+    "encounter_number": "35863"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "35863",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-10-10 14:55:30",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-10-10 15:10:30",
+    "reported_datetime": "2025-10-10 15:40:30",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.28,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

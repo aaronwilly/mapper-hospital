@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301113000||ADT^A03|MSG000090|P|2.3
+EVN|A03|20250301113000
+PID|1||PAT000090||Last90^First90||19700101|M|||90 Main St^^City90^ST^80000||5550090
+PV1|1|I|WARD0^0^0|ICU||||1234^Physician90^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Flu. Treatment provided: Bronchodilators. Condition improved and the patient was discharged.
+IN1|1|EPO|PLN00090|Cigna|100 Health Ln^^Denver^CO^80202|3035550090|Cigna Support|Cigna Group|20250301113000|20250301113000|PAT000090|Self|20250301113000|Active
+IN2|90|SUB000090|SubscriberLast90^SubscriberFirst90|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00090|EmployerName90
+IN3|90|CERT00090|20250301113000|20250301113000|Cigna Certification|Eligible|Full Coverage|EPO

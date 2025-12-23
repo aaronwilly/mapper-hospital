@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000396",
+    "name": "First396 Last396",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "396 Main St, City396, ST 80000",
+    "phone": "5550396"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD6",
+    "referring_provider": "Dr. PHYSICIAN396 (ID: 1234)",
+    "admission_datetime": "2025-01-01 14:36:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Update)",
+    "collection_datetime": "2025-01-01 14:36:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 14:36:00",
+    "message_type": "ADT^A08",
+    "message_control_id": "MSG000396",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

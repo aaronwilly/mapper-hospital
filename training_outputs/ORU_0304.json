@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "3452982",
+    "dob": "1969-07-17",
+    "gender": "M",
+    "address": "299 4Th St, Franklin, Co 16678",
+    "phone": "(589)617-9601",
+    "name": "William Miller"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-17 23:41:14",
+    "encounter_number": "40333"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "40333",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-10-03 04:10:55",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-10-03 04:25:55",
+    "reported_datetime": "2025-10-03 04:55:55",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.43,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

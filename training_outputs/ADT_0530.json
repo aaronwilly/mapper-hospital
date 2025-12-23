@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000430",
+    "name": "First430 Last430",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "430 Main St, City430, ST 80000",
+    "phone": "5550430"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD0",
+    "referring_provider": "Dr. PHYSICIAN430 (ID: 1234)",
+    "admission_datetime": "2025-01-01 15:10:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Register)",
+    "collection_datetime": "2025-01-01 15:10:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 15:10:00",
+    "message_type": "ADT^A04",
+    "message_control_id": "MSG000430",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

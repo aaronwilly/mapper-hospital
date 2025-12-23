@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "5620682",
+    "dob": "1971-08-21",
+    "gender": "F",
+    "address": "2366 4Th St, Arlington, Tx 62654",
+    "phone": "(239)605-6431",
+    "name": "Mary Garcia"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-10-03 20:57:03",
+    "encounter_number": "72287"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "72287",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-06-28 11:42:41",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-28 11:57:41",
+    "reported_datetime": "2025-06-28 12:27:41",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 175.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

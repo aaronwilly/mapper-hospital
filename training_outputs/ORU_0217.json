@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "7060776",
+    "dob": "1944-07-25",
+    "gender": "M",
+    "address": "4733 3Rd St, Oakland, Az 20780",
+    "phone": "(535)705-2895",
+    "name": "Joseph Harris"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-10-01 06:06:31",
+    "encounter_number": "88694"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "88694",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-08-01 07:55:00",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-01 08:10:00",
+    "reported_datetime": "2025-08-01 08:40:00",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 98.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 103.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 140.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 5.1,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

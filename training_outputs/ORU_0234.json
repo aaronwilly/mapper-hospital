@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "6981414",
+    "dob": "1944-03-06",
+    "gender": "F",
+    "address": "9199 2Nd St, Clinton, Nj 24744",
+    "phone": "(937)351-3025",
+    "name": "Mary Anderson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-10-08 15:19:40",
+    "encounter_number": "47239"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "47239",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-07-30 01:25:18",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-30 01:40:18",
+    "reported_datetime": "2025-07-30 02:10:18",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 146.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

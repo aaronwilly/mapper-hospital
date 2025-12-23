@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "7135319",
+    "dob": "1995-02-08",
+    "gender": "M",
+    "address": "3933 Riverview Dr, Clinton, Ia 62990",
+    "phone": "(242)566-1960",
+    "name": "David Davis"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-15 01:13:22",
+    "encounter_number": "22947"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "22947",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-06-16 03:32:44",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-16 03:47:44",
+    "reported_datetime": "2025-06-16 04:17:44",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 164.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

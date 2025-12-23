@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "2045647",
+    "dob": "1979-08-07",
+    "gender": "F",
+    "address": "1607 Riverview Dr, Centerville, Ky 35451",
+    "phone": "(870)828-1273",
+    "name": "Lisa Thompson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-14 11:13:22",
+    "encounter_number": "32179"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "32179",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-06-12 08:03:59",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-06-12 08:18:59",
+    "reported_datetime": "2025-06-12 08:48:59",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 18.05,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "H",
+      "notes": "High"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 4.17,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 291.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 8.82,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

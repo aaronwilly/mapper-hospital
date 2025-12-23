@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301111600||ADT^A03|MSG000076|P|2.3
+EVN|A03|20250301111600
+PID|1||PAT000076||Last76^First76||19700101|M|||76 Main St^^City76^ST^80000||5550076
+PV1|1|I|WARD6^16^1|ICU||||1234^Physician76^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Pneumonia. Treatment provided: Physical Therapy. Condition improved and the patient was discharged.
+IN1|1|PPO|PLN00076|United Health|100 Health Ln^^Denver^CO^80202|3035550076|United Health Support|United Health Group|20250301111600|20250301111600|PAT000076|Self|20250301111600|Active
+IN2|76|SUB000076|SubscriberLast76^SubscriberFirst76|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00076|EmployerName76
+IN3|76|CERT00076|20250301111600|20250301111600|United Health Certification|Eligible|Full Coverage|PPO

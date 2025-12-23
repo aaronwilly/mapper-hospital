@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "7082121",
+    "dob": "1999-03-11",
+    "gender": "F",
+    "address": "8765 4Th St, Madison, Fl 11690",
+    "phone": "(340)730-5610",
+    "name": "Lisa Thompson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-16 05:05:27",
+    "encounter_number": "64000"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "64000",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-09-21 04:25:04",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-21 04:40:04",
+    "reported_datetime": "2025-09-21 05:10:04",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 99.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 107.42,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "H",
+      "notes": "High"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 139.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 3.72,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

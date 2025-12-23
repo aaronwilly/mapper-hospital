@@ -1,0 +1,29 @@
+{
+  "patient": {
+    "patient_id": "MR689546",
+    "name": "Daniel Brown",
+    "dob": "2025-11-18",
+    "gender": "M"
+  },
+  "visit": {
+    "visit_type": "Outpatient"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "ORD243870119",
+    "lab_test_ordered": "Head (PET)",
+    "collection_datetime": "2025-11-18 05:49:10",
+    "ordering_provider": "Dr. Reporting (ID: Radiologist)",
+    "cpt_loinc_code": "PET"
+  },
+  "lab_results": [
+    {
+      "test_name": "Radiology Report",
+      "notes": "No acute cardiopulmonary disease identified."
+    },
+    {
+      "test_name": "Impression",
+      "notes": "Impression: No acute cardiopulmonary disease identified."
+    }
+  ]
+}

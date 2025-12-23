@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "1406730",
+    "dob": "1951-05-08",
+    "gender": "M",
+    "address": "1586 Maple Dr, Springfield, De 10686",
+    "phone": "(568)617-9955",
+    "name": "James Jackson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-30 15:59:55",
+    "encounter_number": "99438"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "99438",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-09-16 15:11:29",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-16 15:26:29",
+    "reported_datetime": "2025-09-16 15:56:29",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.44,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

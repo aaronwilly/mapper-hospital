@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "3046668",
+    "dob": "1972-06-04",
+    "gender": "M",
+    "address": "6130 4Th St, Dayton, Ct 52406",
+    "phone": "(357)229-2328",
+    "name": "William Perez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-14 05:16:28",
+    "encounter_number": "69513"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "69513",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-08-29 21:08:56",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-29 21:23:56",
+    "reported_datetime": "2025-08-29 21:53:56",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 16.02,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.91,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 258.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 9.61,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

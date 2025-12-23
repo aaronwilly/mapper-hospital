@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "8972995",
+    "dob": "1943-03-11",
+    "gender": "F",
+    "address": "9933 Pine Rd, Milton, De 76160",
+    "phone": "(851)671-8371",
+    "name": "Karen Gonzalez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-26 17:19:16",
+    "encounter_number": "52626"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "52626",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-08-22 14:16:07",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-22 14:31:07",
+    "reported_datetime": "2025-08-22 15:01:07",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.42,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

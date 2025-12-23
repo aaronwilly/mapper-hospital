@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054910||ORU^R01|MSG673021119|P|2.5.1
+PID|1||MR689546^^^HospitalMRN||Brown^Daniel||20251118|M||||||PH2176941606
+PV1|1|O
+ORC|RE|ORD243870119
+OBR|1|ORD316373119|ACC91741875|PET^Head|||20251118054910|||||||||Radiologist^Reporting||||||||||20251118054910
+OBX|1|TX|RADREPORT||No acute cardiopulmonary disease identified.||||||F
+OBX|2|TX|IMPRESSION||Impression: No acute cardiopulmonary disease identified.||||||F

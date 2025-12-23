@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "5352365",
+    "dob": "1975-02-13",
+    "gender": "M",
+    "address": "8342 Sunset Blvd, Clayton, Nv 63194",
+    "phone": "(688)833-3791",
+    "name": "Charles Smith"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-20 17:04:12",
+    "encounter_number": "86957"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "86957",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-08-23 05:04:41",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-23 05:19:41",
+    "reported_datetime": "2025-08-23 05:49:41",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 97.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

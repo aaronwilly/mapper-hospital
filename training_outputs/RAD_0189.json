@@ -1,0 +1,29 @@
+{
+  "patient": {
+    "patient_id": "MR389606",
+    "name": "Mary Davis",
+    "dob": "2025-11-18",
+    "gender": "F"
+  },
+  "visit": {
+    "visit_type": "Outpatient"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "ORD802505189",
+    "lab_test_ordered": "Chest (XR)",
+    "collection_datetime": "2025-11-18 05:50:20",
+    "ordering_provider": "Dr. Reporting (ID: Radiologist)",
+    "cpt_loinc_code": "XR"
+  },
+  "lab_results": [
+    {
+      "test_name": "Radiology Report",
+      "notes": "No acute fracture identified."
+    },
+    {
+      "test_name": "Impression",
+      "notes": "Impression: No acute fracture identified."
+    }
+  ]
+}

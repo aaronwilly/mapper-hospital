@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054929||ORU^R01|MSG441226138|P|2.5.1
+PID|1||MR560489^^^HospitalMRN||Lopez^Sara||20251118|F||||||PH6777200329
+PV1|1|O
+ORC|RE|ORD999570138
+OBR|1|ORD598135138|ACC63339552|XR^Spine|||20251118054929|||||||||Radiologist^Reporting||||||||||20251118054929
+OBX|1|TX|RADREPORT||Normal study for age and technique.||||||F
+OBX|2|TX|IMPRESSION||Impression: Normal study for age and technique.||||||C

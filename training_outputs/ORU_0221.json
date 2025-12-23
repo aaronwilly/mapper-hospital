@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "9299539",
+    "dob": "1954-10-06",
+    "gender": "M",
+    "address": "6199 4Th St, Ashland, Mi 47281",
+    "phone": "(528)262-1461",
+    "name": "Richard Rodriguez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-10-09 18:04:40",
+    "encounter_number": "58026"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "58026",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-08-23 19:12:04",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-23 19:27:04",
+    "reported_datetime": "2025-08-23 19:57:04",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 14.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

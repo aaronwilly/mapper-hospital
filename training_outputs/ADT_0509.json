@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000409",
+    "name": "First409 Last409",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "409 Main St, City409, ST 80000",
+    "phone": "5550409"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD9",
+    "referring_provider": "Dr. PHYSICIAN409 (ID: 1234)",
+    "admission_datetime": "2025-01-01 14:49:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Admit)",
+    "collection_datetime": "2025-01-01 14:49:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 14:49:00",
+    "message_type": "ADT^A01",
+    "message_control_id": "MSG000409",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

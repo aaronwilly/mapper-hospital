@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4894044",
+    "dob": "1962-03-31",
+    "gender": "F",
+    "address": "3609 4Th St, Dayton, Tx 54453",
+    "phone": "(816)932-8675",
+    "name": "Jennifer Anderson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-12 12:03:48",
+    "encounter_number": "61166"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "61166",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-07-01 05:32:55",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-01 05:47:55",
+    "reported_datetime": "2025-07-01 06:17:55",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 191.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# Core web frameworks
+flask>=3.1.2
+
+# BERT and Transformers for HL7 mapping
+torch>=2.0.0
+transformers>=4.30.0
+torchcrf>=1.1.0
+tqdm>=4.65.0
+seqeval>=1.2.2
+
+# Data processing and parsing
+lxml>=6.0.2
+pydantic>=2.11.9
+
+# Database
+psycopg2-binary>=2.9.9
+python-dotenv>=1.0.0
+
+# Development and utilities
+# Note: These are optional for production deployment
+# pickle is built-in to Python
+# json is built-in to Python
+# typing is built-in to Python

@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "2444438",
+    "dob": "1956-12-29",
+    "gender": "M",
+    "address": "7595 Oak Ave, Riverton, Co 33920",
+    "phone": "(947)288-4041",
+    "name": "David Anderson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-21 23:55:51",
+    "encounter_number": "12635"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "12635",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-08-13 19:47:11",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-13 20:02:11",
+    "reported_datetime": "2025-08-13 20:32:11",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 164.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

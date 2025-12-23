@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "2151225",
+    "dob": "1937-09-13",
+    "gender": "M",
+    "address": "669 Hillcrest Rd, Springfield, In 36130",
+    "phone": "(220)836-3496",
+    "name": "David Davis"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-10-06 05:30:13",
+    "encounter_number": "97747"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "97747",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-07-13 13:24:57",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-13 13:39:57",
+    "reported_datetime": "2025-07-13 14:09:57",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.26,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

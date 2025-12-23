@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "2884667",
+    "dob": "1960-01-31",
+    "gender": "M",
+    "address": "2602 Hillcrest Rd, Centerville, Co 85225",
+    "phone": "(679)824-4127",
+    "name": "Charles Williams"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-16 07:03:18",
+    "encounter_number": "46289"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "46289",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-10-01 16:07:51",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-10-01 16:22:51",
+    "reported_datetime": "2025-10-01 16:52:51",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 199.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

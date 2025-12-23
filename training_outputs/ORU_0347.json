@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "3567284",
+    "dob": "1953-08-14",
+    "gender": "M",
+    "address": "1993 3Rd St, Riverton, In 36777",
+    "phone": "(306)685-1403",
+    "name": "James Smith"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-26 08:31:12",
+    "encounter_number": "17294"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "17294",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-09-17 14:11:31",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-17 14:26:31",
+    "reported_datetime": "2025-09-17 14:56:31",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.99,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

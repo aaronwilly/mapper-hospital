@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301113900||ADT^A03|MSG000099|P|2.3
+EVN|A03|20250301113900
+PID|1||PAT000099||Last99^First99||19700101|M|||99 Main St^^City99^ST^80000||5550099
+PV1|1|I|WARD9^9^4|ICU||||1234^Physician99^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Diabetes. Treatment provided: IV Fluids. Condition improved and the patient was discharged.
+IN1|1|PPO|PLN00099|Kaiser|100 Health Ln^^Denver^CO^80202|3035550099|Kaiser Support|Kaiser Group|20250301113900|20250301113900|PAT000099|Self|20250301113900|Active
+IN2|99|SUB000099|SubscriberLast99^SubscriberFirst99|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00099|EmployerName99
+IN3|99|CERT00099|20250301113900|20250301113900|Kaiser Certification|Eligible|Full Coverage|PPO

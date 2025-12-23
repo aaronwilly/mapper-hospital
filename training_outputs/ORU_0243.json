@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "7979059",
+    "dob": "1963-06-30",
+    "gender": "F",
+    "address": "4985 Maple Dr, Franklin, Oh 16166",
+    "phone": "(218)567-5273",
+    "name": "Patricia Sanchez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-19 16:58:15",
+    "encounter_number": "32900"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "32900",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-08-16 18:35:45",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-16 18:50:45",
+    "reported_datetime": "2025-08-16 19:20:45",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 124.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

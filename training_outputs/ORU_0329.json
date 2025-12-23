@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "5114686",
+    "dob": "1942-08-18",
+    "gender": "M",
+    "address": "6204 Hillcrest Rd, Greenville, Tn 16782",
+    "phone": "(481)284-3355",
+    "name": "Thomas Clark"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-10-09 23:30:09",
+    "encounter_number": "85937"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "85937",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-09-25 18:50:49",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-25 19:05:49",
+    "reported_datetime": "2025-09-25 19:35:49",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 0.78,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

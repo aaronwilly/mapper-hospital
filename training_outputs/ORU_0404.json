@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "3999685",
+    "dob": "2001-11-27",
+    "gender": "F",
+    "address": "7088 5Th Ave, Greenville, Ct 68090",
+    "phone": "(550)853-9824",
+    "name": "Susan Garcia"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-10-04 18:47:14",
+    "encounter_number": "40382"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "40382",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-08-31 03:26:03",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-31 03:41:03",
+    "reported_datetime": "2025-08-31 04:11:03",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 53.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

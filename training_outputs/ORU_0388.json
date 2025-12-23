@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "2386477",
+    "dob": "1976-09-20",
+    "gender": "M",
+    "address": "1671 5Th Ave, Clayton, Ms 11602",
+    "phone": "(364)526-3109",
+    "name": "Joseph Sanchez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-24 08:45:53",
+    "encounter_number": "99954"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "99954",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-08-17 20:45:39",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-17 21:00:39",
+    "reported_datetime": "2025-08-17 21:30:39",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.19,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

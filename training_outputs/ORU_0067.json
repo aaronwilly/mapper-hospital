@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "2889899",
+    "dob": "1978-02-14",
+    "gender": "F",
+    "address": "2672 Sunset Blvd, Clinton, Sd 43720",
+    "phone": "(935)390-1230",
+    "name": "Elizabeth Miller"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-30 12:00:14",
+    "encounter_number": "84420"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "84420",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-06-22 23:29:24",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-22 23:44:24",
+    "reported_datetime": "2025-06-23 00:14:24",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 4.78,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "H",
+      "notes": "High"
+    }
+  ]
+}

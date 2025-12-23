@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "9184965",
+    "dob": "1957-06-27",
+    "gender": "M",
+    "address": "9949 Riverview Dr, Arlington, Mo 89511",
+    "phone": "(731)883-7268",
+    "name": "Anthony Clark"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-21 18:49:14",
+    "encounter_number": "87377"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "87377",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-09-25 14:03:28",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-25 14:18:28",
+    "reported_datetime": "2025-09-25 14:48:28",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 15.95,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 6.19,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "H",
+      "notes": "High"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 417.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 3.09,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "L",
+      "notes": "Low"
+    }
+  ]
+}

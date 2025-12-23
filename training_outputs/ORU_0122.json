@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "4878226",
+    "dob": "1966-10-24",
+    "gender": "M",
+    "address": "4860 Cedar Ln, Clinton, Ar 23082",
+    "phone": "(378)240-5760",
+    "name": "Paul Rodriguez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-15 11:21:36",
+    "encounter_number": "65836"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "65836",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-10-09 17:42:24",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-10-09 17:57:24",
+    "reported_datetime": "2025-10-09 18:27:24",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 16.92,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 4.54,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 340.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 5.28,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

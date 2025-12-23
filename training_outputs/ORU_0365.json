@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "5777999",
+    "dob": "1992-12-06",
+    "gender": "F",
+    "address": "1952 Cedar Ln, Greenville, Nj 67529",
+    "phone": "(429)373-5726",
+    "name": "Patricia Lopez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-21 18:52:54",
+    "encounter_number": "40366"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "40366",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-09-14 02:38:30",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-14 02:53:30",
+    "reported_datetime": "2025-09-14 03:23:30",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 12.22,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.08,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 400.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 4.18,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

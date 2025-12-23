@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "6443037",
+    "dob": "1973-03-24",
+    "gender": "M",
+    "address": "212 Cedar Ln, Georgetown, Mo 21101",
+    "phone": "(942)772-4977",
+    "name": "Charles Martin"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-24 16:34:16",
+    "encounter_number": "99825"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "99825",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-09-02 12:58:23",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-02 13:13:23",
+    "reported_datetime": "2025-09-02 13:43:23",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 70.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "3209678",
+    "dob": "1978-05-14",
+    "gender": "F",
+    "address": "6924 Elm St, Ashland, Fl 85938",
+    "phone": "(954)235-7308",
+    "name": "Karen Lewis"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-10-09 15:32:25",
+    "encounter_number": "33877"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "33877",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-06-26 14:05:11",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-26 14:20:11",
+    "reported_datetime": "2025-06-26 14:50:11",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 11.25,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "L",
+      "notes": "Low"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.74,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 357.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 5.5,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

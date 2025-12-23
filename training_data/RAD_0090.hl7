@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054841||ORU^R01|MSG85818790|P|2.5.1
+PID|1||MR149857^^^HospitalMRN||Smith^Mia||20251118|F||||||PH3553608464
+PV1|1|O
+ORC|RE|ORD33592090
+OBR|1|ORD64783290|ACC89156173|CT^Abdomen|||20251118054841|||||||||Radiologist^Reporting||||||||||20251118054841
+OBX|1|TX|RADREPORT||Normal study for age and technique.||||||F
+OBX|2|TX|IMPRESSION||Impression: Normal study for age and technique.||||||F

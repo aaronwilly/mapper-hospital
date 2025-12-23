@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "2599943",
+    "dob": "1954-05-22",
+    "gender": "F",
+    "address": "4931 Main St, Oakland, Ok 60010",
+    "phone": "(280)257-6478",
+    "name": "Betty Lewis"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-12 06:55:58",
+    "encounter_number": "64594"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "64594",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-06-14 22:19:45",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-14 22:34:45",
+    "reported_datetime": "2025-06-14 23:04:45",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 4.84,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "H",
+      "notes": "High"
+    }
+  ]
+}

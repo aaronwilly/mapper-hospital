@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "8731726",
+    "dob": "1991-01-04",
+    "gender": "M",
+    "address": "4380 Main St, Clinton, Tn 79584",
+    "phone": "(663)560-5351",
+    "name": "John Lewis"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-11 02:42:34",
+    "encounter_number": "21018"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "21018",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-08-21 04:27:40",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-21 04:42:40",
+    "reported_datetime": "2025-08-21 05:12:40",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 68.27,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "L",
+      "notes": "Low"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 102.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 138.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 4.45,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

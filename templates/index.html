@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+
+{% block title %}Home - HL7 to DB Mapper{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h2>Welcome to HL7 to DB Mapper</h2>
+    <p>This application helps you map HL7 messages to relational database records using machine learning.</p>
+    
+    <h3 style="margin-top: 2rem;">How to use:</h3>
+    <ol style="margin-left: 2rem; margin-top: 1rem;">
+        <li style="margin-bottom: 1rem;">
+            <strong>Upload Training Data:</strong> Upload your HL7 messages (text or XML format) along with the corresponding target database records
+        </li>
+        <li style="margin-bottom: 1rem;">
+            <strong>Train the Model:</strong> Once you have enough training samples (recommended: 500), train the ML model
+        </li>
+        <li style="margin-bottom: 1rem;">
+            <strong>Predict Mappings:</strong> Use the trained model to predict database records for new HL7 messages
+        </li>
+        <li style="margin-bottom: 1rem;">
+            <strong>View Results:</strong> Review all predicted mappings with confidence scores
+        </li>
+    </ol>
+    
+    <div style="margin-top: 2rem;">
+        <a href="/prediction/predict" class="btn btn-success">Predict New Message</a>
+    </div>
+</div>
+
+<div class="card">
+    <h3>System Status</h3>
+    <div id="status">Loading...</div>
+</div>
+
+<script>
+    fetch('/api/status')
+        .then(response => response.json())
+        .then(data => {
+            document.getElementById('status').innerHTML = `
+                <p><strong>Model Status:</strong> ${data.model_trained ? 'Trained ✓' : 'Not trained'}</p>
+                <p><strong>Training Samples:</strong> ${data.num_training_samples}</p>
+                <p><strong>Total Predictions:</strong> ${data.num_predictions}</p>
+            `;
+        })
+        .catch(error => {
+            document.getElementById('status').innerHTML = '<p>Error loading status</p>';
+        });
+</script>
+{% endblock %}

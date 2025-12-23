@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "5195013",
+    "dob": "1976-10-28",
+    "gender": "M",
+    "address": "7464 2Nd St, Dayton, Fl 69535",
+    "phone": "(749)568-4667",
+    "name": "Daniel Taylor"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-30 23:32:58",
+    "encounter_number": "32852"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "32852",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-07-08 21:58:59",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-08 22:13:59",
+    "reported_datetime": "2025-07-08 22:43:59",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": -27.6,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "L",
+      "notes": "Low"
+    }
+  ]
+}

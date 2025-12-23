@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301112400||ADT^A03|MSG000084|P|2.3
+EVN|A03|20250301112400
+PID|1||PAT000084||Last84^First84||19700101|M|||84 Main St^^City84^ST^80000||5550084
+PV1|1|I|WARD4^24^4|ICU||||1234^Physician84^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Asthma. Treatment provided: Bronchodilators. Condition improved and the patient was discharged.
+IN1|1|EPO|PLN00084|Cigna|100 Health Ln^^Denver^CO^80202|3035550084|Cigna Support|Cigna Group|20250301112400|20250301112400|PAT000084|Self|20250301112400|Active
+IN2|84|SUB000084|SubscriberLast84^SubscriberFirst84|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00084|EmployerName84
+IN3|84|CERT00084|20250301112400|20250301112400|Cigna Certification|Eligible|Full Coverage|EPO

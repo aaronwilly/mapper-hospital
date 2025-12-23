@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "1292960",
+    "dob": "1952-04-17",
+    "gender": "F",
+    "address": "2793 Sunset Blvd, Dayton, Md 58545",
+    "phone": "(239)346-2700",
+    "name": "Margaret Moore"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-10-03 22:31:50",
+    "encounter_number": "59966"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "59966",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-07-04 02:06:12",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-04 02:21:12",
+    "reported_datetime": "2025-07-04 02:51:12",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.12,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

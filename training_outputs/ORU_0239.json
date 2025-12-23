@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "1300567",
+    "dob": "2007-04-07",
+    "gender": "M",
+    "address": "6480 Oak Ave, Springfield, Ga 95957",
+    "phone": "(688)671-7637",
+    "name": "Richard Moore"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-10 00:49:53",
+    "encounter_number": "73795"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "73795",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-07-14 08:21:50",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-14 08:36:50",
+    "reported_datetime": "2025-07-14 09:06:50",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 48.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

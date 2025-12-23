@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4405783",
+    "dob": "1967-03-26",
+    "gender": "M",
+    "address": "3850 Park Ave, Franklin, Ma 65708",
+    "phone": "(586)785-3575",
+    "name": "Michael Davis"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-10-02 02:42:02",
+    "encounter_number": "21109"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "21109",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-08-05 09:56:42",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-05 10:11:42",
+    "reported_datetime": "2025-08-05 10:41:42",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.99,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

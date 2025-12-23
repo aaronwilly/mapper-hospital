@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "2706614",
+    "dob": "1941-04-09",
+    "gender": "M",
+    "address": "2774 Oak Ave, Madison, Ia 54385",
+    "phone": "(405)809-7623",
+    "name": "Richard Gonzalez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-10-03 07:16:57",
+    "encounter_number": "75419"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "75419",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-07-05 23:18:15",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-05 23:33:15",
+    "reported_datetime": "2025-07-06 00:03:15",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 103.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

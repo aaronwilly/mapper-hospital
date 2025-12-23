@@ -1,0 +1,66 @@
+{
+  "patient": {
+    "patient_id": "PAT000080",
+    "name": "First80 Last80",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "80 Main St, City80, ST 80000",
+    "phone": "5550080"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD0",
+    "referring_provider": "Dr. PHYSICIAN80 (ID: 1234)",
+    "admission_datetime": "2025-03-01 11:20:00"
+  },
+  "order": {
+    "special_note": "Patient treated for COVID-19. Treatment provided: Bronchodilators. Condition improved and the patient was discharged.",
+    "order_control": "ADT Event (Discharge)",
+    "collection_datetime": "2025-03-01 11:20:00",
+    "observation_identifier": {
+      "code": "DSUM",
+      "description": "DischargeSummary"
+    }
+  },
+  "insurance_results": [
+    {
+      "plan_type": "HMO",
+      "plan_id": "PLN00080",
+      "insurance_company": "Aetna",
+      "insurance_address": "100 Health Ln, Denver, CO 80202",
+      "policy_effective_date": "2025-03-01 11:20:00",
+      "segment_type": "IN1"
+    },
+    {
+      "subscriber_id": "SUB000080",
+      "subscriber_name": "Subscriberfirst80 Subscriberlast80",
+      "subscriber_dob": "1970-01-01",
+      "subscriber_gender": "M",
+      "subscriber_address": "123 Employer Rd, Denver, CO 80203",
+      "employer_id": "EMP00080",
+      "employer_name": "EmployerName80",
+      "segment_type": "IN2"
+    },
+    {
+      "certification_number": "CERT00080",
+      "certification_begin_date": "2025-03-01 11:20:00",
+      "certification_end_date": "2025-03-01 11:20:00",
+      "certification_agency": "Aetna Certification",
+      "certification_status": "Eligible",
+      "coverage_type": "Full Coverage",
+      "plan_type": "HMO",
+      "segment_type": "IN3"
+    }
+  ],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-03-01 11:20:00",
+    "message_type": "ADT^A03",
+    "message_control_id": "MSG000080",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

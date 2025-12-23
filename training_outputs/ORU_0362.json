@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "9122764",
+    "dob": "1953-06-29",
+    "gender": "M",
+    "address": "3784 2Nd St, Milton, Mt 40115",
+    "phone": "(783)328-9808",
+    "name": "Paul Lopez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-16 07:54:16",
+    "encounter_number": "98356"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "98356",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-09-07 12:18:01",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-07 12:33:01",
+    "reported_datetime": "2025-09-07 13:03:01",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": -0.21,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "L",
+      "notes": "Low"
+    }
+  ]
+}

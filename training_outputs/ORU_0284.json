@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4566389",
+    "dob": "1991-02-19",
+    "gender": "M",
+    "address": "3302 Main St, Oakland, Hi 35150",
+    "phone": "(465)618-8220",
+    "name": "Joseph Jackson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-11 00:00:39",
+    "encounter_number": "24312"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "24312",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-09-30 08:59:34",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-30 09:14:34",
+    "reported_datetime": "2025-09-30 09:44:34",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 149.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

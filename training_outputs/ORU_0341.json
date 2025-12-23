@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "5253642",
+    "dob": "1975-02-08",
+    "gender": "F",
+    "address": "7526 Main St, Clayton, Mi 49470",
+    "phone": "(927)541-9484",
+    "name": "Lisa Taylor"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-13 01:03:18",
+    "encounter_number": "73485"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "73485",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-09-22 07:48:22",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-22 08:03:22",
+    "reported_datetime": "2025-09-22 08:33:22",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 12.17,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.39,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 255.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 5.36,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

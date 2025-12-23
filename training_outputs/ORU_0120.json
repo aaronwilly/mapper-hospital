@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "1367643",
+    "dob": "1954-11-19",
+    "gender": "M",
+    "address": "8277 Pine Rd, Riverton, Mn 95267",
+    "phone": "(238)584-5190",
+    "name": "Michael White"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-21 20:58:35",
+    "encounter_number": "87846"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "87846",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-10-04 18:31:47",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-10-04 18:46:47",
+    "reported_datetime": "2025-10-04 19:16:47",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 13.39,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 4.41,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 154.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 8.63,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054808||ORU^R01|MSG67800457|P|2.5.1
+PID|1||MR637717^^^HospitalMRN||Lee^Thomas||20251118|M||||||PH1957711728
+PV1|1|O
+ORC|RE|ORD70820757
+OBR|1|ORD57250857|ACC04345321|NM^Extremity|||20251118054808|||||||||Radiologist^Reporting||||||||||20251118054808
+OBX|1|TX|RADREPORT||Mild degenerative changes without acute osseous abnormality.||||||F
+OBX|2|TX|IMPRESSION||Impression: Mild degenerative changes without acute osseous abnormality.||||||F

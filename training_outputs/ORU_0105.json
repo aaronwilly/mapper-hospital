@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "3977282",
+    "dob": "1978-10-04",
+    "gender": "M",
+    "address": "985 Main St, Fairview, Or 28566",
+    "phone": "(313)738-6978",
+    "name": "David Thompson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-29 08:20:32",
+    "encounter_number": "86810"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "86810",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-09-23 17:00:39",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-23 17:15:39",
+    "reported_datetime": "2025-09-23 17:45:39",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 44.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

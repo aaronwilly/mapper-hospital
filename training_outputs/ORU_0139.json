@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4469093",
+    "dob": "1961-04-29",
+    "gender": "F",
+    "address": "5928 Park Ave, Clinton, Ne 16086",
+    "phone": "(240)864-6309",
+    "name": "Barbara Johnson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-18 03:45:46",
+    "encounter_number": "93042"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "93042",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-07-30 16:24:57",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-30 16:39:57",
+    "reported_datetime": "2025-07-30 17:09:57",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 3.08,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

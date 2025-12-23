@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "5941179",
+    "dob": "1996-05-13",
+    "gender": "F",
+    "address": "2921 Sunset Blvd, Springfield, Ut 85082",
+    "phone": "(600)989-1530",
+    "name": "Nancy Thompson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-21 11:09:34",
+    "encounter_number": "90134"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "90134",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-06-13 04:40:48",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-06-13 04:55:48",
+    "reported_datetime": "2025-06-13 05:25:48",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 17.4,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.77,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 484.17,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "H",
+      "notes": "High"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 7.13,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

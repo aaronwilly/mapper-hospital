@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "8451316",
+    "dob": "1968-02-02",
+    "gender": "M",
+    "address": "2473 Sunset Blvd, Dayton, Mo 90616",
+    "phone": "(968)589-1377",
+    "name": "Richard Thompson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-16 12:51:08",
+    "encounter_number": "36886"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "36886",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-08-28 11:01:08",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-28 11:16:08",
+    "reported_datetime": "2025-08-28 11:46:08",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 2.89,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

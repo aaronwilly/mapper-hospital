@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "7914627",
+    "dob": "1935-11-06",
+    "gender": "M",
+    "address": "474 Sunset Blvd, Clinton, Ks 57000",
+    "phone": "(899)552-6773",
+    "name": "William Robinson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-10-02 06:30:24",
+    "encounter_number": "16265"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "16265",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-07-04 16:53:54",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-04 17:08:54",
+    "reported_datetime": "2025-07-04 17:38:54",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 192.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

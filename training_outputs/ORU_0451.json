@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "6659210",
+    "dob": "1990-01-17",
+    "gender": "F",
+    "address": "365 2Nd St, Georgetown, Ga 49783",
+    "phone": "(762)484-4731",
+    "name": "Linda Rodriguez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-25 00:39:06",
+    "encounter_number": "75422"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "75422",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-07-17 20:34:11",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-17 20:49:11",
+    "reported_datetime": "2025-07-17 21:19:11",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.13,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

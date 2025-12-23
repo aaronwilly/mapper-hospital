@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054753||ORU^R01|MSG63155742|P|2.5.1
+PID|1||MR794743^^^HospitalMRN||Smith^Sara||20251118|M||||||PH2329718478
+PV1|1|O
+ORC|RE|ORD02105742
+OBR|1|ORD87356342|ACC74228052|CT^Chest|||20251118054753|||||||||Radiologist^Reporting||||||||||20251118054753
+OBX|1|TX|RADREPORT||Right lower lobe consolidation consistent with pneumonia.||||||F
+OBX|2|TX|IMPRESSION||Impression: Right lower lobe consolidation consistent with pneumonia.||||||F

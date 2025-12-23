@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "9449329",
+    "dob": "1938-12-30",
+    "gender": "M",
+    "address": "3106 Hillcrest Rd, Franklin, Vt 51670",
+    "phone": "(244)782-1232",
+    "name": "Daniel Robinson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-30 13:36:50",
+    "encounter_number": "33006"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "33006",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-08-21 08:54:32",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-21 09:09:32",
+    "reported_datetime": "2025-08-21 09:39:32",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 15.45,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.44,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 109.7,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "L",
+      "notes": "Low"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 6.01,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

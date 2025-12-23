@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "8734211",
+    "dob": "2003-03-31",
+    "gender": "F",
+    "address": "2762 Highland Ave, Arlington, Nc 61773",
+    "phone": "(708)230-7270",
+    "name": "Patricia Johnson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-27 16:27:13",
+    "encounter_number": "56392"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "56392",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-08-14 17:20:02",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-14 17:35:02",
+    "reported_datetime": "2025-08-14 18:05:02",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 127.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

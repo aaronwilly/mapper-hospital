@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "7635829",
+    "dob": "1943-05-23",
+    "gender": "M",
+    "address": "3767 Cedar Ln, Milton, Ga 59005",
+    "phone": "(539)623-4532",
+    "name": "Mark Moore"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-17 13:41:25",
+    "encounter_number": "11787"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "11787",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-08-07 08:15:25",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-07 08:30:25",
+    "reported_datetime": "2025-08-07 09:00:25",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 12.13,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.38,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 489.39,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "H",
+      "notes": "High"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 6.81,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

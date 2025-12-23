@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "5958372",
+    "dob": "1949-10-26",
+    "gender": "M",
+    "address": "904 Hillcrest Rd, Dayton, Wy 41370",
+    "phone": "(706)595-2847",
+    "name": "Matthew Gonzalez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-24 23:30:49",
+    "encounter_number": "87847"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "87847",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-06-13 11:13:23",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-13 11:28:23",
+    "reported_datetime": "2025-06-13 11:58:23",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 174.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

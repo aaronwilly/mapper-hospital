@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+
+{% block title %}Manage Models{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h2>Manage Trained Models</h2>
+    
+    {% if error %}
+    <div class="alert alert-error">{{ error }}</div>
+    {% endif %}
+    
+    {% if models %}
+    <p>You have <strong>{{ models|length }}</strong> trained model(s) available.</p>
+    
+    <div style="margin-top: 2rem;">
+        {% for model in models %}
+        <div class="card" style="margin-bottom: 1rem; border-left: 4px solid #3498db;">
+            <h3>{{ model.name }}</h3>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1rem;">
+                <div>
+                    <p><strong>Type:</strong> {% if model.model_type == 'BERT' or model.model_type == 'bert' or 'BERT' in model.model_type %}LSTM (Legacy){% elif model.model_type == 'HL7_LSTM' %}LSTM{% else %}{{ model.model_type }}{% endif %}</p>
+                    <p><strong>Created:</strong> {{ model.created_at[:19] }}</p>
+                </div>
+                <div>
+                    <p><strong>Labels:</strong> {{ model.num_labels }}</p>
+                    <div style="margin-top: 1rem;">
+                        <a href="/prediction/predict?model={{ model.name }}" class="btn" style="background: #27ae60;">
+                            Use for Prediction
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+    
+    {% else %}
+    <div class="alert alert-warning">
+        <h4>No Trained Models Found</h4>
+        <p>You haven't trained any models yet. Train a model first to start making predictions.</p>
+        <a href="/training/train" class="btn btn-warning" style="margin-top: 1rem;">
+            Train Your First Model
+        </a>
+    </div>
+    {% endif %}
+</div>
+
+<div class="card">
+    <h3>Model Information</h3>
+    <p>Each trained model contains:</p>
+    <ul style="margin-left: 2rem; margin-top: 1rem;">
+        <li><strong>Model weights:</strong> The trained LSTM parameters</li>
+        <li><strong>Vocabulary:</strong> Character-level tokenization mapping</li>
+        <li><strong>Output fields:</strong> Field-to-database column mappings</li>
+        <li><strong>Metadata:</strong> Training information and timestamps</li>
+    </ul>
+    
+    <p style="margin-top: 1rem;">
+        <strong>Storage Location:</strong> All models are stored in the <code>models/</code> folder, 
+        with each model in its own subdirectory.
+    </p>
+</div>
+{% endblock %}

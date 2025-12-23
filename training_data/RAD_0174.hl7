@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118055005||ORU^R01|MSG948909174|P|2.5.1
+PID|1||MR153417^^^HospitalMRN||Johnson^Linda||20251118|M||||||PH0246963676
+PV1|1|O
+ORC|RE|ORD786263174
+OBR|1|ORD771464174|ACC04650552|CT^Head|||20251118055005|||||||||Radiologist^Reporting||||||||||20251118055005
+OBX|1|TX|RADREPORT||Moderate cardiomegaly; recommend clinical correlation.||||||F
+OBX|2|TX|IMPRESSION||Impression: Moderate cardiomegaly; recommend clinical correlation.||||||F

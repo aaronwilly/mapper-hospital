@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054912||ORU^R01|MSG409754121|P|2.5.1
+PID|1||MR860407^^^HospitalMRN||Taylor^James||20251118|F||||||PH9126043787
+PV1|1|O
+ORC|RE|ORD047847121
+OBR|1|ORD295770121|ACC46808304|XR^Extremity|||20251118054912|||||||||Radiologist^Reporting||||||||||20251118054912
+OBX|1|TX|RADREPORT||Findings suspicious for acute appendicitis.||||||F
+OBX|2|TX|IMPRESSION||Impression: Findings suspicious for acute appendicitis.||||||F

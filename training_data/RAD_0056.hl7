@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054807||ORU^R01|MSG72089456|P|2.5.1
+PID|1||MR455999^^^HospitalMRN||Davis^Pat||20251118|M||||||PH3845149050
+PV1|1|O
+ORC|RE|ORD29932756
+OBR|1|ORD85368656|ACC70562352|US^Pelvis|||20251118054807|||||||||Radiologist^Reporting||||||||||20251118054807
+OBX|1|TX|RADREPORT||No acute cardiopulmonary disease identified.||||||F
+OBX|2|TX|IMPRESSION||Impression: No acute cardiopulmonary disease identified.||||||C

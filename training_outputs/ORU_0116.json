@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "7779646",
+    "dob": "1948-07-12",
+    "gender": "M",
+    "address": "5246 5Th Ave, Fairview, Vt 13336",
+    "phone": "(871)709-5843",
+    "name": "Paul Johnson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-11 07:30:21",
+    "encounter_number": "63031"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "63031",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-06-28 15:49:51",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-28 16:04:51",
+    "reported_datetime": "2025-06-28 16:34:51",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 3.15,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

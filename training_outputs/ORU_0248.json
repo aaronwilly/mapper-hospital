@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "1087466",
+    "dob": "1967-02-19",
+    "gender": "F",
+    "address": "5563 Maple Dr, Milton, Wa 86230",
+    "phone": "(779)931-9737",
+    "name": "Elizabeth Jackson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-10-03 09:59:24",
+    "encounter_number": "49216"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "49216",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-07-11 08:59:42",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-11 09:14:42",
+    "reported_datetime": "2025-07-11 09:44:42",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 88.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 101.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 137.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 4.83,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

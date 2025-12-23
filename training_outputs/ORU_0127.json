@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "8261353",
+    "dob": "1955-04-18",
+    "gender": "M",
+    "address": "7922 Highland Ave, Centerville, Wv 33226",
+    "phone": "(908)792-3845",
+    "name": "Thomas Robinson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-14 18:04:16",
+    "encounter_number": "23573"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "23573",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-06-20 11:01:39",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-20 11:16:39",
+    "reported_datetime": "2025-06-20 11:46:39",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 4.16,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

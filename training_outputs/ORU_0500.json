@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "1124785",
+    "dob": "1979-07-07",
+    "gender": "F",
+    "address": "7603 Oak Ave, Fairview, Ct 87941",
+    "phone": "(733)774-2908",
+    "name": "Maria White"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-10-06 05:30:30",
+    "encounter_number": "74794"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "74794",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-07-23 21:33:46",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-23 21:48:46",
+    "reported_datetime": "2025-07-23 22:18:46",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 16.52,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.72,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 106.08,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "L",
+      "notes": "Low"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 5.81,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

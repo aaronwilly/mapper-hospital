@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "5170429",
+    "dob": "1964-07-21",
+    "gender": "M",
+    "address": "5674 5Th Ave, Ashland, Sd 60446",
+    "phone": "(352)771-1894",
+    "name": "Richard Perez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-20 17:01:55",
+    "encounter_number": "76265"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "76265",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-07-06 04:50:42",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-06 05:05:42",
+    "reported_datetime": "2025-07-06 05:35:42",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 12.28,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.29,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 270.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 3.25,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "L",
+      "notes": "Low"
+    }
+  ]
+}

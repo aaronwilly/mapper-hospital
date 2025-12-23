@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "2140750",
+    "dob": "1964-12-07",
+    "gender": "M",
+    "address": "8421 Oak Ave, Arlington, Ga 42383",
+    "phone": "(841)971-7774",
+    "name": "Mark Harris"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-29 14:32:27",
+    "encounter_number": "44402"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "44402",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-06-21 11:04:37",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-06-21 11:19:37",
+    "reported_datetime": "2025-06-21 11:49:37",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 17.12,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.21,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 215.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 10.65,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

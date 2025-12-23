@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301102600||ADT^A03|MSG000026|P|2.3
+EVN|A03|20250301102600
+PID|1||PAT000026||Last26^First26||19700101|M|||26 Main St^^City26^ST^80000||5550026
+PV1|1|I|WARD6^26^1|ICU||||1234^Physician26^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Flu. Treatment provided: IV Fluids. Condition improved and the patient was discharged.
+IN1|1|PPO|PLN00026|Aetna|100 Health Ln^^Denver^CO^80202|3035550026|Aetna Support|Aetna Group|20250301102600|20250301102600|PAT000026|Self|20250301102600|Active
+IN2|26|SUB000026|SubscriberLast26^SubscriberFirst26|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00026|EmployerName26
+IN3|26|CERT00026|20250301102600|20250301102600|Aetna Certification|Eligible|Full Coverage|PPO

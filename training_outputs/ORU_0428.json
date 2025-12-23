@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "8996464",
+    "dob": "1944-06-03",
+    "gender": "M",
+    "address": "2432 Oak Ave, Ashland, Mi 18573",
+    "phone": "(936)482-5128",
+    "name": "Paul Lopez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-10-10 00:58:57",
+    "encounter_number": "74331"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "74331",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-07-18 06:17:04",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-18 06:32:04",
+    "reported_datetime": "2025-07-18 07:02:04",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 88.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 104.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 137.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 5.07,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

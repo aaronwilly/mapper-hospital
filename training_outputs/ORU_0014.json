@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "7361002",
+    "dob": "1947-01-09",
+    "gender": "M",
+    "address": "2861 4Th St, Arlington, Ma 63225",
+    "phone": "(761)200-5978",
+    "name": "Richard Perez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-10-04 07:05:37",
+    "encounter_number": "86019"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "86019",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-08-15 06:38:49",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-15 06:53:49",
+    "reported_datetime": "2025-08-15 07:23:49",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.54,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

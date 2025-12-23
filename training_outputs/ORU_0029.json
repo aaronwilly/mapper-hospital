@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "7844947",
+    "dob": "1999-06-05",
+    "gender": "F",
+    "address": "3691 Riverview Dr, Dayton, Dc 70482",
+    "phone": "(320)863-3522",
+    "name": "Margaret Smith"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-11 12:07:09",
+    "encounter_number": "76698"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "76698",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-08-11 13:52:17",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-11 14:07:17",
+    "reported_datetime": "2025-08-11 14:37:17",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.47,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

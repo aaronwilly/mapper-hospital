@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301104300||ADT^A03|MSG000043|P|2.3
+EVN|A03|20250301104300
+PID|1||PAT000043||Last43^First43||19700101|M|||43 Main St^^City43^ST^80000||5550043
+PV1|1|I|WARD3^13^3|ICU||||1234^Physician43^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Asthma. Treatment provided: Rest. Condition improved and the patient was discharged.
+IN1|1|POS|PLN00043|Aetna|100 Health Ln^^Denver^CO^80202|3035550043|Aetna Support|Aetna Group|20250301104300|20250301104300|PAT000043|Self|20250301104300|Active
+IN2|43|SUB000043|SubscriberLast43^SubscriberFirst43|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00043|EmployerName43
+IN3|43|CERT00043|20250301104300|20250301104300|Aetna Certification|Eligible|Full Coverage|POS

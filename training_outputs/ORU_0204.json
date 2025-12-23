@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "6114309",
+    "dob": "1993-04-10",
+    "gender": "M",
+    "address": "7534 Riverview Dr, Arlington, Wa 86501",
+    "phone": "(224)665-8598",
+    "name": "Joseph Perez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-13 07:59:12",
+    "encounter_number": "34241"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "34241",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-06-21 23:54:21",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-22 00:09:21",
+    "reported_datetime": "2025-06-22 00:39:21",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 13.63,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.4,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 444.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 9.51,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

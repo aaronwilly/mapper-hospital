@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "3597208",
+    "dob": "2004-03-16",
+    "gender": "F",
+    "address": "2528 Highland Ave, Madison, Pa 16665",
+    "phone": "(840)830-5934",
+    "name": "Susan Thompson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-15 01:53:42",
+    "encounter_number": "82110"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "82110",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-09-12 16:03:03",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-12 16:18:03",
+    "reported_datetime": "2025-09-12 16:48:03",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 2.6,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

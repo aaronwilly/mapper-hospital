@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "7399569",
+    "dob": "1975-01-30",
+    "gender": "M",
+    "address": "796 Hillcrest Rd, Franklin, Co 30808",
+    "phone": "(294)830-1820",
+    "name": "Mark Johnson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-10-08 03:37:17",
+    "encounter_number": "43442"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "43442",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-06-23 06:52:30",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-06-23 07:07:30",
+    "reported_datetime": "2025-06-23 07:37:30",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 75.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 99.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 144.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 5.31,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "H",
+      "notes": "High"
+    }
+  ]
+}

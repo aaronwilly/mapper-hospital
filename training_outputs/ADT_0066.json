@@ -1,0 +1,66 @@
+{
+  "patient": {
+    "patient_id": "PAT000066",
+    "name": "First66 Last66",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "66 Main St, City66, ST 80000",
+    "phone": "5550066"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD6",
+    "referring_provider": "Dr. PHYSICIAN66 (ID: 1234)",
+    "admission_datetime": "2025-03-01 11:06:00"
+  },
+  "order": {
+    "special_note": "Patient treated for COPD. Treatment provided: Insulin. Condition improved and the patient was discharged.",
+    "order_control": "ADT Event (Discharge)",
+    "collection_datetime": "2025-03-01 11:06:00",
+    "observation_identifier": {
+      "code": "DSUM",
+      "description": "DischargeSummary"
+    }
+  },
+  "insurance_results": [
+    {
+      "plan_type": "POS",
+      "plan_id": "PLN00066",
+      "insurance_company": "Kaiser",
+      "insurance_address": "100 Health Ln, Denver, CO 80202",
+      "policy_effective_date": "2025-03-01 11:06:00",
+      "segment_type": "IN1"
+    },
+    {
+      "subscriber_id": "SUB000066",
+      "subscriber_name": "Subscriberfirst66 Subscriberlast66",
+      "subscriber_dob": "1970-01-01",
+      "subscriber_gender": "M",
+      "subscriber_address": "123 Employer Rd, Denver, CO 80203",
+      "employer_id": "EMP00066",
+      "employer_name": "EmployerName66",
+      "segment_type": "IN2"
+    },
+    {
+      "certification_number": "CERT00066",
+      "certification_begin_date": "2025-03-01 11:06:00",
+      "certification_end_date": "2025-03-01 11:06:00",
+      "certification_agency": "Kaiser Certification",
+      "certification_status": "Eligible",
+      "coverage_type": "Full Coverage",
+      "plan_type": "POS",
+      "segment_type": "IN3"
+    }
+  ],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-03-01 11:06:00",
+    "message_type": "ADT^A03",
+    "message_control_id": "MSG000066",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

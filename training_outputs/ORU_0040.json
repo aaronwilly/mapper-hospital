@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "7689582",
+    "dob": "1970-06-20",
+    "gender": "F",
+    "address": "1567 Elm St, Georgetown, Md 97177",
+    "phone": "(461)583-3500",
+    "name": "Betty Anderson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-11 05:28:40",
+    "encounter_number": "18799"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "18799",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-09-28 09:10:40",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-28 09:25:40",
+    "reported_datetime": "2025-09-28 09:55:40",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.9,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4158134",
+    "dob": "1978-12-11",
+    "gender": "M",
+    "address": "9922 2Nd St, Centerville, Fl 18109",
+    "phone": "(661)305-6626",
+    "name": "Joseph Robinson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-10-08 04:22:31",
+    "encounter_number": "94689"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "94689",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-08-15 03:39:53",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-15 03:54:53",
+    "reported_datetime": "2025-08-15 04:24:53",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.47,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

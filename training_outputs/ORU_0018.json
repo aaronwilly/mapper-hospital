@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "7783308",
+    "dob": "1942-10-27",
+    "gender": "M",
+    "address": "2714 Riverview Dr, Clinton, De 91560",
+    "phone": "(746)227-7455",
+    "name": "Richard Hernandez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-22 21:45:31",
+    "encounter_number": "21003"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "21003",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-09-17 20:54:53",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-17 21:09:53",
+    "reported_datetime": "2025-09-17 21:39:53",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.52,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

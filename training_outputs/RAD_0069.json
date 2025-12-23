@@ -1,0 +1,29 @@
+{
+  "patient": {
+    "patient_id": "MR178886",
+    "name": "Emma Miller",
+    "dob": "2025-11-18",
+    "gender": "F"
+  },
+  "visit": {
+    "visit_type": "Outpatient"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "ORD17257969",
+    "lab_test_ordered": "Abdomen (PET)",
+    "collection_datetime": "2025-11-18 05:48:20",
+    "ordering_provider": "Dr. Reporting (ID: Radiologist)",
+    "cpt_loinc_code": "PET"
+  },
+  "lab_results": [
+    {
+      "test_name": "Radiology Report",
+      "notes": "Findings suspicious for acute appendicitis."
+    },
+    {
+      "test_name": "Impression",
+      "notes": "Impression: Findings suspicious for acute appendicitis."
+    }
+  ]
+}

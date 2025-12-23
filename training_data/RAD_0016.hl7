@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054727||ORU^R01|MSG45876016|P|2.5.1
+PID|1||MR507857^^^HospitalMRN||Martin^Sara||20251118|M||||||PH4691564033
+PV1|1|O
+ORC|RE|ORD68362916
+OBR|1|ORD54137616|ACC43394596|NM^Head|||20251118054727|||||||||Radiologist^Reporting||||||||||20251118054727
+OBX|1|TX|RADREPORT||No acute intracranial hemorrhage or mass effect identified.||||||F
+OBX|2|TX|IMPRESSION||Impression: No acute intracranial hemorrhage or mass effect identified.||||||F

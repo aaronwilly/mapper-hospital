@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "6131062",
+    "dob": "1998-09-13",
+    "gender": "M",
+    "address": "1491 5Th Ave, Georgetown, Md 91500",
+    "phone": "(709)854-4050",
+    "name": "David Clark"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-10-04 13:06:31",
+    "encounter_number": "73627"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "73627",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-07-06 16:56:55",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-06 17:11:55",
+    "reported_datetime": "2025-07-06 17:41:55",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 148.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054834||ORU^R01|MSG74324083|P|2.5.1
+PID|1||MR029344^^^HospitalMRN||Davis^Olivia||20251118|M||||||PH0619627553
+PV1|1|O
+ORC|RE|ORD35802983
+OBR|1|ORD25211683|ACC48378084|MR^Spine|||20251118054834|||||||||Radiologist^Reporting||||||||||20251118054834
+OBX|1|TX|RADREPORT||No acute cardiopulmonary disease identified.||||||F
+OBX|2|TX|IMPRESSION||Impression: No acute cardiopulmonary disease identified.||||||F

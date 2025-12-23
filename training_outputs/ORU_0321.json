@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "1715977",
+    "dob": "1952-02-10",
+    "gender": "F",
+    "address": "944 Sunset Blvd, Milton, In 83505",
+    "phone": "(208)358-2725",
+    "name": "Helen Lewis"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-28 16:59:07",
+    "encounter_number": "84728"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "84728",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-06-21 05:54:52",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-21 06:09:52",
+    "reported_datetime": "2025-06-21 06:39:52",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.03,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

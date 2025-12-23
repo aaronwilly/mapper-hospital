@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "5453786",
+    "dob": "2004-05-10",
+    "gender": "F",
+    "address": "1786 4Th St, Georgetown, Mi 51114",
+    "phone": "(646)820-9379",
+    "name": "Linda Jackson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-28 01:45:09",
+    "encounter_number": "34914"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "34914",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-08-05 03:08:28",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-05 03:23:28",
+    "reported_datetime": "2025-08-05 03:53:28",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 12.38,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 4.66,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 213.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 6.1,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

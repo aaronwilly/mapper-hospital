@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "2698824",
+    "dob": "1978-01-31",
+    "gender": "F",
+    "address": "3377 Maple Dr, Georgetown, Ut 82628",
+    "phone": "(939)947-9849",
+    "name": "Linda Johnson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-19 12:29:44",
+    "encounter_number": "48980"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "48980",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-07-29 02:43:58",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-29 02:58:58",
+    "reported_datetime": "2025-07-29 03:28:58",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.68,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

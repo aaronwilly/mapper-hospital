@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "1177309",
+    "dob": "1945-03-08",
+    "gender": "F",
+    "address": "9800 Cedar Ln, Madison, Mo 59140",
+    "phone": "(413)511-8020",
+    "name": "Lisa Gonzalez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-22 05:19:33",
+    "encounter_number": "93259"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "93259",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-10-06 04:32:28",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-10-06 04:47:28",
+    "reported_datetime": "2025-10-06 05:17:28",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.76,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "6283223",
+    "dob": "2005-11-03",
+    "gender": "M",
+    "address": "4531 Highland Ave, Centerville, Nm 82918",
+    "phone": "(784)785-3534",
+    "name": "Michael Ramirez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-10-09 05:59:02",
+    "encounter_number": "56616"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "56616",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-06-19 01:32:59",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-19 01:47:59",
+    "reported_datetime": "2025-06-19 02:17:59",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 23.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

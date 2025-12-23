@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "3292713",
+    "dob": "1943-08-28",
+    "gender": "F",
+    "address": "7698 Maple Dr, Fairview, Ia 10547",
+    "phone": "(213)712-7131",
+    "name": "Patricia Hernandez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-28 07:36:21",
+    "encounter_number": "61727"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "61727",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-08-31 23:24:20",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-31 23:39:20",
+    "reported_datetime": "2025-09-01 00:09:20",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.59,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

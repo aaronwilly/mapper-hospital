@@ -1,0 +1,29 @@
+{
+  "patient": {
+    "patient_id": "MR303424",
+    "name": "John Johnson",
+    "dob": "2025-11-18",
+    "gender": "M"
+  },
+  "visit": {
+    "visit_type": "Outpatient"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "ORD08961419",
+    "lab_test_ordered": "Spine (XR)",
+    "collection_datetime": "2025-11-18 05:47:30",
+    "ordering_provider": "Dr. Reporting (ID: Radiologist)",
+    "cpt_loinc_code": "XR"
+  },
+  "lab_results": [
+    {
+      "test_name": "Radiology Report",
+      "notes": "No acute fracture identified."
+    },
+    {
+      "test_name": "Impression",
+      "notes": "Impression: No acute fracture identified."
+    }
+  ]
+}

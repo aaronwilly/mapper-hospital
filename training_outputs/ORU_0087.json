@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "8097413",
+    "dob": "1991-02-15",
+    "gender": "M",
+    "address": "7983 5Th Ave, Centerville, Ut 94575",
+    "phone": "(377)768-3733",
+    "name": "Charles Gonzalez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-10-01 17:38:15",
+    "encounter_number": "34523"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "34523",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-06-22 09:40:24",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-06-22 09:55:24",
+    "reported_datetime": "2025-06-22 10:25:24",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 14.11,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.31,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 401.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 9.88,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

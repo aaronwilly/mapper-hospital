@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "6878859",
+    "dob": "2001-06-17",
+    "gender": "M",
+    "address": "3717 Cedar Ln, Fairview, Ms 26183",
+    "phone": "(943)957-3487",
+    "name": "Michael Clark"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-26 17:33:38",
+    "encounter_number": "98111"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "98111",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-08-05 11:24:59",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-05 11:39:59",
+    "reported_datetime": "2025-08-05 12:09:59",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 14.41,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.08,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 228.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 11.99,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "H",
+      "notes": "High"
+    }
+  ]
+}

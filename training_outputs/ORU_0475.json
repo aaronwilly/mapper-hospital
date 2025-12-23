@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4160035",
+    "dob": "1938-11-10",
+    "gender": "F",
+    "address": "2291 Hillcrest Rd, Milton, Ut 48668",
+    "phone": "(394)903-6922",
+    "name": "Lisa Perez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-23 02:36:53",
+    "encounter_number": "52092"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "52092",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-09-18 18:28:40",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-18 18:43:40",
+    "reported_datetime": "2025-09-18 19:13:40",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 3.64,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

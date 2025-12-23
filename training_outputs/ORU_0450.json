@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "7874168",
+    "dob": "1966-01-28",
+    "gender": "M",
+    "address": "7573 Elm St, Dayton, Wy 62853",
+    "phone": "(674)675-8408",
+    "name": "Matthew Lopez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-10-06 08:42:27",
+    "encounter_number": "64997"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "64997",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-06-20 23:43:41",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-20 23:58:41",
+    "reported_datetime": "2025-06-21 00:28:41",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.79,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "H",
+      "notes": "High"
+    }
+  ]
+}

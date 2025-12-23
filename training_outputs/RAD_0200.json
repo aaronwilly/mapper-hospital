@@ -1,0 +1,29 @@
+{
+  "patient": {
+    "patient_id": "MR000136",
+    "name": "Chloe Brown",
+    "dob": "2025-11-18",
+    "gender": "F"
+  },
+  "visit": {
+    "visit_type": "Outpatient"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "ORD003267200",
+    "lab_test_ordered": "Abdomen (US)",
+    "collection_datetime": "2025-11-18 05:50:31",
+    "ordering_provider": "Dr. Reporting (ID: Radiologist)",
+    "cpt_loinc_code": "US"
+  },
+  "lab_results": [
+    {
+      "test_name": "Radiology Report",
+      "notes": "Small left pleural effusion."
+    },
+    {
+      "test_name": "Impression",
+      "notes": "Impression: Small left pleural effusion."
+    }
+  ]
+}

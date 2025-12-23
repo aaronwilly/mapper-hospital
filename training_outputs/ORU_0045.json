@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "6422534",
+    "dob": "1951-07-09",
+    "gender": "F",
+    "address": "5189 Pine Rd, Clinton, Ca 71462",
+    "phone": "(652)846-5961",
+    "name": "Lisa Robinson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-22 20:42:01",
+    "encounter_number": "56129"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "56129",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-08-14 21:22:34",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-14 21:37:34",
+    "reported_datetime": "2025-08-14 22:07:34",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.82,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "H",
+      "notes": "High"
+    }
+  ]
+}

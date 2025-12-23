@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054740||ORU^R01|MSG22979129|P|2.5.1
+PID|1||MR423598^^^HospitalMRN||Anderson^Matthew||20251118|M||||||PH8043975101
+PV1|1|O
+ORC|RE|ORD45809829
+OBR|1|ORD73109429|ACC43330230|XR^Head|||20251118054740|||||||||Radiologist^Reporting||||||||||20251118054740
+OBX|1|TX|RADREPORT||Normal study for age and technique.||||||F
+OBX|2|TX|IMPRESSION||Impression: Normal study for age and technique.||||||C

@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "7070880",
+    "dob": "1999-11-19",
+    "gender": "F",
+    "address": "7165 Riverview Dr, Riverton, In 67104",
+    "phone": "(803)610-9584",
+    "name": "Betty Thompson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-28 11:26:55",
+    "encounter_number": "54500"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "54500",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-08-05 23:41:25",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-05 23:56:25",
+    "reported_datetime": "2025-08-06 00:26:25",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 13.92,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.64,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 270.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 5.79,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

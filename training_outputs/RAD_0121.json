@@ -1,0 +1,29 @@
+{
+  "patient": {
+    "patient_id": "MR860407",
+    "name": "James Taylor",
+    "dob": "2025-11-18",
+    "gender": "F"
+  },
+  "visit": {
+    "visit_type": "Outpatient"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "ORD047847121",
+    "lab_test_ordered": "Extremity (XR)",
+    "collection_datetime": "2025-11-18 05:49:12",
+    "ordering_provider": "Dr. Reporting (ID: Radiologist)",
+    "cpt_loinc_code": "XR"
+  },
+  "lab_results": [
+    {
+      "test_name": "Radiology Report",
+      "notes": "Findings suspicious for acute appendicitis."
+    },
+    {
+      "test_name": "Impression",
+      "notes": "Impression: Findings suspicious for acute appendicitis."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "3363282",
+    "dob": "1938-10-25",
+    "gender": "M",
+    "address": "2648 3Rd St, Centerville, Vt 89788",
+    "phone": "(867)735-6593",
+    "name": "Paul Miller"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-15 17:58:07",
+    "encounter_number": "54436"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "54436",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-10-05 08:37:56",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-10-05 08:52:56",
+    "reported_datetime": "2025-10-05 09:22:56",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.91,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

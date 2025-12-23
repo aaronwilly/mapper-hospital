@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "6310245",
+    "dob": "2006-07-08",
+    "gender": "F",
+    "address": "2475 Highland Ave, Clinton, Fl 75463",
+    "phone": "(524)316-7658",
+    "name": "Lisa Clark"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-24 22:36:42",
+    "encounter_number": "69055"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "69055",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-09-28 21:25:01",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-28 21:40:01",
+    "reported_datetime": "2025-09-28 22:10:01",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 3.57,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

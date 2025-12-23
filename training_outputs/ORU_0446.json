@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "2795994",
+    "dob": "1985-12-28",
+    "gender": "M",
+    "address": "1229 Pine Rd, Madison, Ca 30185",
+    "phone": "(785)442-2431",
+    "name": "Anthony Harris"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-10-10 22:15:21",
+    "encounter_number": "54713"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "54713",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-07-22 05:58:10",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-22 06:13:10",
+    "reported_datetime": "2025-07-22 06:43:10",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 0.63,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

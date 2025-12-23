@@ -1,0 +1,66 @@
+{
+  "patient": {
+    "patient_id": "PAT000021",
+    "name": "First21 Last21",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "21 Main St, City21, ST 80000",
+    "phone": "5550021"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD1",
+    "referring_provider": "Dr. PHYSICIAN21 (ID: 1234)",
+    "admission_datetime": "2025-03-01 10:21:00"
+  },
+  "order": {
+    "special_note": "Patient treated for Hypertension. Treatment provided: Physical Therapy. Condition improved and the patient was discharged.",
+    "order_control": "ADT Event (Discharge)",
+    "collection_datetime": "2025-03-01 10:21:00",
+    "observation_identifier": {
+      "code": "DSUM",
+      "description": "DischargeSummary"
+    }
+  },
+  "insurance_results": [
+    {
+      "plan_type": "HMO",
+      "plan_id": "PLN00021",
+      "insurance_company": "Aetna",
+      "insurance_address": "100 Health Ln, Denver, CO 80202",
+      "policy_effective_date": "2025-03-01 10:21:00",
+      "segment_type": "IN1"
+    },
+    {
+      "subscriber_id": "SUB000021",
+      "subscriber_name": "Subscriberfirst21 Subscriberlast21",
+      "subscriber_dob": "1970-01-01",
+      "subscriber_gender": "M",
+      "subscriber_address": "123 Employer Rd, Denver, CO 80203",
+      "employer_id": "EMP00021",
+      "employer_name": "EmployerName21",
+      "segment_type": "IN2"
+    },
+    {
+      "certification_number": "CERT00021",
+      "certification_begin_date": "2025-03-01 10:21:00",
+      "certification_end_date": "2025-03-01 10:21:00",
+      "certification_agency": "Aetna Certification",
+      "certification_status": "Eligible",
+      "coverage_type": "Full Coverage",
+      "plan_type": "HMO",
+      "segment_type": "IN3"
+    }
+  ],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-03-01 10:21:00",
+    "message_type": "ADT^A03",
+    "message_control_id": "MSG000021",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "patient": {
+    "patient_id": "PAT000006",
+    "name": "First6 Last6",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "6 Main St, City6, ST 80000",
+    "phone": "5550006"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD6",
+    "referring_provider": "Dr. PHYSICIAN6 (ID: 1234)",
+    "admission_datetime": "2025-03-01 10:06:00"
+  },
+  "order": {
+    "special_note": "Patient treated for COVID-19. Treatment provided: IV Fluids. Condition improved and the patient was discharged.",
+    "order_control": "ADT Event (Discharge)",
+    "collection_datetime": "2025-03-01 10:06:00",
+    "observation_identifier": {
+      "code": "DSUM",
+      "description": "DischargeSummary"
+    }
+  },
+  "insurance_results": [
+    {
+      "plan_type": "EPO",
+      "plan_id": "PLN00006",
+      "insurance_company": "Aetna",
+      "insurance_address": "100 Health Ln, Denver, CO 80202",
+      "policy_effective_date": "2025-03-01 10:06:00",
+      "segment_type": "IN1"
+    },
+    {
+      "subscriber_id": "SUB000006",
+      "subscriber_name": "Subscriberfirst6 Subscriberlast6",
+      "subscriber_dob": "1970-01-01",
+      "subscriber_gender": "M",
+      "subscriber_address": "123 Employer Rd, Denver, CO 80203",
+      "employer_id": "EMP00006",
+      "employer_name": "EmployerName6",
+      "segment_type": "IN2"
+    },
+    {
+      "certification_number": "CERT00006",
+      "certification_begin_date": "2025-03-01 10:06:00",
+      "certification_end_date": "2025-03-01 10:06:00",
+      "certification_agency": "Aetna Certification",
+      "certification_status": "Eligible",
+      "coverage_type": "Full Coverage",
+      "plan_type": "EPO",
+      "segment_type": "IN3"
+    }
+  ],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-03-01 10:06:00",
+    "message_type": "ADT^A03",
+    "message_control_id": "MSG000006",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

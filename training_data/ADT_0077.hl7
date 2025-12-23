@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301111700||ADT^A03|MSG000077|P|2.3
+EVN|A03|20250301111700
+PID|1||PAT000077||Last77^First77||19700101|M|||77 Main St^^City77^ST^80000||5550077
+PV1|1|I|WARD7^17^2|ICU||||1234^Physician77^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Fracture. Treatment provided: Bronchodilators. Condition improved and the patient was discharged.
+IN1|1|HMO|PLN00077|Blue Cross|100 Health Ln^^Denver^CO^80202|3035550077|Blue Cross Support|Blue Cross Group|20250301111700|20250301111700|PAT000077|Self|20250301111700|Active
+IN2|77|SUB000077|SubscriberLast77^SubscriberFirst77|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00077|EmployerName77
+IN3|77|CERT00077|20250301111700|20250301111700|Blue Cross Certification|Eligible|Full Coverage|HMO

@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "2060950",
+    "dob": "1939-12-20",
+    "gender": "M",
+    "address": "9604 Main St, Oakland, Ca 56884",
+    "phone": "(714)308-5748",
+    "name": "Daniel White"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-10-01 00:39:40",
+    "encounter_number": "21338"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "21338",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-06-27 21:37:24",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-06-27 21:52:24",
+    "reported_datetime": "2025-06-27 22:22:24",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.63,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

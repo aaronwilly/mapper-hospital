@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301112700||ADT^A03|MSG000087|P|2.3
+EVN|A03|20250301112700
+PID|1||PAT000087||Last87^First87||19700101|M|||87 Main St^^City87^ST^80000||5550087
+PV1|1|I|WARD7^27^2|ICU||||1234^Physician87^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Pneumonia. Treatment provided: Bronchodilators. Condition improved and the patient was discharged.
+IN1|1|PPO|PLN00087|Humana|100 Health Ln^^Denver^CO^80202|3035550087|Humana Support|Humana Group|20250301112700|20250301112700|PAT000087|Self|20250301112700|Active
+IN2|87|SUB000087|SubscriberLast87^SubscriberFirst87|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00087|EmployerName87
+IN3|87|CERT00087|20250301112700|20250301112700|Humana Certification|Eligible|Full Coverage|PPO

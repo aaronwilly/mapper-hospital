@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "6013251",
+    "dob": "1989-12-17",
+    "gender": "F",
+    "address": "5915 Highland Ave, Springfield, Tn 38545",
+    "phone": "(315)441-8113",
+    "name": "Susan Lee"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-10-10 16:39:07",
+    "encounter_number": "46188"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "46188",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-10-09 21:12:59",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-10-09 21:27:59",
+    "reported_datetime": "2025-10-09 21:57:59",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 72.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 103.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 146.43,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "H",
+      "notes": "High"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 4.5,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

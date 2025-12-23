@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "7592357",
+    "dob": "1975-01-16",
+    "gender": "F",
+    "address": "1875 Highland Ave, Arlington, Ia 87624",
+    "phone": "(758)384-1440",
+    "name": "Betty Sanchez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-26 15:06:44",
+    "encounter_number": "67469"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "67469",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-09-22 23:41:11",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-22 23:56:11",
+    "reported_datetime": "2025-09-23 00:26:11",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.14,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

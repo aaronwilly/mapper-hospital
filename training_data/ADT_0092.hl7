@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301113200||ADT^A03|MSG000092|P|2.3
+EVN|A03|20250301113200
+PID|1||PAT000092||Last92^First92||19700101|M|||92 Main St^^City92^ST^80000||5550092
+PV1|1|I|WARD2^2^2|ICU||||1234^Physician92^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Diabetes. Treatment provided: Antihistamines. Condition improved and the patient was discharged.
+IN1|1|HMO|PLN00092|Kaiser|100 Health Ln^^Denver^CO^80202|3035550092|Kaiser Support|Kaiser Group|20250301113200|20250301113200|PAT000092|Self|20250301113200|Active
+IN2|92|SUB000092|SubscriberLast92^SubscriberFirst92|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00092|EmployerName92
+IN3|92|CERT00092|20250301113200|20250301113200|Kaiser Certification|Eligible|Full Coverage|HMO

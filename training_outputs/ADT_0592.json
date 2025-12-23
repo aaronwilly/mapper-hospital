@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000492",
+    "name": "First492 Last492",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "492 Main St, City492, ST 80000",
+    "phone": "5550492"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD2",
+    "referring_provider": "Dr. PHYSICIAN492 (ID: 1234)",
+    "admission_datetime": "2025-01-01 16:12:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Update)",
+    "collection_datetime": "2025-01-01 16:12:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 16:12:00",
+    "message_type": "ADT^A08",
+    "message_control_id": "MSG000492",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

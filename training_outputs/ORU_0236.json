@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "3986525",
+    "dob": "1986-04-02",
+    "gender": "M",
+    "address": "6545 Oak Ave, Springfield, Id 31356",
+    "phone": "(597)612-5668",
+    "name": "Richard Rodriguez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-15 22:55:54",
+    "encounter_number": "30202"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "30202",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-07-08 11:27:18",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-08 11:42:18",
+    "reported_datetime": "2025-07-08 12:12:18",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.15,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

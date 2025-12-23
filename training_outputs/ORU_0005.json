@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "3710343",
+    "dob": "1959-05-26",
+    "gender": "M",
+    "address": "8699 Highland Ave, Springfield, Pa 52487",
+    "phone": "(700)219-2832",
+    "name": "Robert Lopez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-12 11:32:57",
+    "encounter_number": "41385"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "41385",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-09-30 05:03:04",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-30 05:18:04",
+    "reported_datetime": "2025-09-30 05:48:04",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 14.61,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 4.53,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 366.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 10.5,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

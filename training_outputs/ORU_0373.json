@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "7820513",
+    "dob": "2007-04-16",
+    "gender": "M",
+    "address": "4403 Sunset Blvd, Franklin, Wi 83716",
+    "phone": "(700)758-9188",
+    "name": "John Hernandez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-09 23:00:23",
+    "encounter_number": "40898"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "40898",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-07-31 19:46:50",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-31 20:01:50",
+    "reported_datetime": "2025-07-31 20:31:50",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 3.5,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

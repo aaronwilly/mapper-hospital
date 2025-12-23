@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "2795982",
+    "dob": "1977-11-14",
+    "gender": "M",
+    "address": "9747 Oak Ave, Clayton, La 84113",
+    "phone": "(693)907-6428",
+    "name": "William Clark"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-10-07 01:27:37",
+    "encounter_number": "98396"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "98396",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-09-22 02:16:55",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-22 02:31:55",
+    "reported_datetime": "2025-09-22 03:01:55",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 3.17,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

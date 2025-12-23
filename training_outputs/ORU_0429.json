@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "2067513",
+    "dob": "1960-04-05",
+    "gender": "M",
+    "address": "6788 Sunset Blvd, Fairview, Vt 35509",
+    "phone": "(454)815-3938",
+    "name": "Anthony Williams"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-10-09 23:06:04",
+    "encounter_number": "74877"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "74877",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-09-28 08:03:09",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-28 08:18:09",
+    "reported_datetime": "2025-09-28 08:48:09",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 14.1,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.69,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 309.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 8.95,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

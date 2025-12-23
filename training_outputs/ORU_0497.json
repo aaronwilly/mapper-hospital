@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4359756",
+    "dob": "2006-07-07",
+    "gender": "F",
+    "address": "7046 Oak Ave, Madison, Sd 42190",
+    "phone": "(691)221-2629",
+    "name": "Linda Moore"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-11 13:20:42",
+    "encounter_number": "32154"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "32154",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-09-20 07:13:08",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-20 07:28:08",
+    "reported_datetime": "2025-09-20 07:58:08",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.73,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "H",
+      "notes": "High"
+    }
+  ]
+}

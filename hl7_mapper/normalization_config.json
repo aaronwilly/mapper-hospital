@@ -1,0 +1,64 @@
+{
+  "datetime_formats": [
+    "YYYY-MM-DD HH:mm:ss",
+    "YYYY-MM-DD"
+  ],
+  "units_map": {
+    "nl": "/nL",
+    "/nl": "/nL",
+    "g/dl": "g/dL",
+    "g/dL": "g/dL",
+    "fl": "fL",
+    "fL": "fL",
+    "pg": "pg",
+    "%": "%",
+    "pl": "/pL",
+    "/pl": "/pL"
+  },
+  "flags_map": {
+    "H": "H",
+    "L": "L",
+    "N": "N",
+    "–": "N",
+    "-": "N",
+    "": "N",
+    "normal": "N",
+    "none": "N",
+    "Normal": "N",
+    "None": "N"
+  },
+  "visit_type_map": {
+    "Outpatient (O)": "O",
+    "O": "O",
+    "Inpatient (I)": "I",
+    "I": "I",
+    "Emergency (E)": "E",
+    "E": "E"
+  },
+  "reference_range_patterns": [
+    {
+      "pattern": "–",
+      "replacement": "-"
+    },
+    {
+      "pattern": "—",
+      "replacement": "-"
+    }
+  ],
+  "name_cleanup_patterns": [
+    {
+      "pattern": "[^A-Za-z0-9\\s\\-\\']",
+      "replacement": ""
+    },
+    {
+      "pattern": "\\s+",
+      "replacement": " "
+    }
+  ],
+  "id_cleanup_patterns": [
+    {
+      "pattern": "[^A-Za-z0-9]",
+      "replacement": ""
+    }
+  ]
+}

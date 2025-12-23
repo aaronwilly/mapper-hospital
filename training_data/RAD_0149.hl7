@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054940||ORU^R01|MSG401591149|P|2.5.1
+PID|1||MR150139^^^HospitalMRN||Brown^Isabella||20251118|F||||||PH2017493217
+PV1|1|O
+ORC|RE|ORD050043149
+OBR|1|ORD483764149|ACC74767544|US^Abdomen|||20251118054940|||||||||Radiologist^Reporting||||||||||20251118054940
+OBX|1|TX|RADREPORT||Mild degenerative changes without acute osseous abnormality.||||||F
+OBX|2|TX|IMPRESSION||Impression: Mild degenerative changes without acute osseous abnormality.||||||C

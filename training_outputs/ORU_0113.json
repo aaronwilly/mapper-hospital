@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "2497984",
+    "dob": "1990-12-05",
+    "gender": "F",
+    "address": "7247 Maple Dr, Dayton, Mt 73499",
+    "phone": "(977)728-7126",
+    "name": "Dorothy Lee"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-24 16:57:27",
+    "encounter_number": "18600"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "18600",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-07-03 03:39:24",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-03 03:54:24",
+    "reported_datetime": "2025-07-03 04:24:24",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 96.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 96.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 142.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 3.39,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "L",
+      "notes": "Low"
+    }
+  ]
+}

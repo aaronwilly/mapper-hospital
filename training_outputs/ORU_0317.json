@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "2295356",
+    "dob": "1945-09-01",
+    "gender": "M",
+    "address": "7684 2Nd St, Madison, Sd 94133",
+    "phone": "(614)589-3700",
+    "name": "Mark White"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-15 09:13:13",
+    "encounter_number": "94757"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "94757",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-09-27 19:54:45",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-27 20:09:45",
+    "reported_datetime": "2025-09-27 20:39:45",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 11.43,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "L",
+      "notes": "Low"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 6.25,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "H",
+      "notes": "High"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 432.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 10.5,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

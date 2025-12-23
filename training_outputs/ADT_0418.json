@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000318",
+    "name": "First318 Last318",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "318 Main St, City318, ST 80000",
+    "phone": "5550318"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD8",
+    "referring_provider": "Dr. PHYSICIAN318 (ID: 1234)",
+    "admission_datetime": "2025-01-01 13:18:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Update)",
+    "collection_datetime": "2025-01-01 13:18:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 13:18:00",
+    "message_type": "ADT^A08",
+    "message_control_id": "MSG000318",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

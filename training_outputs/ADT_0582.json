@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000482",
+    "name": "First482 Last482",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "482 Main St, City482, ST 80000",
+    "phone": "5550482"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD2",
+    "referring_provider": "Dr. PHYSICIAN482 (ID: 1234)",
+    "admission_datetime": "2025-01-01 16:02:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Transfer)",
+    "collection_datetime": "2025-01-01 16:02:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 16:02:00",
+    "message_type": "ADT^A02",
+    "message_control_id": "MSG000482",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

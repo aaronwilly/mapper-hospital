@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4872547",
+    "dob": "1951-06-01",
+    "gender": "F",
+    "address": "2215 Main St, Riverton, Wa 16927",
+    "phone": "(269)710-1438",
+    "name": "Susan Taylor"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-28 00:43:59",
+    "encounter_number": "99024"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "99024",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-07-23 19:14:17",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-23 19:29:17",
+    "reported_datetime": "2025-07-23 19:59:17",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 1.23,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

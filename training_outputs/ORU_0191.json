@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "3806547",
+    "dob": "1988-11-14",
+    "gender": "F",
+    "address": "9475 Sunset Blvd, Clayton, Mi 17120",
+    "phone": "(857)470-2900",
+    "name": "Nancy Lee"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-10-05 05:51:04",
+    "encounter_number": "62264"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "62264",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-09-11 08:55:02",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-11 09:10:02",
+    "reported_datetime": "2025-09-11 09:40:02",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 2.57,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

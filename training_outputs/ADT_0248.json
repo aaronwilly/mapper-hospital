@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000148",
+    "name": "First148 Last148",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "148 Main St, City148, ST 80000",
+    "phone": "5550148"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD8",
+    "referring_provider": "Dr. PHYSICIAN148 (ID: 1234)",
+    "admission_datetime": "2025-01-01 10:28:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Register)",
+    "collection_datetime": "2025-01-01 10:28:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 10:28:00",
+    "message_type": "ADT^A04",
+    "message_control_id": "MSG000148",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

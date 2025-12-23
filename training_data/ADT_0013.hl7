@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301101300||ADT^A03|MSG000013|P|2.3
+EVN|A03|20250301101300
+PID|1||PAT000013||Last13^First13||19700101|M|||13 Main St^^City13^ST^80000||5550013
+PV1|1|I|WARD3^13^3|ICU||||1234^Physician13^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Pneumonia. Treatment provided: Observation. Condition improved and the patient was discharged.
+IN1|1|POS|PLN00013|Kaiser|100 Health Ln^^Denver^CO^80202|3035550013|Kaiser Support|Kaiser Group|20250301101300|20250301101300|PAT000013|Self|20250301101300|Active
+IN2|13|SUB000013|SubscriberLast13^SubscriberFirst13|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00013|EmployerName13
+IN3|13|CERT00013|20250301101300|20250301101300|Kaiser Certification|Eligible|Full Coverage|POS

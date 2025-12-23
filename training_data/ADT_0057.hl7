@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301105700||ADT^A03|MSG000057|P|2.3
+EVN|A03|20250301105700
+PID|1||PAT000057||Last57^First57||19700101|M|||57 Main St^^City57^ST^80000||5550057
+PV1|1|I|WARD7^27^2|ICU||||1234^Physician57^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Allergy. Treatment provided: Pain Management. Condition improved and the patient was discharged.
+IN1|1|POS|PLN00057|United Health|100 Health Ln^^Denver^CO^80202|3035550057|United Health Support|United Health Group|20250301105700|20250301105700|PAT000057|Self|20250301105700|Active
+IN2|57|SUB000057|SubscriberLast57^SubscriberFirst57|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00057|EmployerName57
+IN3|57|CERT00057|20250301105700|20250301105700|United Health Certification|Eligible|Full Coverage|POS

@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "2458591",
+    "dob": "1954-10-24",
+    "gender": "M",
+    "address": "123 Mousehole Ln, Fort Wayne, IN 46808",
+    "phone": "(438)717-1434",
+    "name": "Minnie S. Mouse"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-10-03 23:05:02",
+    "encounter_number": "81426"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "81426",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-09-05 22:30:32",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-05 22:45:32",
+    "reported_datetime": "2025-09-05 23:15:32",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 1.28,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "9084065",
+    "dob": "1981-04-23",
+    "gender": "F",
+    "address": "5559 Hillcrest Rd, Riverton, Ne 19869",
+    "phone": "(344)972-4696",
+    "name": "Helen Clark"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-17 08:16:34",
+    "encounter_number": "83048"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "83048",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-09-07 03:12:34",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-07 03:27:34",
+    "reported_datetime": "2025-09-07 03:57:34",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 15.7,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.64,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 205.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 7.3,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "patient": {
+    "patient_id": "MR332966",
+    "name": "Sara Wilson",
+    "dob": "2025-11-18",
+    "gender": "M"
+  },
+  "visit": {
+    "visit_type": "Outpatient"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "ORD014314186",
+    "lab_test_ordered": "Extremity (PET)",
+    "collection_datetime": "2025-11-18 05:50:17",
+    "ordering_provider": "Dr. Reporting (ID: Radiologist)",
+    "cpt_loinc_code": "PET"
+  },
+  "lab_results": [
+    {
+      "test_name": "Radiology Report",
+      "notes": "Findings suspicious for acute appendicitis."
+    },
+    {
+      "test_name": "Impression",
+      "notes": "Impression: Findings suspicious for acute appendicitis."
+    }
+  ]
+}

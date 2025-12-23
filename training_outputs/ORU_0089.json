@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "6882609",
+    "dob": "1944-01-10",
+    "gender": "M",
+    "address": "7025 Pine Rd, Arlington, De 37082",
+    "phone": "(411)260-6747",
+    "name": "Anthony White"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-10-02 01:00:52",
+    "encounter_number": "80617"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "80617",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-07-29 13:00:42",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-29 13:15:42",
+    "reported_datetime": "2025-07-29 13:45:42",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 192.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

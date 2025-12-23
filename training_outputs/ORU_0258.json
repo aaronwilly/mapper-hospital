@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4250925",
+    "dob": "1948-08-04",
+    "gender": "F",
+    "address": "9278 5Th Ave, Ashland, Pa 84074",
+    "phone": "(379)266-3101",
+    "name": "Linda Moore"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-10-08 18:06:21",
+    "encounter_number": "44029"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "44029",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-09-16 21:54:13",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-16 22:09:13",
+    "reported_datetime": "2025-09-16 22:39:13",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 116.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

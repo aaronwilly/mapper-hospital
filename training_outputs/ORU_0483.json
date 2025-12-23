@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "3719366",
+    "dob": "1950-05-12",
+    "gender": "M",
+    "address": "9938 Hillcrest Rd, Springfield, Ca 59469",
+    "phone": "(339)200-5705",
+    "name": "Matthew Davis"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-24 04:54:24",
+    "encounter_number": "98804"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "98804",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-06-19 03:37:44",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-19 03:52:44",
+    "reported_datetime": "2025-06-19 04:22:44",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.92,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

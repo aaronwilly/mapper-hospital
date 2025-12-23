@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301113800||ADT^A03|MSG000098|P|2.3
+EVN|A03|20250301113800
+PID|1||PAT000098||Last98^First98||19700101|M|||98 Main St^^City98^ST^80000||5550098
+PV1|1|I|WARD8^8^3|ICU||||1234^Physician98^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Asthma. Treatment provided: Steroids. Condition improved and the patient was discharged.
+IN1|1|HMO|PLN00098|Cigna|100 Health Ln^^Denver^CO^80202|3035550098|Cigna Support|Cigna Group|20250301113800|20250301113800|PAT000098|Self|20250301113800|Active
+IN2|98|SUB000098|SubscriberLast98^SubscriberFirst98|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00098|EmployerName98
+IN3|98|CERT00098|20250301113800|20250301113800|Cigna Certification|Eligible|Full Coverage|HMO

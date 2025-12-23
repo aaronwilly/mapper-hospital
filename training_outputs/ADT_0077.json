@@ -1,0 +1,66 @@
+{
+  "patient": {
+    "patient_id": "PAT000077",
+    "name": "First77 Last77",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "77 Main St, City77, ST 80000",
+    "phone": "5550077"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD7",
+    "referring_provider": "Dr. PHYSICIAN77 (ID: 1234)",
+    "admission_datetime": "2025-03-01 11:17:00"
+  },
+  "order": {
+    "special_note": "Patient treated for Fracture. Treatment provided: Bronchodilators. Condition improved and the patient was discharged.",
+    "order_control": "ADT Event (Discharge)",
+    "collection_datetime": "2025-03-01 11:17:00",
+    "observation_identifier": {
+      "code": "DSUM",
+      "description": "DischargeSummary"
+    }
+  },
+  "insurance_results": [
+    {
+      "plan_type": "HMO",
+      "plan_id": "PLN00077",
+      "insurance_company": "Blue Cross",
+      "insurance_address": "100 Health Ln, Denver, CO 80202",
+      "policy_effective_date": "2025-03-01 11:17:00",
+      "segment_type": "IN1"
+    },
+    {
+      "subscriber_id": "SUB000077",
+      "subscriber_name": "Subscriberfirst77 Subscriberlast77",
+      "subscriber_dob": "1970-01-01",
+      "subscriber_gender": "M",
+      "subscriber_address": "123 Employer Rd, Denver, CO 80203",
+      "employer_id": "EMP00077",
+      "employer_name": "EmployerName77",
+      "segment_type": "IN2"
+    },
+    {
+      "certification_number": "CERT00077",
+      "certification_begin_date": "2025-03-01 11:17:00",
+      "certification_end_date": "2025-03-01 11:17:00",
+      "certification_agency": "Blue Cross Certification",
+      "certification_status": "Eligible",
+      "coverage_type": "Full Coverage",
+      "plan_type": "HMO",
+      "segment_type": "IN3"
+    }
+  ],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-03-01 11:17:00",
+    "message_type": "ADT^A03",
+    "message_control_id": "MSG000077",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

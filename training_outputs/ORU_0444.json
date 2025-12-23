@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "3507958",
+    "dob": "1997-10-31",
+    "gender": "F",
+    "address": "3239 5Th Ave, Madison, La 20888",
+    "phone": "(563)817-9105",
+    "name": "Lisa Gonzalez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-21 01:15:09",
+    "encounter_number": "64753"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "64753",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-08-06 12:32:31",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-06 12:47:31",
+    "reported_datetime": "2025-08-06 13:17:31",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 75.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 95.19,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "L",
+      "notes": "Low"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 141.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 3.94,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

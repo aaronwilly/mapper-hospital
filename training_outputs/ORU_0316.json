@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "2006646",
+    "dob": "1950-02-25",
+    "gender": "F",
+    "address": "536 4Th St, Milton, Hi 75967",
+    "phone": "(364)211-7494",
+    "name": "Patricia Jones"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-19 06:12:18",
+    "encounter_number": "82634"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "82634",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-09-01 14:28:09",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-01 14:43:09",
+    "reported_datetime": "2025-09-01 15:13:09",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 2.54,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

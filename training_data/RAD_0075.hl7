@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054826||ORU^R01|MSG45006675|P|2.5.1
+PID|1||MR564388^^^HospitalMRN||Thomas^Emma||20251118|F||||||PH3757340603
+PV1|1|O
+ORC|RE|ORD67531875
+OBR|1|ORD81370675|ACC87421182|US^Chest|||20251118054826|||||||||Radiologist^Reporting||||||||||20251118054826
+OBX|1|TX|RADREPORT||Moderate cardiomegaly; recommend clinical correlation.||||||F
+OBX|2|TX|IMPRESSION||Impression: Moderate cardiomegaly; recommend clinical correlation.||||||F

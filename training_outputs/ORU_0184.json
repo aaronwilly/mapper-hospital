@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "3865574",
+    "dob": "1982-06-19",
+    "gender": "F",
+    "address": "5721 4Th St, Arlington, De 76577",
+    "phone": "(305)615-2752",
+    "name": "Susan Ramirez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-22 23:05:59",
+    "encounter_number": "19296"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "19296",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-07-27 07:41:33",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-27 07:56:33",
+    "reported_datetime": "2025-07-27 08:26:33",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.56,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "8085830",
+    "dob": "1948-09-20",
+    "gender": "M",
+    "address": "5167 Highland Ave, Milton, Ok 34112",
+    "phone": "(207)368-5105",
+    "name": "Mark Hernandez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-10-08 05:01:05",
+    "encounter_number": "53850"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "53850",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-08-06 00:45:26",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-06 01:00:26",
+    "reported_datetime": "2025-08-06 01:30:26",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 83.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 95.14,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "L",
+      "notes": "Low"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 144.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 3.5,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

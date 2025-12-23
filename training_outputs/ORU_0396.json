@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "5193310",
+    "dob": "1992-11-08",
+    "gender": "M",
+    "address": "9337 5Th Ave, Clinton, Tx 21923",
+    "phone": "(579)223-7378",
+    "name": "David Martin"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-24 15:43:02",
+    "encounter_number": "31152"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "31152",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-08-11 15:28:17",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-11 15:43:17",
+    "reported_datetime": "2025-08-11 16:13:17",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 66.87,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "L",
+      "notes": "Low"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 106.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 138.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 5.06,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

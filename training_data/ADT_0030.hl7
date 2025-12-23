@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301103000||ADT^A03|MSG000030|P|2.3
+EVN|A03|20250301103000
+PID|1||PAT000030||Last30^First30||19700101|M|||30 Main St^^City30^ST^80000||5550030
+PV1|1|I|WARD0^0^0|ICU||||1234^Physician30^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Flu. Treatment provided: Antibiotics. Condition improved and the patient was discharged.
+IN1|1|EPO|PLN00030|United Health|100 Health Ln^^Denver^CO^80202|3035550030|United Health Support|United Health Group|20250301103000|20250301103000|PAT000030|Self|20250301103000|Active
+IN2|30|SUB000030|SubscriberLast30^SubscriberFirst30|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00030|EmployerName30
+IN3|30|CERT00030|20250301103000|20250301103000|United Health Certification|Eligible|Full Coverage|EPO

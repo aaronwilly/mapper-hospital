@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "3751899",
+    "dob": "1961-11-02",
+    "gender": "F",
+    "address": "2736 Highland Ave, Greenville, Pa 78692",
+    "phone": "(403)781-3286",
+    "name": "Dorothy Smith"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-19 10:36:57",
+    "encounter_number": "17051"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "17051",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-08-13 08:19:40",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-13 08:34:40",
+    "reported_datetime": "2025-08-13 09:04:40",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 51.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

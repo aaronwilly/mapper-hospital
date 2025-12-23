@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "9212178",
+    "dob": "1960-06-11",
+    "gender": "F",
+    "address": "5144 4Th St, Georgetown, Ri 61451",
+    "phone": "(801)316-6700",
+    "name": "Lisa Ramirez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-13 06:04:31",
+    "encounter_number": "90918"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "90918",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-07-27 19:39:35",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-27 19:54:35",
+    "reported_datetime": "2025-07-27 20:24:35",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 1.65,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

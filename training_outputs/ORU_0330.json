@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "2280314",
+    "dob": "1988-12-03",
+    "gender": "F",
+    "address": "6889 Park Ave, Dayton, Md 93040",
+    "phone": "(661)364-3945",
+    "name": "Patricia Taylor"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-10-10 16:14:24",
+    "encounter_number": "96463"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "96463",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-09-25 10:15:51",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-25 10:30:51",
+    "reported_datetime": "2025-09-25 11:00:51",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 16.08,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 4.39,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 119.65,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "L",
+      "notes": "Low"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 10.07,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

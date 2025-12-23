@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "1981641",
+    "dob": "1994-09-05",
+    "gender": "F",
+    "address": "5247 2Nd St, Dayton, Ut 27759",
+    "phone": "(565)367-1866",
+    "name": "Linda Jackson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-29 07:28:17",
+    "encounter_number": "93394"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "93394",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-08-03 23:28:56",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-03 23:43:56",
+    "reported_datetime": "2025-08-04 00:13:56",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 46.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

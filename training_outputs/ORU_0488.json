@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "9279258",
+    "dob": "1997-07-16",
+    "gender": "F",
+    "address": "1320 5Th Ave, Clinton, Me 90844",
+    "phone": "(945)581-8682",
+    "name": "Helen Garcia"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-22 02:24:31",
+    "encounter_number": "81817"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "81817",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-08-04 17:04:49",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-04 17:19:49",
+    "reported_datetime": "2025-08-04 17:49:49",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 199.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

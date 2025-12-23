@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "2014499",
+    "dob": "1936-12-23",
+    "gender": "F",
+    "address": "6530 3Rd St, Greenville, Sc 75673",
+    "phone": "(985)625-7939",
+    "name": "Barbara Johnson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-28 19:44:40",
+    "encounter_number": "93956"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "93956",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-09-05 19:42:06",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-05 19:57:06",
+    "reported_datetime": "2025-09-05 20:27:06",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 74.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 102.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 145.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 3.61,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

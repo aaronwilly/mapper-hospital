@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "2681206",
+    "dob": "1991-01-01",
+    "gender": "F",
+    "address": "5875 Cedar Ln, Fairview, Ne 81667",
+    "phone": "(390)970-1356",
+    "name": "Jennifer Hernandez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-15 00:17:43",
+    "encounter_number": "69827"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "69827",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-08-11 13:52:36",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-11 14:07:36",
+    "reported_datetime": "2025-08-11 14:37:36",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.64,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

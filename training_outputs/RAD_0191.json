@@ -1,0 +1,29 @@
+{
+  "patient": {
+    "patient_id": "MR120530",
+    "name": "Thomas Hernandez",
+    "dob": "2025-11-18",
+    "gender": "F"
+  },
+  "visit": {
+    "visit_type": "Outpatient"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "ORD489138191",
+    "lab_test_ordered": "Abdomen (XR)",
+    "collection_datetime": "2025-11-18 05:50:22",
+    "ordering_provider": "Dr. Reporting (ID: Radiologist)",
+    "cpt_loinc_code": "XR"
+  },
+  "lab_results": [
+    {
+      "test_name": "Radiology Report",
+      "notes": "Moderate cardiomegaly; recommend clinical correlation."
+    },
+    {
+      "test_name": "Impression",
+      "notes": "Impression: Moderate cardiomegaly; recommend clinical correlation."
+    }
+  ]
+}

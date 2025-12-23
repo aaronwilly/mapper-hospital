@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301113600||ADT^A03|MSG000096|P|2.3
+EVN|A03|20250301113600
+PID|1||PAT000096||Last96^First96||19700101|M|||96 Main St^^City96^ST^80000||5550096
+PV1|1|I|WARD6^6^1|ICU||||1234^Physician96^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Hypertension. Treatment provided: Antibiotics. Condition improved and the patient was discharged.
+IN1|1|EPO|PLN00096|Kaiser|100 Health Ln^^Denver^CO^80202|3035550096|Kaiser Support|Kaiser Group|20250301113600|20250301113600|PAT000096|Self|20250301113600|Active
+IN2|96|SUB000096|SubscriberLast96^SubscriberFirst96|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00096|EmployerName96
+IN3|96|CERT00096|20250301113600|20250301113600|Kaiser Certification|Eligible|Full Coverage|EPO

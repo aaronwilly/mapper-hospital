@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054922||ORU^R01|MSG600777131|P|2.5.1
+PID|1||MR642385^^^HospitalMRN||Martinez^Michael||20251118|M||||||PH9814840167
+PV1|1|O
+ORC|RE|ORD814337131
+OBR|1|ORD536720131|ACC45545102|NM^Extremity|||20251118054922|||||||||Radiologist^Reporting||||||||||20251118054922
+OBX|1|TX|RADREPORT||Moderate cardiomegaly; recommend clinical correlation.||||||F
+OBX|2|TX|IMPRESSION||Impression: Moderate cardiomegaly; recommend clinical correlation.||||||F

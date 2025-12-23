@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "5819172",
+    "dob": "1978-12-22",
+    "gender": "F",
+    "address": "4686 5Th Ave, Springfield, Wv 21725",
+    "phone": "(867)787-4804",
+    "name": "Lisa Miller"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-17 21:23:15",
+    "encounter_number": "32946"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "32946",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-07-02 04:42:33",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-02 04:57:33",
+    "reported_datetime": "2025-07-02 05:27:33",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.7,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "H",
+      "notes": "High"
+    }
+  ]
+}

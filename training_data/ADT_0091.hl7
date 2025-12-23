@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301113100||ADT^A03|MSG000091|P|2.3
+EVN|A03|20250301113100
+PID|1||PAT000091||Last91^First91||19700101|M|||91 Main St^^City91^ST^80000||5550091
+PV1|1|I|WARD1^1^1|ICU||||1234^Physician91^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Fracture. Treatment provided: Insulin. Condition improved and the patient was discharged.
+IN1|1|HMO|PLN00091|Blue Cross|100 Health Ln^^Denver^CO^80202|3035550091|Blue Cross Support|Blue Cross Group|20250301113100|20250301113100|PAT000091|Self|20250301113100|Active
+IN2|91|SUB000091|SubscriberLast91^SubscriberFirst91|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00091|EmployerName91
+IN3|91|CERT00091|20250301113100|20250301113100|Blue Cross Certification|Eligible|Full Coverage|HMO

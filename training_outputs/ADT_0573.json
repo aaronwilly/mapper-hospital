@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000473",
+    "name": "First473 Last473",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "473 Main St, City473, ST 80000",
+    "phone": "5550473"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD3",
+    "referring_provider": "Dr. PHYSICIAN473 (ID: 1234)",
+    "admission_datetime": "2025-01-01 15:53:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Pre-admit)",
+    "collection_datetime": "2025-01-01 15:53:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 15:53:00",
+    "message_type": "ADT^A05",
+    "message_control_id": "MSG000473",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

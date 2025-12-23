@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054750||ORU^R01|MSG67220739|P|2.5.1
+PID|1||MR579918^^^HospitalMRN||Davis^Matthew||20251118|M||||||PH9087178202
+PV1|1|O
+ORC|RE|ORD69346539
+OBR|1|ORD32616639|ACC52837670|MR^Neck|||20251118054750|||||||||Radiologist^Reporting||||||||||20251118054750
+OBX|1|TX|RADREPORT||No acute fracture identified.||||||F
+OBX|2|TX|IMPRESSION||Impression: No acute fracture identified.||||||C

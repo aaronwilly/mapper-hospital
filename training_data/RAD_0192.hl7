@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118055023||ORU^R01|MSG828634192|P|2.5.1
+PID|1||MR111934^^^HospitalMRN||Anderson^Grace||20251118|F||||||PH3394742014
+PV1|1|O
+ORC|RE|ORD630639192
+OBR|1|ORD004278192|ACC44089626|XR^Neck|||20251118055023|||||||||Radiologist^Reporting||||||||||20251118055023
+OBX|1|TX|RADREPORT||Acute displaced fracture through the distal radius.||||||F
+OBX|2|TX|IMPRESSION||Impression: Acute displaced fracture through the distal radius.||||||F

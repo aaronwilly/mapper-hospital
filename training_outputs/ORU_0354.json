@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "7365080",
+    "dob": "1946-08-11",
+    "gender": "M",
+    "address": "306 3Rd St, Clinton, Ar 60741",
+    "phone": "(984)586-3051",
+    "name": "Thomas Martin"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-18 07:12:18",
+    "encounter_number": "82029"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "82029",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-06-18 00:19:49",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-06-18 00:34:49",
+    "reported_datetime": "2025-06-18 01:04:49",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 17.05,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 4.18,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 112.42,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "L",
+      "notes": "Low"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 7.75,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

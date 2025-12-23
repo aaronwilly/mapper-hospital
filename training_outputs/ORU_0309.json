@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "1262370",
+    "dob": "1959-07-30",
+    "gender": "F",
+    "address": "9566 Oak Ave, Oakland, Wa 60067",
+    "phone": "(869)463-4377",
+    "name": "Linda Rodriguez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-10-03 10:56:22",
+    "encounter_number": "45231"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "45231",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-09-21 06:30:18",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-21 06:45:18",
+    "reported_datetime": "2025-09-21 07:15:18",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.77,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

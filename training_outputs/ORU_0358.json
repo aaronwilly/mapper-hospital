@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "7397002",
+    "dob": "1965-11-11",
+    "gender": "F",
+    "address": "3913 Pine Rd, Dayton, Al 46791",
+    "phone": "(898)480-2401",
+    "name": "Linda Walker"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-16 02:58:57",
+    "encounter_number": "48774"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "48774",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-07-24 12:45:34",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-24 13:00:34",
+    "reported_datetime": "2025-07-24 13:30:34",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 16.46,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 4.25,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 314.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 9.93,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

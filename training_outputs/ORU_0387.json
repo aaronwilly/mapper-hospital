@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "1451244",
+    "dob": "1987-11-25",
+    "gender": "M",
+    "address": "9980 Pine Rd, Milton, In 58382",
+    "phone": "(570)548-9215",
+    "name": "David Taylor"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-21 00:55:49",
+    "encounter_number": "62190"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "62190",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-08-08 15:54:06",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-08 16:09:06",
+    "reported_datetime": "2025-08-08 16:39:06",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 80.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 98.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 139.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 4.58,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

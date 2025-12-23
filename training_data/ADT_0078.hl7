@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301111800||ADT^A03|MSG000078|P|2.3
+EVN|A03|20250301111800
+PID|1||PAT000078||Last78^First78||19700101|M|||78 Main St^^City78^ST^80000||5550078
+PV1|1|I|WARD8^18^3|ICU||||1234^Physician78^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Asthma. Treatment provided: Antihistamines. Condition improved and the patient was discharged.
+IN1|1|HMO|PLN00078|Blue Cross|100 Health Ln^^Denver^CO^80202|3035550078|Blue Cross Support|Blue Cross Group|20250301111800|20250301111800|PAT000078|Self|20250301111800|Active
+IN2|78|SUB000078|SubscriberLast78^SubscriberFirst78|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00078|EmployerName78
+IN3|78|CERT00078|20250301111800|20250301111800|Blue Cross Certification|Eligible|Full Coverage|HMO

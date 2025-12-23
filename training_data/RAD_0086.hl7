@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054837||ORU^R01|MSG25569386|P|2.5.1
+PID|1||MR551549^^^HospitalMRN||Wilson^Michael||20251118|F||||||PH7318127915
+PV1|1|O
+ORC|RE|ORD78660386
+OBR|1|ORD79462986|ACC88460236|PET^Head|||20251118054837|||||||||Radiologist^Reporting||||||||||20251118054837
+OBX|1|TX|RADREPORT||No acute intracranial hemorrhage or mass effect identified.||||||F
+OBX|2|TX|IMPRESSION||Impression: No acute intracranial hemorrhage or mass effect identified.||||||F

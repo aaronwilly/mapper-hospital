@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301111000||ADT^A03|MSG000070|P|2.3
+EVN|A03|20250301111000
+PID|1||PAT000070||Last70^First70||19700101|M|||70 Main St^^City70^ST^80000||5550070
+PV1|1|I|WARD0^10^0|ICU||||1234^Physician70^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Hypertension. Treatment provided: Antibiotics. Condition improved and the patient was discharged.
+IN1|1|HMO|PLN00070|Blue Cross|100 Health Ln^^Denver^CO^80202|3035550070|Blue Cross Support|Blue Cross Group|20250301111000|20250301111000|PAT000070|Self|20250301111000|Active
+IN2|70|SUB000070|SubscriberLast70^SubscriberFirst70|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00070|EmployerName70
+IN3|70|CERT00070|20250301111000|20250301111000|Blue Cross Certification|Eligible|Full Coverage|HMO

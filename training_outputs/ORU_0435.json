@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "5130100",
+    "dob": "1952-01-04",
+    "gender": "M",
+    "address": "4240 Highland Ave, Dayton, Nc 99180",
+    "phone": "(784)927-6074",
+    "name": "Robert Martin"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-09 22:57:29",
+    "encounter_number": "45732"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "45732",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-08-23 12:37:14",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-23 12:52:14",
+    "reported_datetime": "2025-08-23 13:22:14",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.0,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

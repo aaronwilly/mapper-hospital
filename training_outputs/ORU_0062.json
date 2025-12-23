@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "7133857",
+    "dob": "1940-01-22",
+    "gender": "F",
+    "address": "2373 Maple Dr, Arlington, Nm 62610",
+    "phone": "(712)241-1742",
+    "name": "Margaret Walker"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-10-06 10:37:11",
+    "encounter_number": "72094"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "72094",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-06-18 03:58:35",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-18 04:13:35",
+    "reported_datetime": "2025-06-18 04:43:35",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 4.46,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

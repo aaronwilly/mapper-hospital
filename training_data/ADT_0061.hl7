@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301110100||ADT^A03|MSG000061|P|2.3
+EVN|A03|20250301110100
+PID|1||PAT000061||Last61^First61||19700101|M|||61 Main St^^City61^ST^80000||5550061
+PV1|1|I|WARD1^1^1|ICU||||1234^Physician61^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Headache. Treatment provided: Antihistamines. Condition improved and the patient was discharged.
+IN1|1|HMO|PLN00061|Blue Cross|100 Health Ln^^Denver^CO^80202|3035550061|Blue Cross Support|Blue Cross Group|20250301110100|20250301110100|PAT000061|Self|20250301110100|Active
+IN2|61|SUB000061|SubscriberLast61^SubscriberFirst61|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00061|EmployerName61
+IN3|61|CERT00061|20250301110100|20250301110100|Blue Cross Certification|Eligible|Full Coverage|HMO

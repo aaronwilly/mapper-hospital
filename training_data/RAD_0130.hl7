@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054921||ORU^R01|MSG941460130|P|2.5.1
+PID|1||MR451990^^^HospitalMRN||Gonzalez^Sam||20251118|M||||||PH3591872752
+PV1|1|O
+ORC|RE|ORD764464130
+OBR|1|ORD006936130|ACC27124610|US^Spine|||20251118054921|||||||||Radiologist^Reporting||||||||||20251118054921
+OBX|1|TX|RADREPORT||Normal study for age and technique.||||||F
+OBX|2|TX|IMPRESSION||Impression: Normal study for age and technique.||||||C

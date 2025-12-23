@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054855||ORU^R01|MSG157242104|P|2.5.1
+PID|1||MR076077^^^HospitalMRN||Brown^Linda||20251118|M||||||PH3379561817
+PV1|1|O
+ORC|RE|ORD437461104
+OBR|1|ORD264460104|ACC07044864|MR^Chest|||20251118054855|||||||||Radiologist^Reporting||||||||||20251118054855
+OBX|1|TX|RADREPORT||Acute displaced fracture through the distal radius.||||||F
+OBX|2|TX|IMPRESSION||Impression: Acute displaced fracture through the distal radius.||||||C

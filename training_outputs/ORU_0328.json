@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "7763214",
+    "dob": "1979-04-01",
+    "gender": "F",
+    "address": "8485 Pine Rd, Georgetown, Il 23051",
+    "phone": "(927)329-9261",
+    "name": "Nancy Garcia"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-20 01:44:24",
+    "encounter_number": "61381"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "61381",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-08-30 15:19:36",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-30 15:34:36",
+    "reported_datetime": "2025-08-30 16:04:36",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 90.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 98.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 146.42,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "H",
+      "notes": "High"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 3.3,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "L",
+      "notes": "Low"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "3483430",
+    "dob": "1960-12-23",
+    "gender": "M",
+    "address": "4735 Main St, Franklin, Mn 83864",
+    "phone": "(571)930-5771",
+    "name": "Anthony Jones"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-10 16:58:54",
+    "encounter_number": "84401"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "84401",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-07-16 12:00:33",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-16 12:15:33",
+    "reported_datetime": "2025-07-16 12:45:33",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.37,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

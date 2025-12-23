@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "5745250",
+    "dob": "1942-08-26",
+    "gender": "F",
+    "address": "4901 Riverview Dr, Arlington, Or 96499",
+    "phone": "(701)352-8316",
+    "name": "Betty Smith"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-25 10:10:47",
+    "encounter_number": "53573"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "53573",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-06-13 11:01:47",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-13 11:16:47",
+    "reported_datetime": "2025-06-13 11:46:47",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.24,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

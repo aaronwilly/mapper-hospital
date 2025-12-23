@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4572755",
+    "dob": "1948-07-03",
+    "gender": "M",
+    "address": "7666 Cedar Ln, Dayton, Sc 79824",
+    "phone": "(829)987-8106",
+    "name": "Charles Taylor"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-16 23:55:33",
+    "encounter_number": "17848"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "17848",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-09-22 13:59:37",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-22 14:14:37",
+    "reported_datetime": "2025-09-22 14:44:37",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.66,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

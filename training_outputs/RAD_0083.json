@@ -1,0 +1,29 @@
+{
+  "patient": {
+    "patient_id": "MR029344",
+    "name": "Olivia Davis",
+    "dob": "2025-11-18",
+    "gender": "M"
+  },
+  "visit": {
+    "visit_type": "Outpatient"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "ORD35802983",
+    "lab_test_ordered": "Spine (MR)",
+    "collection_datetime": "2025-11-18 05:48:34",
+    "ordering_provider": "Dr. Reporting (ID: Radiologist)",
+    "cpt_loinc_code": "MR"
+  },
+  "lab_results": [
+    {
+      "test_name": "Radiology Report",
+      "notes": "No acute cardiopulmonary disease identified."
+    },
+    {
+      "test_name": "Impression",
+      "notes": "Impression: No acute cardiopulmonary disease identified."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "patient": {
+    "patient_id": "MR920615",
+    "name": "Chloe Wilson",
+    "dob": "2025-11-18",
+    "gender": "M"
+  },
+  "visit": {
+    "visit_type": "Outpatient"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "ORD605765158",
+    "lab_test_ordered": "Spine (US)",
+    "collection_datetime": "2025-11-18 05:49:49",
+    "ordering_provider": "Dr. Reporting (ID: Radiologist)",
+    "cpt_loinc_code": "US"
+  },
+  "lab_results": [
+    {
+      "test_name": "Radiology Report",
+      "notes": "No acute fracture identified."
+    },
+    {
+      "test_name": "Impression",
+      "notes": "Impression: No acute fracture identified."
+    }
+  ]
+}

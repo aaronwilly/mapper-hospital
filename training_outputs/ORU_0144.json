@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "9116148",
+    "dob": "1985-01-08",
+    "gender": "M",
+    "address": "5034 4Th St, Madison, Wv 62183",
+    "phone": "(953)341-2951",
+    "name": "David Moore"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-10-03 06:29:07",
+    "encounter_number": "31206"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "31206",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-07-02 10:25:24",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-02 10:40:24",
+    "reported_datetime": "2025-07-02 11:10:24",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.54,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

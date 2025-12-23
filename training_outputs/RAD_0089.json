@@ -1,0 +1,29 @@
+{
+  "patient": {
+    "patient_id": "MR175371",
+    "name": "David Taylor",
+    "dob": "2025-11-18",
+    "gender": "F"
+  },
+  "visit": {
+    "visit_type": "Outpatient"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "ORD02536289",
+    "lab_test_ordered": "Abdomen (NM)",
+    "collection_datetime": "2025-11-18 05:48:40",
+    "ordering_provider": "Dr. Reporting (ID: Radiologist)",
+    "cpt_loinc_code": "NM"
+  },
+  "lab_results": [
+    {
+      "test_name": "Radiology Report",
+      "notes": "No acute cardiopulmonary disease identified."
+    },
+    {
+      "test_name": "Impression",
+      "notes": "Impression: No acute cardiopulmonary disease identified."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "patient": {
+    "patient_id": "MR623160",
+    "name": "Michael Jones",
+    "dob": "2025-11-18",
+    "gender": "F"
+  },
+  "visit": {
+    "visit_type": "Outpatient"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "ORD266756176",
+    "lab_test_ordered": "Spine (NM)",
+    "collection_datetime": "2025-11-18 05:50:07",
+    "ordering_provider": "Dr. Reporting (ID: Radiologist)",
+    "cpt_loinc_code": "NM"
+  },
+  "lab_results": [
+    {
+      "test_name": "Radiology Report",
+      "notes": "Right lower lobe consolidation consistent with pneumonia."
+    },
+    {
+      "test_name": "Impression",
+      "notes": "Impression: Right lower lobe consolidation consistent with pneumonia."
+    }
+  ]
+}

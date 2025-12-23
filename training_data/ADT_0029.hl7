@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301102900||ADT^A03|MSG000029|P|2.3
+EVN|A03|20250301102900
+PID|1||PAT000029||Last29^First29||19700101|M|||29 Main St^^City29^ST^80000||5550029
+PV1|1|I|WARD9^29^4|ICU||||1234^Physician29^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for COPD. Treatment provided: Rest. Condition improved and the patient was discharged.
+IN1|1|EPO|PLN00029|Cigna|100 Health Ln^^Denver^CO^80202|3035550029|Cigna Support|Cigna Group|20250301102900|20250301102900|PAT000029|Self|20250301102900|Active
+IN2|29|SUB000029|SubscriberLast29^SubscriberFirst29|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00029|EmployerName29
+IN3|29|CERT00029|20250301102900|20250301102900|Cigna Certification|Eligible|Full Coverage|EPO

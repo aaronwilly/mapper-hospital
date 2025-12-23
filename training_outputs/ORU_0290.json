@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "3447304",
+    "dob": "1940-10-07",
+    "gender": "M",
+    "address": "572 4Th St, Madison, Ma 75847",
+    "phone": "(905)326-5480",
+    "name": "Charles Martinez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-22 05:19:54",
+    "encounter_number": "92716"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "92716",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-10-03 10:36:58",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-10-03 10:51:58",
+    "reported_datetime": "2025-10-03 11:21:58",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.08,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

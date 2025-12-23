@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301100300||ADT^A03|MSG000003|P|2.3
+EVN|A03|20250301100300
+PID|1||PAT000003||Last3^First3||19700101|M|||3 Main St^^City3^ST^80000||5550003
+PV1|1|I|WARD3^3^3|ICU||||1234^Physician3^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for COVID-19. Treatment provided: Observation. Condition improved and the patient was discharged.
+IN1|1|POS|PLN00003|Blue Cross|100 Health Ln^^Denver^CO^80202|3035550003|Blue Cross Support|Blue Cross Group|20250301100300|20250301100300|PAT000003|Self|20250301100300|Active
+IN2|3|SUB000003|SubscriberLast3^SubscriberFirst3|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00003|EmployerName3
+IN3|3|CERT00003|20250301100300|20250301100300|Blue Cross Certification|Eligible|Full Coverage|POS

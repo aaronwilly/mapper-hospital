@@ -1,0 +1,29 @@
+{
+  "patient": {
+    "patient_id": "MR347203",
+    "name": "Isabella Davis",
+    "dob": "2025-11-18",
+    "gender": "M"
+  },
+  "visit": {
+    "visit_type": "Outpatient"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "ORD02536458",
+    "lab_test_ordered": "Pelvis (NM)",
+    "collection_datetime": "2025-11-18 05:48:09",
+    "ordering_provider": "Dr. Reporting (ID: Radiologist)",
+    "cpt_loinc_code": "NM"
+  },
+  "lab_results": [
+    {
+      "test_name": "Radiology Report",
+      "notes": "No acute fracture identified."
+    },
+    {
+      "test_name": "Impression",
+      "notes": "Impression: No acute fracture identified."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "1308508",
+    "dob": "1974-01-01",
+    "gender": "M",
+    "address": "9561 Highland Ave, Ashland, Nv 15699",
+    "phone": "(461)374-1984",
+    "name": "Matthew Thompson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-10-04 00:14:46",
+    "encounter_number": "45557"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "45557",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-10-02 08:35:43",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-10-02 08:50:43",
+    "reported_datetime": "2025-10-02 09:20:43",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 12.1,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.3,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 344.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 8.97,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

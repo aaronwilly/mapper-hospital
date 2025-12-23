@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "8588532",
+    "dob": "1967-12-19",
+    "gender": "F",
+    "address": "6374 2Nd St, Madison, Me 52730",
+    "phone": "(881)608-3180",
+    "name": "Susan White"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-24 15:14:54",
+    "encounter_number": "42244"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "42244",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-06-21 00:12:46",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-21 00:27:46",
+    "reported_datetime": "2025-06-21 00:57:46",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 79.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 98.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 143.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 3.98,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

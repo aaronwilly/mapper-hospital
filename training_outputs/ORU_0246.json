@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "7597913",
+    "dob": "1939-09-05",
+    "gender": "M",
+    "address": "617 5Th Ave, Dayton, Sd 29785",
+    "phone": "(788)259-9516",
+    "name": "Richard Johnson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-27 08:06:32",
+    "encounter_number": "99243"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "99243",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-06-16 10:12:54",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-06-16 10:27:54",
+    "reported_datetime": "2025-06-16 10:57:54",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 114.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

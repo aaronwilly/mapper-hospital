@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301111500||ADT^A03|MSG000075|P|2.3
+EVN|A03|20250301111500
+PID|1||PAT000075||Last75^First75||19700101|M|||75 Main St^^City75^ST^80000||5550075
+PV1|1|I|WARD5^15^0|ICU||||1234^Physician75^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for COPD. Treatment provided: Insulin. Condition improved and the patient was discharged.
+IN1|1|HMO|PLN00075|Humana|100 Health Ln^^Denver^CO^80202|3035550075|Humana Support|Humana Group|20250301111500|20250301111500|PAT000075|Self|20250301111500|Active
+IN2|75|SUB000075|SubscriberLast75^SubscriberFirst75|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00075|EmployerName75
+IN3|75|CERT00075|20250301111500|20250301111500|Humana Certification|Eligible|Full Coverage|HMO

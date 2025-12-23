@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4272848",
+    "dob": "1943-12-02",
+    "gender": "F",
+    "address": "2355 Riverview Dr, Centerville, Ok 76143",
+    "phone": "(232)330-9158",
+    "name": "Elizabeth Martin"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-10-01 02:45:58",
+    "encounter_number": "71184"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "71184",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-07-18 03:03:37",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-18 03:18:37",
+    "reported_datetime": "2025-07-18 03:48:37",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.51,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

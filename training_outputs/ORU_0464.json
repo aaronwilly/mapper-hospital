@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "6583525",
+    "dob": "1975-08-12",
+    "gender": "F",
+    "address": "7654 2Nd St, Milton, Ny 99173",
+    "phone": "(368)243-6627",
+    "name": "Helen Jones"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-10 23:59:15",
+    "encounter_number": "29012"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "29012",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-06-24 01:51:28",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-24 02:06:28",
+    "reported_datetime": "2025-06-24 02:36:28",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 68.23,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "L",
+      "notes": "Low"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 96.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 144.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 5.29,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "H",
+      "notes": "High"
+    }
+  ]
+}

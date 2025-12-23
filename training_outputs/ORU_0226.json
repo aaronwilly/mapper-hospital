@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "3358208",
+    "dob": "1986-08-12",
+    "gender": "F",
+    "address": "1843 4Th St, Oakland, Nm 25812",
+    "phone": "(734)880-9605",
+    "name": "Betty White"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-25 19:27:34",
+    "encounter_number": "41205"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "41205",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-06-26 01:28:15",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-06-26 01:43:15",
+    "reported_datetime": "2025-06-26 02:13:15",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 55.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

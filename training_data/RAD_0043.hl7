@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054754||ORU^R01|MSG95425543|P|2.5.1
+PID|1||MR503635^^^HospitalMRN||Wilson^Linda||20251118|F||||||PH4215228140
+PV1|1|O
+ORC|RE|ORD44532343
+OBR|1|ORD17754843|ACC80712668|CT^Pelvis|||20251118054754|||||||||Radiologist^Reporting||||||||||20251118054754
+OBX|1|TX|RADREPORT||Findings suspicious for acute appendicitis.||||||F
+OBX|2|TX|IMPRESSION||Impression: Findings suspicious for acute appendicitis.||||||C

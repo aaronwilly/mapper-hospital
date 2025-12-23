@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054803||ORU^R01|MSG18954652|P|2.5.1
+PID|1||MR400722^^^HospitalMRN||Anderson^Isabella||20251118|F||||||PH1477511783
+PV1|1|O
+ORC|RE|ORD80759152
+OBR|1|ORD82768652|ACC28028081|PET^Neck|||20251118054803|||||||||Radiologist^Reporting||||||||||20251118054803
+OBX|1|TX|RADREPORT||No acute fracture identified.||||||F
+OBX|2|TX|IMPRESSION||Impression: No acute fracture identified.||||||F

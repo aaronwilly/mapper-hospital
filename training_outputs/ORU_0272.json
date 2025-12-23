@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "6206200",
+    "dob": "1955-01-31",
+    "gender": "F",
+    "address": "3335 3Rd St, Oakland, Tx 70156",
+    "phone": "(482)406-1121",
+    "name": "Linda Martin"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-26 20:24:59",
+    "encounter_number": "62328"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "62328",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-06-16 02:01:14",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-16 02:16:14",
+    "reported_datetime": "2025-06-16 02:46:14",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 188.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

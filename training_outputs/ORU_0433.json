@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "7326133",
+    "dob": "2000-05-25",
+    "gender": "F",
+    "address": "8045 Main St, Clinton, Ct 52141",
+    "phone": "(774)695-7370",
+    "name": "Maria Wilson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-25 12:17:20",
+    "encounter_number": "99660"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "99660",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-09-16 19:29:54",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-16 19:44:54",
+    "reported_datetime": "2025-09-16 20:14:54",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 16.07,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 4.09,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 246.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 7.76,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

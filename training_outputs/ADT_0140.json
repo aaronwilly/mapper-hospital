@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000040",
+    "name": "First40 Last40",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "40 Main St, City40, ST 80000",
+    "phone": "5550040"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD0",
+    "referring_provider": "Dr. PHYSICIAN40 (ID: 1234)",
+    "admission_datetime": "2025-01-01 08:40:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Register)",
+    "collection_datetime": "2025-01-01 08:40:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 08:40:00",
+    "message_type": "ADT^A04",
+    "message_control_id": "MSG000040",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

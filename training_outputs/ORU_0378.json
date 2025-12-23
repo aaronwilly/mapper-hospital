@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "5203347",
+    "dob": "1946-04-20",
+    "gender": "F",
+    "address": "1980 3Rd St, Dayton, Nc 95471",
+    "phone": "(556)382-1414",
+    "name": "Nancy Sanchez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-13 05:46:34",
+    "encounter_number": "97823"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "97823",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-07-31 15:47:31",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-31 16:02:31",
+    "reported_datetime": "2025-07-31 16:32:31",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 4.48,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

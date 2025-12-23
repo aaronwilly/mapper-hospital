@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054715||ORU^R01|MSG9976734|P|2.5.1
+PID|1||MR842005^^^HospitalMRN||Anderson^Olivia||20251118|M||||||PH0700035245
+PV1|1|O
+ORC|RE|ORD7852444
+OBR|1|ORD7811514|ACC63480660|CT^Head|||20251118054715|||||||||Radiologist^Reporting||||||||||20251118054715
+OBX|1|TX|RADREPORT||Normal study for age and technique.||||||F
+OBX|2|TX|IMPRESSION||Impression: Normal study for age and technique.||||||C

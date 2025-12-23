@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301113700||ADT^A03|MSG000097|P|2.3
+EVN|A03|20250301113700
+PID|1||PAT000097||Last97^First97||19700101|M|||97 Main St^^City97^ST^80000||5550097
+PV1|1|I|WARD7^7^2|ICU||||1234^Physician97^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for COVID-19. Treatment provided: IV Fluids. Condition improved and the patient was discharged.
+IN1|1|HMO|PLN00097|Blue Cross|100 Health Ln^^Denver^CO^80202|3035550097|Blue Cross Support|Blue Cross Group|20250301113700|20250301113700|PAT000097|Self|20250301113700|Active
+IN2|97|SUB000097|SubscriberLast97^SubscriberFirst97|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00097|EmployerName97
+IN3|97|CERT00097|20250301113700|20250301113700|Blue Cross Certification|Eligible|Full Coverage|HMO

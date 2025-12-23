@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054724||ORU^R01|MSG69748513|P|2.5.1
+PID|1||MR808246^^^HospitalMRN||Davis^Robert||20251118|F||||||PH3434322585
+PV1|1|O
+ORC|RE|ORD51245213
+OBR|1|ORD53953413|ACC74024263|US^Extremity|||20251118054724|||||||||Radiologist^Reporting||||||||||20251118054724
+OBX|1|TX|RADREPORT||Right lower lobe consolidation consistent with pneumonia.||||||F
+OBX|2|TX|IMPRESSION||Impression: Right lower lobe consolidation consistent with pneumonia.||||||C

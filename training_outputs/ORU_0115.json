@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "8829893",
+    "dob": "1980-09-06",
+    "gender": "F",
+    "address": "8540 Riverview Dr, Arlington, Ms 86609",
+    "phone": "(304)207-9380",
+    "name": "Elizabeth Miller"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-10 09:07:12",
+    "encounter_number": "83591"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "83591",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-09-02 18:48:34",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-02 19:03:34",
+    "reported_datetime": "2025-09-02 19:33:34",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 163.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

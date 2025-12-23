@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4939985",
+    "dob": "1965-07-16",
+    "gender": "M",
+    "address": "5814 4Th St, Ashland, Pa 15965",
+    "phone": "(205)459-9266",
+    "name": "David Robinson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-28 11:43:53",
+    "encounter_number": "61733"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "61733",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-10-05 01:36:38",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-10-05 01:51:38",
+    "reported_datetime": "2025-10-05 02:21:38",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 4.21,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

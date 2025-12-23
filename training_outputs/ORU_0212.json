@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "3584093",
+    "dob": "1984-03-22",
+    "gender": "M",
+    "address": "4927 5Th Ave, Clayton, Sc 71936",
+    "phone": "(327)869-5713",
+    "name": "Anthony Smith"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-10-05 04:50:11",
+    "encounter_number": "94513"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "94513",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-08-08 20:18:58",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-08 20:33:58",
+    "reported_datetime": "2025-08-08 21:03:58",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 66.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4630984",
+    "dob": "1991-07-23",
+    "gender": "M",
+    "address": "5481 Maple Dr, Clinton, Vt 60930",
+    "phone": "(937)535-8501",
+    "name": "William Smith"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-21 16:43:43",
+    "encounter_number": "74445"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "74445",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-07-01 13:41:50",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-01 13:56:50",
+    "reported_datetime": "2025-07-01 14:26:50",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 7.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

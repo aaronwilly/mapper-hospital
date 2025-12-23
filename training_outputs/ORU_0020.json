@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "5074336",
+    "dob": "1998-08-24",
+    "gender": "M",
+    "address": "4951 Riverview Dr, Ashland, Pa 25866",
+    "phone": "(779)242-6688",
+    "name": "James Jackson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-27 09:15:12",
+    "encounter_number": "19038"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "19038",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-06-24 07:27:06",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-24 07:42:06",
+    "reported_datetime": "2025-06-24 08:12:06",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 15.5,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.41,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 417.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 5.89,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

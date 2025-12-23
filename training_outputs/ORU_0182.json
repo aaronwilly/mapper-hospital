@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "5752443",
+    "dob": "1956-04-14",
+    "gender": "F",
+    "address": "4021 Pine Rd, Riverton, Ma 90381",
+    "phone": "(546)753-8268",
+    "name": "Elizabeth Jones"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-10-06 21:41:23",
+    "encounter_number": "71700"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "71700",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-10-04 19:36:36",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-10-04 19:51:36",
+    "reported_datetime": "2025-10-04 20:21:36",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.43,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

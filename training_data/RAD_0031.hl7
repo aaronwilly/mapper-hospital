@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054742||ORU^R01|MSG05817431|P|2.5.1
+PID|1||MR807420^^^HospitalMRN||Garcia^Mia||20251118|M||||||PH8333840628
+PV1|1|O
+ORC|RE|ORD06274431
+OBR|1|ORD49121331|ACC31637204|US^Pelvis|||20251118054742|||||||||Radiologist^Reporting||||||||||20251118054742
+OBX|1|TX|RADREPORT||Right lower lobe consolidation consistent with pneumonia.||||||F
+OBX|2|TX|IMPRESSION||Impression: Right lower lobe consolidation consistent with pneumonia.||||||C

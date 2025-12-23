@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301112600||ADT^A03|MSG000086|P|2.3
+EVN|A03|20250301112600
+PID|1||PAT000086||Last86^First86||19700101|M|||86 Main St^^City86^ST^80000||5550086
+PV1|1|I|WARD6^26^1|ICU||||1234^Physician86^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Asthma. Treatment provided: Steroids. Condition improved and the patient was discharged.
+IN1|1|PPO|PLN00086|Humana|100 Health Ln^^Denver^CO^80202|3035550086|Humana Support|Humana Group|20250301112600|20250301112600|PAT000086|Self|20250301112600|Active
+IN2|86|SUB000086|SubscriberLast86^SubscriberFirst86|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00086|EmployerName86
+IN3|86|CERT00086|20250301112600|20250301112600|Humana Certification|Eligible|Full Coverage|PPO

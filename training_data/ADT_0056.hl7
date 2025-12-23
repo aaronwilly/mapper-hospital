@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301105600||ADT^A03|MSG000056|P|2.3
+EVN|A03|20250301105600
+PID|1||PAT000056||Last56^First56||19700101|M|||56 Main St^^City56^ST^80000||5550056
+PV1|1|I|WARD6^26^1|ICU||||1234^Physician56^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Flu. Treatment provided: Steroids. Condition improved and the patient was discharged.
+IN1|1|HMO|PLN00056|Kaiser|100 Health Ln^^Denver^CO^80202|3035550056|Kaiser Support|Kaiser Group|20250301105600|20250301105600|PAT000056|Self|20250301105600|Active
+IN2|56|SUB000056|SubscriberLast56^SubscriberFirst56|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00056|EmployerName56
+IN3|56|CERT00056|20250301105600|20250301105600|Kaiser Certification|Eligible|Full Coverage|HMO

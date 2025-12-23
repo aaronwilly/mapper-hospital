@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "2374659",
+    "dob": "1965-04-21",
+    "gender": "M",
+    "address": "1902 Cedar Ln, Milton, Ms 71727",
+    "phone": "(700)876-5341",
+    "name": "Daniel Martinez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-20 02:56:04",
+    "encounter_number": "60793"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "60793",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-09-17 06:30:55",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-17 06:45:55",
+    "reported_datetime": "2025-09-17 07:15:55",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 57.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000313",
+    "name": "First313 Last313",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "313 Main St, City313, ST 80000",
+    "phone": "5550313"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD3",
+    "referring_provider": "Dr. PHYSICIAN313 (ID: 1234)",
+    "admission_datetime": "2025-01-01 13:13:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Admit)",
+    "collection_datetime": "2025-01-01 13:13:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 13:13:00",
+    "message_type": "ADT^A01",
+    "message_control_id": "MSG000313",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

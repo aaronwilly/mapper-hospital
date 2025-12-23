@@ -1,0 +1,116 @@
+{% extends "base.html" %}
+
+{% block title %}Train Model{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h2>Train Model</h2>
+    
+    {% if success %}
+    <div class="alert alert-success">
+        {% if model_type %}
+            {{ model_type }} model trained successfully!
+        {% else %}
+            Model trained successfully with {{ num_samples }} training samples!
+        {% endif %}
+    </div>
+    {% endif %}
+    
+    {% if error %}
+    <div class="alert alert-error">{{ error }}</div>
+    {% endif %}
+    
+    <p>You currently have <strong>{{ num_samples }}</strong> training samples.</p>
+    <p>Recommended: At least 100-500 samples for good accuracy.</p>
+    
+    {% if split_info %}
+    <div class="alert alert-info">
+        <h4><i class="fas fa-cut"></i> Data Split Information</h4>
+        <p>Your data has been split into train/dev/test sets:</p>
+        <ul>
+            <li><strong>Training:</strong> {{ split_info.train|length }} files</li>
+            <li><strong>Development:</strong> {{ split_info.dev|length }} files</li>
+            <li><strong>Test:</strong> {{ split_info.test|length }} files</li>
+        </ul>
+        <p><em>Training will use only the training split to prevent data leakage.</em></p>
+    </div>
+    {% else %}
+    <div class="alert alert-warning">
+        <h4><i class="fas fa-exclamation-triangle"></i> No Data Split</h4>
+        <p>Your data has not been split yet. For better model evaluation, consider splitting your data first.</p>
+        <a href="/training/data-split" class="btn btn-warning">
+            <i class="fas fa-cut"></i> Split Data
+        </a>
+    </div>
+    {% endif %}
+    
+    <form method="POST" action="/training/train" style="margin-top: 2rem;" onsubmit="showTrainingLoader()">
+        <div class="form-group">
+            <label for="model_name">Model Name:</label>
+            <input type="text" id="model_name" name="model_name" placeholder="e.g., my_hl7_model" style="margin-bottom: 1rem; width: 100%; padding: 0.5rem;">
+            <small style="color: #666;">Leave empty for auto-generated name with timestamp</small>
+        </div>
+        
+        <div class="form-group">
+            <label for="model_type">Model Type:</label>
+            <select id="model_type" name="model_type" style="margin-bottom: 1rem;">
+                <option value="lstm">LSTM (Structured Data)</option>
+            </select>
+        </div>
+        
+        <button type="submit" class="btn btn-success" id="trainBtn">
+            <span id="trainBtnText">Train LSTM Model</span>
+            <span id="trainBtnLoader" style="display: none;">⏳ Training...</span>
+        </button>
+        <a href="/training/data" class="btn" style="background: #95a5a6; margin-left: 1rem;">View Training Data</a>
+    </form>
+</div>
+
+<div class="card">
+    <h3>LSTM Model</h3>
+    
+    <div>
+        <h4>LSTM (Structured Data)</h4>
+        <p>Uses LSTM (Long Short-Term Memory) neural networks optimized for structured HL7 message data.</p>
+        <ul style="margin-left: 2rem; margin-top: 1rem;">
+            <li>Designed specifically for structured HL7 data</li>
+            <li>Predicts actual field values (not just presence)</li>
+            <li>Character-level tokenization for better HL7 handling</li>
+            <li>Pure ML approach with no hardcoded extraction rules</li>
+        </ul>
+    </div>
+</div>
+
+<script>
+function showTrainingLoader() {
+    const btn = document.getElementById('trainBtn');
+    const btnText = document.getElementById('trainBtnText');
+    const btnLoader = document.getElementById('trainBtnLoader');
+    
+    // Disable button and show loading
+    btn.disabled = true;
+    btnText.style.display = 'none';
+    btnLoader.style.display = 'inline';
+    
+    // Add loading class for styling
+    btn.classList.add('loading');
+}
+</script>
+
+<style>
+.btn.loading {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+#trainBtnLoader {
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.5; }
+    100% { opacity: 1; }
+}
+</style>
+{% endblock %}

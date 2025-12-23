@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "6926811",
+    "dob": "1971-06-12",
+    "gender": "M",
+    "address": "4501 Maple Dr, Oakland, La 40263",
+    "phone": "(588)814-8695",
+    "name": "Michael Hernandez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-19 02:14:09",
+    "encounter_number": "41991"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "41991",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-08-22 01:55:55",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-22 02:10:55",
+    "reported_datetime": "2025-08-22 02:40:55",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 11.48,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "L",
+      "notes": "Low"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 4.87,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 287.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 10.98,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

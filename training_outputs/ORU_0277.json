@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "6305630",
+    "dob": "2006-09-18",
+    "gender": "M",
+    "address": "6386 Maple Dr, Clinton, Il 18652",
+    "phone": "(873)485-7045",
+    "name": "John Gonzalez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-10-08 14:47:16",
+    "encounter_number": "63883"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "63883",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-07-11 03:13:25",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-11 03:28:25",
+    "reported_datetime": "2025-07-11 03:58:25",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 15.3,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.39,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 218.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 8.45,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

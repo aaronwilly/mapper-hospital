@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000465",
+    "name": "First465 Last465",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "465 Main St, City465, ST 80000",
+    "phone": "5550465"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD5",
+    "referring_provider": "Dr. PHYSICIAN465 (ID: 1234)",
+    "admission_datetime": "2025-01-01 15:45:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Discharge)",
+    "collection_datetime": "2025-01-01 15:45:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 15:45:00",
+    "message_type": "ADT^A03",
+    "message_control_id": "MSG000465",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "patient": {
+    "patient_id": "MR936888",
+    "name": "Linda Lopez",
+    "dob": "2025-11-18",
+    "gender": "F"
+  },
+  "visit": {
+    "visit_type": "Outpatient"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "ORD046436179",
+    "lab_test_ordered": "Abdomen (XR)",
+    "collection_datetime": "2025-11-18 05:50:10",
+    "ordering_provider": "Dr. Reporting (ID: Radiologist)",
+    "cpt_loinc_code": "XR"
+  },
+  "lab_results": [
+    {
+      "test_name": "Radiology Report",
+      "notes": "Mild degenerative changes without acute osseous abnormality."
+    },
+    {
+      "test_name": "Impression",
+      "notes": "Impression: Mild degenerative changes without acute osseous abnormality."
+    }
+  ]
+}

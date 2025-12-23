@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4919346",
+    "dob": "2001-02-01",
+    "gender": "F",
+    "address": "3331 Pine Rd, Milton, Wv 86638",
+    "phone": "(311)359-2731",
+    "name": "Susan Rodriguez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-26 05:46:37",
+    "encounter_number": "51160"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "51160",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-07-04 15:11:08",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-04 15:26:08",
+    "reported_datetime": "2025-07-04 15:56:08",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 30.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

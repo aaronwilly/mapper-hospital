@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "2081652",
+    "dob": "1979-04-29",
+    "gender": "M",
+    "address": "5620 4Th St, Clinton, Id 72419",
+    "phone": "(317)485-8447",
+    "name": "Richard Hernandez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-23 17:04:30",
+    "encounter_number": "71599"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "71599",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-07-30 21:36:18",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-30 21:51:18",
+    "reported_datetime": "2025-07-30 22:21:18",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 92.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

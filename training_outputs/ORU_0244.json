@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "8345513",
+    "dob": "1936-02-09",
+    "gender": "M",
+    "address": "7499 Riverview Dr, Milton, Dc 23879",
+    "phone": "(825)824-2669",
+    "name": "Matthew Johnson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-10-09 04:16:30",
+    "encounter_number": "23816"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "23816",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-06-16 09:34:43",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-16 09:49:43",
+    "reported_datetime": "2025-06-16 10:19:43",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 85.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 97.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 140.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 3.72,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

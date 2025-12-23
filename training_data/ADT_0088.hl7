@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301112800||ADT^A03|MSG000088|P|2.3
+EVN|A03|20250301112800
+PID|1||PAT000088||Last88^First88||19700101|M|||88 Main St^^City88^ST^80000||5550088
+PV1|1|I|WARD8^28^3|ICU||||1234^Physician88^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Pneumonia. Treatment provided: Physical Therapy. Condition improved and the patient was discharged.
+IN1|1|HMO|PLN00088|Kaiser|100 Health Ln^^Denver^CO^80202|3035550088|Kaiser Support|Kaiser Group|20250301112800|20250301112800|PAT000088|Self|20250301112800|Active
+IN2|88|SUB000088|SubscriberLast88^SubscriberFirst88|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00088|EmployerName88
+IN3|88|CERT00088|20250301112800|20250301112800|Kaiser Certification|Eligible|Full Coverage|HMO

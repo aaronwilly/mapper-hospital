@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301104500||ADT^A03|MSG000045|P|2.3
+EVN|A03|20250301104500
+PID|1||PAT000045||Last45^First45||19700101|M|||45 Main St^^City45^ST^80000||5550045
+PV1|1|I|WARD5^15^0|ICU||||1234^Physician45^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Diabetes. Treatment provided: Observation. Condition improved and the patient was discharged.
+IN1|1|POS|PLN00045|United Health|100 Health Ln^^Denver^CO^80202|3035550045|United Health Support|United Health Group|20250301104500|20250301104500|PAT000045|Self|20250301104500|Active
+IN2|45|SUB000045|SubscriberLast45^SubscriberFirst45|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00045|EmployerName45
+IN3|45|CERT00045|20250301104500|20250301104500|United Health Certification|Eligible|Full Coverage|POS

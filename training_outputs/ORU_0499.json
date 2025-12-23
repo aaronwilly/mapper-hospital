@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "7531004",
+    "dob": "1936-09-03",
+    "gender": "M",
+    "address": "7094 Oak Ave, Milton, Nm 62751",
+    "phone": "(417)371-4115",
+    "name": "David Ramirez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-20 05:08:40",
+    "encounter_number": "86854"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "86854",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-07-31 06:04:32",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-31 06:19:32",
+    "reported_datetime": "2025-07-31 06:49:32",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.07,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

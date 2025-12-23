@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301103400||ADT^A03|MSG000034|P|2.3
+EVN|A03|20250301103400
+PID|1||PAT000034||Last34^First34||19700101|M|||34 Main St^^City34^ST^80000||5550034
+PV1|1|I|WARD4^4^4|ICU||||1234^Physician34^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Asthma. Treatment provided: Bronchodilators. Condition improved and the patient was discharged.
+IN1|1|HMO|PLN00034|Blue Cross|100 Health Ln^^Denver^CO^80202|3035550034|Blue Cross Support|Blue Cross Group|20250301103400|20250301103400|PAT000034|Self|20250301103400|Active
+IN2|34|SUB000034|SubscriberLast34^SubscriberFirst34|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00034|EmployerName34
+IN3|34|CERT00034|20250301103400|20250301103400|Blue Cross Certification|Eligible|Full Coverage|HMO

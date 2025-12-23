@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "3641484",
+    "dob": "1999-12-31",
+    "gender": "M",
+    "address": "4530 Hillcrest Rd, Georgetown, Mi 97773",
+    "phone": "(604)615-4281",
+    "name": "Daniel Smith"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-10-10 20:14:50",
+    "encounter_number": "21818"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "21818",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-08-27 10:05:39",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-27 10:20:39",
+    "reported_datetime": "2025-08-27 10:50:39",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 2.06,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

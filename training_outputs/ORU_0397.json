@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "2171758",
+    "dob": "2007-03-04",
+    "gender": "F",
+    "address": "539 5Th Ave, Ashland, Mt 78126",
+    "phone": "(681)594-2152",
+    "name": "Nancy Walker"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-10 13:16:41",
+    "encounter_number": "80430"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "80430",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-07-11 21:52:54",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-11 22:07:54",
+    "reported_datetime": "2025-07-11 22:37:54",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 2.03,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

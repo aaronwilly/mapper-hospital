@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "6111102",
+    "dob": "1999-06-04",
+    "gender": "F",
+    "address": "2818 Oak Ave, Ashland, Oh 33283",
+    "phone": "(232)905-9005",
+    "name": "Lisa Lewis"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-10-05 15:30:00",
+    "encounter_number": "19108"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "19108",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-09-03 03:39:10",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-03 03:54:10",
+    "reported_datetime": "2025-09-03 04:24:10",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 70.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 102.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 136.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 4.17,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

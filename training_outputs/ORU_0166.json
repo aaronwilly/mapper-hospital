@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "9467953",
+    "dob": "1999-09-16",
+    "gender": "F",
+    "address": "3648 Park Ave, Greenville, Wy 61684",
+    "phone": "(351)335-6507",
+    "name": "Susan Harris"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-25 01:56:24",
+    "encounter_number": "16463"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "16463",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-08-20 04:28:29",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-20 04:43:29",
+    "reported_datetime": "2025-08-20 05:13:29",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 13.09,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.14,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 418.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 4.5,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

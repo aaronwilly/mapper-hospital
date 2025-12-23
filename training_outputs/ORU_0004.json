@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "2839607",
+    "dob": "1994-01-28",
+    "gender": "M",
+    "address": "2631 Hillcrest Rd, Ashland, Nc 88172",
+    "phone": "(265)594-7252",
+    "name": "Anthony Johnson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-26 03:28:51",
+    "encounter_number": "42953"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "42953",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-07-06 13:01:50",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-06 13:16:50",
+    "reported_datetime": "2025-07-06 13:46:50",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 1.05,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

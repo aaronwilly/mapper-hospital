@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "8231838",
+    "dob": "1976-01-02",
+    "gender": "M",
+    "address": "6949 Park Ave, Clinton, Vt 17100",
+    "phone": "(889)869-2612",
+    "name": "James Perez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-28 10:23:30",
+    "encounter_number": "24322"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "24322",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-08-14 17:38:30",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-14 17:53:30",
+    "reported_datetime": "2025-08-14 18:23:30",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 3.99,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

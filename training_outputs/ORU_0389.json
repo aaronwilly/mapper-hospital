@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "8114632",
+    "dob": "1960-02-01",
+    "gender": "M",
+    "address": "6292 Riverview Dr, Ashland, Co 29711",
+    "phone": "(207)545-5224",
+    "name": "Anthony Garcia"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-24 00:22:17",
+    "encounter_number": "69636"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "69636",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-10-05 18:19:12",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-10-05 18:34:12",
+    "reported_datetime": "2025-10-05 19:04:12",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 217.39,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "H",
+      "notes": "High"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "1326813",
+    "dob": "1944-08-07",
+    "gender": "F",
+    "address": "3323 Maple Dr, Ashland, Va 43545",
+    "phone": "(501)582-1387",
+    "name": "Karen Rodriguez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-27 08:49:21",
+    "encounter_number": "52688"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "52688",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-07-23 04:26:02",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-23 04:41:02",
+    "reported_datetime": "2025-07-23 05:11:02",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 66.45,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "L",
+      "notes": "Low"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 105.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 135.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 4.12,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

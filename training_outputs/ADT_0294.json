@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000194",
+    "name": "First194 Last194",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "194 Main St, City194, ST 80000",
+    "phone": "5550194"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD4",
+    "referring_provider": "Dr. PHYSICIAN194 (ID: 1234)",
+    "admission_datetime": "2025-01-01 11:14:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Transfer)",
+    "collection_datetime": "2025-01-01 11:14:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 11:14:00",
+    "message_type": "ADT^A02",
+    "message_control_id": "MSG000194",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "7412371",
+    "dob": "1961-01-27",
+    "gender": "M",
+    "address": "3736 Park Ave, Franklin, Ok 30021",
+    "phone": "(636)519-6395",
+    "name": "James White"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-23 17:56:52",
+    "encounter_number": "37100"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "37100",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-07-15 15:22:46",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-15 15:37:46",
+    "reported_datetime": "2025-07-15 16:07:46",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 4.13,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

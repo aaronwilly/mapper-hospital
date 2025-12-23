@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "3920762",
+    "dob": "1936-08-01",
+    "gender": "F",
+    "address": "5932 3Rd St, Franklin, Dc 36342",
+    "phone": "(342)442-9094",
+    "name": "Betty Garcia"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-29 02:34:27",
+    "encounter_number": "85009"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "85009",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-07-24 19:36:23",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-24 19:51:23",
+    "reported_datetime": "2025-07-24 20:21:23",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 93.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 102.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 144.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 5.28,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "H",
+      "notes": "High"
+    }
+  ]
+}

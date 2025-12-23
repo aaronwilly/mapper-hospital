@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "8626616",
+    "dob": "1963-07-13",
+    "gender": "M",
+    "address": "1999 Riverview Dr, Madison, Ri 23466",
+    "phone": "(229)429-1783",
+    "name": "Richard Martinez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-10-06 18:55:03",
+    "encounter_number": "52317"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "52317",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-09-29 15:47:08",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-29 16:02:08",
+    "reported_datetime": "2025-09-29 16:32:08",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 97.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 106.54,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "H",
+      "notes": "High"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 134.24,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "L",
+      "notes": "Low"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 4.77,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

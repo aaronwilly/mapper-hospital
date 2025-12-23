@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118055028||ORU^R01|MSG340090197|P|2.5.1
+PID|1||MR864129^^^HospitalMRN||Gonzalez^Isabella||20251118|M||||||PH1339505216
+PV1|1|O
+ORC|RE|ORD557238197
+OBR|1|ORD648499197|ACC10612107|CT^Abdomen|||20251118055028|||||||||Radiologist^Reporting||||||||||20251118055028
+OBX|1|TX|RADREPORT||Right lower lobe consolidation consistent with pneumonia.||||||F
+OBX|2|TX|IMPRESSION||Impression: Right lower lobe consolidation consistent with pneumonia.||||||F

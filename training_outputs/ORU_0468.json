@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "7512547",
+    "dob": "1935-11-25",
+    "gender": "M",
+    "address": "8786 5Th Ave, Oakland, Ar 43187",
+    "phone": "(799)320-9466",
+    "name": "Joseph Rodriguez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-10-05 06:17:55",
+    "encounter_number": "48455"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "48455",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-08-29 07:12:31",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-29 07:27:31",
+    "reported_datetime": "2025-08-29 07:57:31",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 2.39,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

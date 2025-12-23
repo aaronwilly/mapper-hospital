@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "1199493",
+    "dob": "1965-06-11",
+    "gender": "F",
+    "address": "8409 Hillcrest Rd, Fairview, Ms 39829",
+    "phone": "(432)940-4438",
+    "name": "Maria Clark"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-10-03 03:57:53",
+    "encounter_number": "86939"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "86939",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-07-01 19:37:08",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-01 19:52:08",
+    "reported_datetime": "2025-07-01 20:22:08",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 178.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

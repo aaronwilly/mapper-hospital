@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "2920509",
+    "dob": "1977-07-02",
+    "gender": "M",
+    "address": "2791 Main St, Centerville, Md 14899",
+    "phone": "(671)873-7921",
+    "name": "Mark Martinez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-24 07:24:40",
+    "encounter_number": "44946"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "44946",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-08-31 08:59:33",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-31 09:14:33",
+    "reported_datetime": "2025-08-31 09:44:33",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 16.45,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.35,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 407.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 8.67,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

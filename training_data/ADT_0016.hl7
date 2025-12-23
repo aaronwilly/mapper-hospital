@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301101600||ADT^A03|MSG000016|P|2.3
+EVN|A03|20250301101600
+PID|1||PAT000016||Last16^First16||19700101|M|||16 Main St^^City16^ST^80000||5550016
+PV1|1|I|WARD6^16^1|ICU||||1234^Physician16^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Headache. Treatment provided: Steroids. Condition improved and the patient was discharged.
+IN1|1|POS|PLN00016|Blue Cross|100 Health Ln^^Denver^CO^80202|3035550016|Blue Cross Support|Blue Cross Group|20250301101600|20250301101600|PAT000016|Self|20250301101600|Active
+IN2|16|SUB000016|SubscriberLast16^SubscriberFirst16|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00016|EmployerName16
+IN3|16|CERT00016|20250301101600|20250301101600|Blue Cross Certification|Eligible|Full Coverage|POS

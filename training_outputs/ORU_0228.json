@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "7517462",
+    "dob": "2007-01-31",
+    "gender": "M",
+    "address": "6448 Highland Ave, Dayton, Ks 49438",
+    "phone": "(292)974-4857",
+    "name": "Mark Anderson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-10-04 16:54:42",
+    "encounter_number": "67520"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "67520",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-07-01 21:30:43",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-01 21:45:43",
+    "reported_datetime": "2025-07-01 22:15:43",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.66,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

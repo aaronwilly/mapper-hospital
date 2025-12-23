@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "2884343",
+    "dob": "1942-02-24",
+    "gender": "F",
+    "address": "7857 Highland Ave, Springfield, De 98867",
+    "phone": "(764)319-6047",
+    "name": "Jennifer Thompson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-28 00:15:44",
+    "encounter_number": "38883"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "38883",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-10-03 00:36:12",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-10-03 00:51:12",
+    "reported_datetime": "2025-10-03 01:21:12",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 196.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

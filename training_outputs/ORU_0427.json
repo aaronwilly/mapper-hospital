@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "3256414",
+    "dob": "1978-12-06",
+    "gender": "F",
+    "address": "4055 Hillcrest Rd, Centerville, Or 26877",
+    "phone": "(298)719-8794",
+    "name": "Patricia Walker"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-30 18:55:46",
+    "encounter_number": "89179"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "89179",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-06-27 14:35:28",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-06-27 14:50:28",
+    "reported_datetime": "2025-06-27 15:20:28",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 2.2,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

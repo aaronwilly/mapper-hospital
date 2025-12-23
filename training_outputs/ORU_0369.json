@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "1916595",
+    "dob": "1983-09-19",
+    "gender": "F",
+    "address": "7964 Sunset Blvd, Franklin, Me 93396",
+    "phone": "(246)515-8334",
+    "name": "Maria Rodriguez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-10-03 01:54:04",
+    "encounter_number": "31828"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "31828",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-07-24 00:30:31",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-24 00:45:31",
+    "reported_datetime": "2025-07-24 01:15:31",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 12.12,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.56,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 330.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 7.87,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

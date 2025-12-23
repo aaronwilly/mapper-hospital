@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "2271373",
+    "dob": "1990-11-27",
+    "gender": "M",
+    "address": "3074 Riverview Dr, Madison, Wi 39847",
+    "phone": "(366)604-5861",
+    "name": "Matthew Harris"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-27 04:17:55",
+    "encounter_number": "93964"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "93964",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-06-27 10:11:35",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-06-27 10:26:35",
+    "reported_datetime": "2025-06-27 10:56:35",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 174.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

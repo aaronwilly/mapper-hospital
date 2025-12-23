@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "9196287",
+    "dob": "2001-10-27",
+    "gender": "M",
+    "address": "3014 3Rd St, Madison, Ga 43619",
+    "phone": "(897)932-7524",
+    "name": "Robert Lewis"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-23 12:18:59",
+    "encounter_number": "47316"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "47316",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-08-21 15:23:10",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-21 15:38:10",
+    "reported_datetime": "2025-08-21 16:08:10",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 14.85,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 3.88,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "L",
+      "notes": "Low"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 132.49,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "L",
+      "notes": "Low"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 4.47,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

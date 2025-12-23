@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4787304",
+    "dob": "1991-02-13",
+    "gender": "F",
+    "address": "6969 4Th St, Springfield, Ok 75294",
+    "phone": "(948)442-9220",
+    "name": "Maria Lopez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-27 02:51:36",
+    "encounter_number": "85543"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "85543",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-08-10 09:19:33",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-10 09:34:33",
+    "reported_datetime": "2025-08-10 10:04:33",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 0.73,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

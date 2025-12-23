@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "9158272",
+    "dob": "1990-07-25",
+    "gender": "M",
+    "address": "3721 Pine Rd, Fairview, Ca 48770",
+    "phone": "(303)719-9843",
+    "name": "Michael Hernandez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-12 03:34:30",
+    "encounter_number": "14947"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "14947",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-07-26 09:01:46",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-26 09:16:46",
+    "reported_datetime": "2025-07-26 09:46:46",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 94.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 98.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 135.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 4.58,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

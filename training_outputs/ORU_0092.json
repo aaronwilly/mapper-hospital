@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "6125594",
+    "dob": "1942-08-28",
+    "gender": "M",
+    "address": "3846 Park Ave, Ashland, Co 22475",
+    "phone": "(201)418-8812",
+    "name": "Richard Lee"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-10-06 01:07:49",
+    "encounter_number": "39647"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "39647",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-10-09 10:14:11",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-10-09 10:29:11",
+    "reported_datetime": "2025-10-09 10:59:11",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 13.26,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 6.12,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "H",
+      "notes": "High"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 303.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 9.41,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

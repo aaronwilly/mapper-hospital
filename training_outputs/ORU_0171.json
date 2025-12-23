@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "3441467",
+    "dob": "1942-07-24",
+    "gender": "M",
+    "address": "493 Hillcrest Rd, Madison, Mt 63903",
+    "phone": "(510)653-5485",
+    "name": "Robert Hernandez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-16 15:54:11",
+    "encounter_number": "23994"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "23994",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-07-24 13:01:45",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-24 13:16:45",
+    "reported_datetime": "2025-07-24 13:46:45",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 1.35,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

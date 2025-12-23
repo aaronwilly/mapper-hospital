@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054729||ORU^R01|MSG43165218|P|2.5.1
+PID|1||MR349397^^^HospitalMRN||Johnson^Isabella||20251118|M||||||PH4055884547
+PV1|1|O
+ORC|RE|ORD46149318
+OBR|1|ORD80069918|ACC68883377|PET^Pelvis|||20251118054729|||||||||Radiologist^Reporting||||||||||20251118054729
+OBX|1|TX|RADREPORT||No acute cardiopulmonary disease identified.||||||F
+OBX|2|TX|IMPRESSION||Impression: No acute cardiopulmonary disease identified.||||||C

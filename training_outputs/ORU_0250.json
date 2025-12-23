@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "1675822",
+    "dob": "1960-11-20",
+    "gender": "F",
+    "address": "2521 Oak Ave, Madison, Ma 59081",
+    "phone": "(510)501-8961",
+    "name": "Dorothy Martinez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-15 17:32:37",
+    "encounter_number": "28630"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "28630",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-06-19 12:25:27",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-19 12:40:27",
+    "reported_datetime": "2025-06-19 13:10:27",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 211.35,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "H",
+      "notes": "High"
+    }
+  ]
+}

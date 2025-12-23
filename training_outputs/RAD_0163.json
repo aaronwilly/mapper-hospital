@@ -1,0 +1,29 @@
+{
+  "patient": {
+    "patient_id": "MR664331",
+    "name": "John Williams",
+    "dob": "2025-11-18",
+    "gender": "M"
+  },
+  "visit": {
+    "visit_type": "Outpatient"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "ORD188101163",
+    "lab_test_ordered": "Head (XR)",
+    "collection_datetime": "2025-11-18 05:49:54",
+    "ordering_provider": "Dr. Reporting (ID: Radiologist)",
+    "cpt_loinc_code": "XR"
+  },
+  "lab_results": [
+    {
+      "test_name": "Radiology Report",
+      "notes": "No acute cardiopulmonary disease identified."
+    },
+    {
+      "test_name": "Impression",
+      "notes": "Impression: No acute cardiopulmonary disease identified."
+    }
+  ]
+}

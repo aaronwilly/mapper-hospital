@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "6852648",
+    "dob": "1978-01-28",
+    "gender": "M",
+    "address": "6416 4Th St, Georgetown, Ky 50543",
+    "phone": "(395)242-9520",
+    "name": "William Robinson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-30 00:26:59",
+    "encounter_number": "26116"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "26116",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-09-04 18:44:01",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-04 18:59:01",
+    "reported_datetime": "2025-09-04 19:29:01",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 38.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

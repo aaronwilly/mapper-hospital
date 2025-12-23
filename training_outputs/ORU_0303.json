@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "6740173",
+    "dob": "1969-03-29",
+    "gender": "M",
+    "address": "9792 Sunset Blvd, Springfield, Nc 72939",
+    "phone": "(496)488-8961",
+    "name": "Daniel Clark"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-16 07:07:40",
+    "encounter_number": "42472"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "42472",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-09-09 12:30:34",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-09 12:45:34",
+    "reported_datetime": "2025-09-09 13:15:34",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 83.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 97.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 143.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 3.8,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

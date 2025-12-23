@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "2428614",
+    "dob": "1990-07-11",
+    "gender": "M",
+    "address": "8887 4Th St, Milton, Ar 84743",
+    "phone": "(734)393-8796",
+    "name": "Daniel Moore"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-12 22:03:57",
+    "encounter_number": "25765"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "25765",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-09-05 15:15:08",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-05 15:30:08",
+    "reported_datetime": "2025-09-05 16:00:08",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 17.95,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "H",
+      "notes": "High"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 4.98,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 324.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 6.9,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "4694503",
+    "dob": "1947-05-19",
+    "gender": "F",
+    "address": "3215 Cedar Ln, Clinton, Fl 73505",
+    "phone": "(391)951-9138",
+    "name": "Betty Walker"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-10-06 15:30:56",
+    "encounter_number": "93200"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "93200",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-08-16 20:17:47",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-16 20:32:47",
+    "reported_datetime": "2025-08-16 21:02:47",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 12.21,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.23,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 270.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 7.39,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

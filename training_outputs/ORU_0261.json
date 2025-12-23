@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "1177948",
+    "dob": "1967-02-10",
+    "gender": "F",
+    "address": "6300 2Nd St, Milton, Nc 91292",
+    "phone": "(834)303-6564",
+    "name": "Barbara Ramirez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-10 21:47:59",
+    "encounter_number": "69516"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "69516",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-09-27 19:00:24",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-27 19:15:24",
+    "reported_datetime": "2025-09-27 19:45:24",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 96.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 105.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 143.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 4.17,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

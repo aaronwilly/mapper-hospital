@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "6087374",
+    "dob": "1965-03-17",
+    "gender": "M",
+    "address": "8616 Elm St, Riverton, Or 59253",
+    "phone": "(290)206-7708",
+    "name": "Robert Miller"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-11 12:47:38",
+    "encounter_number": "64331"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "64331",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-07-06 17:45:36",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-06 18:00:36",
+    "reported_datetime": "2025-07-06 18:30:36",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 2.41,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

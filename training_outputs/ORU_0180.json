@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "4986975",
+    "dob": "1974-06-14",
+    "gender": "M",
+    "address": "7414 Riverview Dr, Greenville, Id 78825",
+    "phone": "(509)379-2838",
+    "name": "Joseph Lewis"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-15 21:23:02",
+    "encounter_number": "36489"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "36489",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-06-30 05:10:20",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-06-30 05:25:20",
+    "reported_datetime": "2025-06-30 05:55:20",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 14.66,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 4.62,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 200.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 10.57,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

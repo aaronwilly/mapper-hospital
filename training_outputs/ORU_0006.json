@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4769795",
+    "dob": "2002-01-16",
+    "gender": "F",
+    "address": "5549 Main St, Arlington, Oh 40161",
+    "phone": "(802)425-1117",
+    "name": "Patricia Davis"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-17 23:46:04",
+    "encounter_number": "17716"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "17716",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-10-01 04:01:32",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-10-01 04:16:32",
+    "reported_datetime": "2025-10-01 04:46:32",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 33.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

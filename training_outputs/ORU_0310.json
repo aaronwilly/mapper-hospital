@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "5731917",
+    "dob": "2005-11-25",
+    "gender": "F",
+    "address": "5091 Pine Rd, Dayton, Hi 61668",
+    "phone": "(903)822-4077",
+    "name": "Nancy Garcia"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-10-06 20:07:20",
+    "encounter_number": "65888"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "65888",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-09-28 03:33:58",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-28 03:48:58",
+    "reported_datetime": "2025-09-28 04:18:58",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.03,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

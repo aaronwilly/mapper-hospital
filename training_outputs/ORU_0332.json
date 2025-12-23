@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "8202676",
+    "dob": "1989-11-14",
+    "gender": "M",
+    "address": "9302 Elm St, Madison, Sc 18423",
+    "phone": "(660)371-1553",
+    "name": "Charles Gonzalez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-10-02 01:22:41",
+    "encounter_number": "63714"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "63714",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-08-26 08:14:37",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-26 08:29:37",
+    "reported_datetime": "2025-08-26 08:59:37",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 2.16,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

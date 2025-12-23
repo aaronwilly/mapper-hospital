@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "3977821",
+    "dob": "1962-04-10",
+    "gender": "F",
+    "address": "2448 Riverview Dr, Clayton, Nd 13976",
+    "phone": "(837)239-9807",
+    "name": "Nancy Ramirez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-15 11:23:53",
+    "encounter_number": "48198"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "48198",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-08-05 16:39:04",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-05 16:54:04",
+    "reported_datetime": "2025-08-05 17:24:04",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 4.49,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

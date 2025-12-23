@@ -1,0 +1,362 @@
+{% extends "base.html" %}
+
+{% block title %}Data Splitting{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h2>📊 Data Splitting</h2>
+    <p style="color: #666; margin-bottom: 1.5rem;">
+        Split your training data into train/dev/test sets with document-level splitting to prevent data leakage.
+    </p>
+    
+    {% if error %}
+    <div class="alert alert-error">{{ error }}</div>
+    {% endif %}
+    
+    {% if success %}
+    <div class="alert alert-success">{{ success }}</div>
+    {% endif %}
+</div>
+
+<!-- Data Analysis Overview -->
+<div class="card">
+    <h3>📈 Data Analysis</h3>
+    <p style="color: #666; margin-bottom: 1rem; font-size: 0.9rem;">
+        These statistics help understand the diversity and quality of your training dataset. 
+        Higher diversity means better model generalization.
+    </p>
+    {% if analysis %}
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin-bottom: 1.5rem;">
+        <div style="padding: 1rem; background: #f8f9fa; border-radius: 6px; text-align: center; position: relative; cursor: help;" 
+             title="Total number of training file pairs (HL7 + JSON). Includes ORU (Lab), RAD (Radiology), and ADT (Event) files.">
+            <div style="font-size: 2rem; font-weight: bold; color: #3498db;">{{ analysis.total_files }}</div>
+            <div style="color: #666; margin-top: 0.5rem; font-weight: 500;">Total Files</div>
+            <div style="color: #999; font-size: 0.75rem; margin-top: 0.25rem;">All file pairs</div>
+        </div>
+        <div style="padding: 1rem; background: #f8f9fa; border-radius: 6px; text-align: center; position: relative; cursor: help;"
+             title="Number of files containing abnormal flags (H=High, L=Low). Only counts non-Normal flags. Important for testing model's ability to detect abnormalities.">
+            <div style="font-size: 2rem; font-weight: bold; color: #27ae60;">{{ analysis.has_flags }}</div>
+            <div style="color: #666; margin-top: 0.5rem; font-weight: 500;">Files with Flags</div>
+            <div style="color: #999; font-size: 0.75rem; margin-top: 0.25rem;">Abnormal results</div>
+        </div>
+        <div style="padding: 1rem; background: #f8f9fa; border-radius: 6px; text-align: center; position: relative; cursor: help;"
+             title="Number of files that have measurement units specified (e.g., mg/dL, uIU/mL, %). Units are important for understanding test results.">
+            <div style="font-size: 2rem; font-weight: bold; color: #e67e22;">{{ analysis.has_units }}</div>
+            <div style="color: #666; margin-top: 0.5rem; font-weight: 500;">Files with Units</div>
+            <div style="color: #999; font-size: 0.75rem; margin-top: 0.25rem;">With measurements</div>
+        </div>
+        <div style="padding: 1rem; background: #f8f9fa; border-radius: 6px; text-align: center; position: relative; cursor: help;"
+             title="Number of unique doctors/physicians found across all files. Includes both referring providers and ordering providers. High diversity is good for generalization.">
+            <div style="font-size: 2rem; font-weight: bold; color: #9b59b6;">{{ analysis.different_providers|length }}</div>
+            <div style="color: #666; margin-top: 0.5rem; font-weight: 500;">Unique Providers</div>
+            <div style="color: #999; font-size: 0.75rem; margin-top: 0.25rem;">Doctors/physicians</div>
+        </div>
+        <div style="padding: 1rem; background: #f8f9fa; border-radius: 6px; text-align: center; position: relative; cursor: help;"
+             title="Number of different unit types found (e.g., mg/dL, uIU/mL, %, fL, pg). More unit types = more diverse test types.">
+            <div style="font-size: 2rem; font-weight: bold; color: #e74c3c;">{{ analysis.different_units|length }}</div>
+            <div style="color: #666; margin-top: 0.5rem; font-weight: 500;">Unique Units</div>
+            <div style="color: #999; font-size: 0.75rem; margin-top: 0.25rem;">Unit types</div>
+        </div>
+        <div style="padding: 1rem; background: #f8f9fa; border-radius: 6px; text-align: center; position: relative; cursor: help;"
+             title="Number of different flag types found (typically H=High, L=Low). More flag types = more diverse abnormal result patterns.">
+            <div style="font-size: 2rem; font-weight: bold; color: #f39c12;">{{ analysis.different_flags|length }}</div>
+            <div style="color: #666; margin-top: 0.5rem; font-weight: 500;">Unique Flags</div>
+            <div style="color: #999; font-size: 0.75rem; margin-top: 0.25rem;">Flag types (H/L)</div>
+        </div>
+    </div>
+    
+    <!-- Detailed Explanation -->
+    <div style="background: #e8f4f8; padding: 1rem; border-radius: 6px; border-left: 4px solid #3498db; margin-top: 1rem;">
+        <h4 style="margin-bottom: 0.75rem; color: #2c3e50; font-size: 1rem;">📖 What These Numbers Mean:</h4>
+        <div style="color: #555; font-size: 0.9rem; line-height: 1.6;">
+            <p style="margin-bottom: 0.5rem;"><strong>• Total Files ({{ analysis.total_files }}):</strong> Your complete training dataset. Includes all ORU (Lab), RAD (Radiology), and ADT (Event) message pairs.</p>
+            <p style="margin-bottom: 0.5rem;"><strong>• Files with Flags ({{ analysis.has_flags }}):</strong> Files containing abnormal test results. Flags indicate values outside normal range: <strong>H</strong> = High, <strong>L</strong> = Low, <strong>N</strong> = Normal (not counted). Only {{ "%.1f"|format((analysis.has_flags / analysis.total_files * 100) if analysis.total_files > 0 else 0) }}% of files have abnormal results.</p>
+            <p style="margin-bottom: 0.5rem;"><strong>• Files with Units ({{ analysis.has_units }}):</strong> Files that specify measurement units (like mg/dL, uIU/mL). {{ "%.1f"|format((analysis.has_units / analysis.total_files * 100) if analysis.total_files > 0 else 0) }}% of files include units, which helps the model understand test values.</p>
+            <p style="margin-bottom: 0.5rem;"><strong>• Unique Providers ({{ analysis.different_providers|length }}):</strong> Different doctors/physicians across all files. This number can be higher than total files because each file may have multiple providers (referring + ordering). High diversity = better model generalization.</p>
+            <p style="margin-bottom: 0.5rem;"><strong>• Unique Units ({{ analysis.different_units|length }}):</strong> Different measurement unit types found. Examples: mg/dL, uIU/mL, %, fL, pg. More unit types = more diverse test types in your dataset.</p>
+            <p><strong>• Unique Flags ({{ analysis.different_flags|length }}):</strong> Different abnormal flag types. Typically includes <strong>H</strong> (High) and <strong>L</strong> (Low). More flag types = more diverse abnormal result patterns for the model to learn.</p>
+        </div>
+    </div>
+    {% else %}
+    <p style="color: #666;">No training data found. Please add training files to the training_data folder first.</p>
+    {% endif %}
+</div>
+
+<!-- Split Configuration -->
+<div class="card">
+    <h3>⚙️ Split Configuration</h3>
+    <form method="POST" id="splitForm">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin-bottom: 1.5rem;">
+            <div class="form-group">
+                <label for="train_ratio">Train Ratio</label>
+                <input type="number" id="train_ratio" name="train_ratio" 
+                       value="0.7" min="0.1" max="0.9" step="0.05" required
+                       style="width: 100%; padding: 0.75rem; border: 1px solid #ddd; border-radius: 4px;">
+                <small style="color: #666; display: block; margin-top: 0.25rem;">Percentage of data for training</small>
+            </div>
+            <div class="form-group">
+                <label for="dev_ratio">Dev Ratio</label>
+                <input type="number" id="dev_ratio" name="dev_ratio" 
+                       value="0.15" min="0.05" max="0.3" step="0.05" required
+                       style="width: 100%; padding: 0.75rem; border: 1px solid #ddd; border-radius: 4px;">
+                <small style="color: #666; display: block; margin-top: 0.25rem;">Percentage of data for validation</small>
+            </div>
+            <div class="form-group">
+                <label for="test_ratio">Test Ratio</label>
+                <input type="number" id="test_ratio" name="test_ratio" 
+                       value="0.15" min="0.05" max="0.3" step="0.05" required
+                       style="width: 100%; padding: 0.75rem; border: 1px solid #ddd; border-radius: 4px;">
+                <small style="color: #666; display: block; margin-top: 0.25rem;">Percentage of data for testing</small>
+            </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin-bottom: 1.5rem;">
+            <div class="form-group">
+                <label for="random_seed">Random Seed</label>
+                <input type="number" id="random_seed" name="random_seed" 
+                       value="42" min="1" max="9999" required
+                       style="width: 100%; padding: 0.75rem; border: 1px solid #ddd; border-radius: 4px;">
+                <small style="color: #666; display: block; margin-top: 0.25rem;">For reproducible splits</small>
+            </div>
+            <div class="form-group">
+                <label for="min_test_samples">Min Test Samples</label>
+                <input type="number" id="min_test_samples" name="min_test_samples" 
+                       value="5" min="1" max="20" required
+                       style="width: 100%; padding: 0.75rem; border: 1px solid #ddd; border-radius: 4px;">
+                <small style="color: #666; display: block; margin-top: 0.25rem;">Minimum files in test set</small>
+            </div>
+        </div>
+
+        <div class="form-group" style="margin-bottom: 1.5rem;">
+            <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                <input type="checkbox" id="ensure_diverse_test" name="ensure_diverse_test" checked
+                       style="width: 18px; height: 18px; cursor: pointer;">
+                <span>Ensure Diverse Test Set</span>
+            </label>
+            <small style="color: #666; display: block; margin-top: 0.25rem; margin-left: 1.75rem;">
+                Select most diverse files for test set to ensure comprehensive evaluation
+            </small>
+        </div>
+
+        <div style="display: flex; gap: 1rem; align-items: center;">
+            <button type="submit" class="btn" id="splitBtn" style="background: #27ae60;">
+                ✂️ Split Data
+            </button>
+            <button type="button" class="btn" onclick="resetForm()" style="background: #95a5a6;">
+                🔄 Reset
+            </button>
+            <div id="ratioStatus" style="margin-left: auto; padding: 0.5rem 1rem; border-radius: 4px; font-weight: 500;"></div>
+        </div>
+    </form>
+</div>
+
+<!-- Split Results -->
+{% if split_result %}
+<div class="card">
+    <h3>✅ Split Results</h3>
+    
+    <!-- Split Summary Cards -->
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-bottom: 2rem;">
+        <div style="padding: 1.5rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 8px; color: white; text-align: center;">
+            <div style="font-size: 0.9rem; opacity: 0.9; margin-bottom: 0.5rem;">Training Set</div>
+            <div style="font-size: 2.5rem; font-weight: bold; margin-bottom: 0.5rem;">{{ split_result.train_files|length }}</div>
+            <div style="font-size: 0.9rem; opacity: 0.9;">{{ "%.1f"|format(split_result.split_stats.split_ratios.train * 100) }}%</div>
+        </div>
+        <div style="padding: 1.5rem; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); border-radius: 8px; color: white; text-align: center;">
+            <div style="font-size: 0.9rem; opacity: 0.9; margin-bottom: 0.5rem;">Development Set</div>
+            <div style="font-size: 2.5rem; font-weight: bold; margin-bottom: 0.5rem;">{{ split_result.dev_files|length }}</div>
+            <div style="font-size: 0.9rem; opacity: 0.9;">{{ "%.1f"|format(split_result.split_stats.split_ratios.dev * 100) }}%</div>
+        </div>
+        <div style="padding: 1.5rem; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); border-radius: 8px; color: white; text-align: center;">
+            <div style="font-size: 0.9rem; opacity: 0.9; margin-bottom: 0.5rem;">Test Set</div>
+            <div style="font-size: 2.5rem; font-weight: bold; margin-bottom: 0.5rem;">{{ split_result.test_files|length }}</div>
+            <div style="font-size: 0.9rem; opacity: 0.9;">{{ "%.1f"|format(split_result.split_stats.split_ratios.test * 100) }}%</div>
+        </div>
+    </div>
+
+    <!-- Diversity Statistics -->
+    <div style="margin-bottom: 2rem;">
+        <h4 style="margin-bottom: 1rem; color: #2c3e50;">Diversity Statistics</h4>
+        <table>
+            <thead>
+                <tr>
+                    <th>Set</th>
+                    <th>Providers</th>
+                    <th>Units</th>
+                    <th>Flags</th>
+                    <th>Avg Complexity</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Train</strong></td>
+                    <td>{{ split_result.split_stats.diversity_stats.train.providers }}</td>
+                    <td>{{ split_result.split_stats.diversity_stats.train.units }}</td>
+                    <td>{{ split_result.split_stats.diversity_stats.train.flags }}</td>
+                    <td>{{ "%.1f"|format(split_result.split_stats.diversity_stats.train.avg_complexity) }}</td>
+                </tr>
+                <tr>
+                    <td><strong>Dev</strong></td>
+                    <td>{{ split_result.split_stats.diversity_stats.dev.providers }}</td>
+                    <td>{{ split_result.split_stats.diversity_stats.dev.units }}</td>
+                    <td>{{ split_result.split_stats.diversity_stats.dev.flags }}</td>
+                    <td>{{ "%.1f"|format(split_result.split_stats.diversity_stats.dev.avg_complexity) }}</td>
+                </tr>
+                <tr>
+                    <td><strong>Test</strong></td>
+                    <td>{{ split_result.split_stats.diversity_stats.test.providers }}</td>
+                    <td>{{ split_result.split_stats.diversity_stats.test.units }}</td>
+                    <td>{{ split_result.split_stats.diversity_stats.test.flags }}</td>
+                    <td>{{ "%.1f"|format(split_result.split_stats.diversity_stats.test.avg_complexity) }}</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- File Lists -->
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem;">
+        <div style="padding: 1rem; background: #f8f9fa; border-radius: 6px;">
+            <h4 style="margin-bottom: 1rem; color: #2c3e50; font-size: 1.1rem;">
+                📚 Training Files ({{ split_result.train_files|length }})
+            </h4>
+            <div style="max-height: 300px; overflow-y: auto;">
+                {% for file_id in split_result.train_files[:20] %}
+                <div style="padding: 0.5rem; margin: 0.25rem 0; background: white; border-radius: 4px; font-family: monospace; font-size: 0.85rem;">
+                    {{ file_id }}
+                </div>
+                {% endfor %}
+                {% if split_result.train_files|length > 20 %}
+                <div style="padding: 0.5rem; color: #666; font-style: italic; text-align: center;">
+                    ... and {{ split_result.train_files|length - 20 }} more files
+                </div>
+                {% endif %}
+            </div>
+        </div>
+        
+        <div style="padding: 1rem; background: #f8f9fa; border-radius: 6px;">
+            <h4 style="margin-bottom: 1rem; color: #2c3e50; font-size: 1.1rem;">
+                🔧 Development Files ({{ split_result.dev_files|length }})
+            </h4>
+            <div style="max-height: 300px; overflow-y: auto;">
+                {% for file_id in split_result.dev_files[:20] %}
+                <div style="padding: 0.5rem; margin: 0.25rem 0; background: white; border-radius: 4px; font-family: monospace; font-size: 0.85rem;">
+                    {{ file_id }}
+                </div>
+                {% endfor %}
+                {% if split_result.dev_files|length > 20 %}
+                <div style="padding: 0.5rem; color: #666; font-style: italic; text-align: center;">
+                    ... and {{ split_result.dev_files|length - 20 }} more files
+                </div>
+                {% endif %}
+            </div>
+        </div>
+        
+        <div style="padding: 1rem; background: #f8f9fa; border-radius: 6px;">
+            <h4 style="margin-bottom: 1rem; color: #2c3e50; font-size: 1.1rem;">
+                🧪 Test Files ({{ split_result.test_files|length }})
+            </h4>
+            <div style="max-height: 300px; overflow-y: auto;">
+                {% for file_id in split_result.test_files[:20] %}
+                <div style="padding: 0.5rem; margin: 0.25rem 0; background: white; border-radius: 4px; font-family: monospace; font-size: 0.85rem;">
+                    {{ file_id }}
+                </div>
+                {% endfor %}
+                {% if split_result.test_files|length > 20 %}
+                <div style="padding: 0.5rem; color: #666; font-style: italic; text-align: center;">
+                    ... and {{ split_result.test_files|length - 20 }} more files
+                </div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endif %}
+
+<!-- Next Steps -->
+<div class="card">
+    <h3>🚀 Next Steps</h3>
+    <p style="color: #666; margin-bottom: 1rem;">
+        After splitting your data, you can proceed to train your model with the properly split dataset.
+    </p>
+    <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+        <a href="{{ url_for('training.train') }}" class="btn btn-success">
+            🤖 Train Model
+        </a>
+        <a href="{{ url_for('training.data') }}" class="btn" style="background: #95a5a6;">
+            📊 View Training Data
+        </a>
+    </div>
+</div>
+
+<style>
+    .form-group {
+        margin-bottom: 0;
+    }
+    
+    #splitBtn:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+    }
+    
+    #ratioStatus.valid {
+        background: #d4edda;
+        color: #155724;
+    }
+    
+    #ratioStatus.invalid {
+        background: #f8d7da;
+        color: #721c24;
+    }
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const form = document.getElementById('splitForm');
+    const trainRatio = document.getElementById('train_ratio');
+    const devRatio = document.getElementById('dev_ratio');
+    const testRatio = document.getElementById('test_ratio');
+    const splitBtn = document.getElementById('splitBtn');
+    const ratioStatus = document.getElementById('ratioStatus');
+
+    function validateRatios() {
+        const train = parseFloat(trainRatio.value) || 0;
+        const dev = parseFloat(devRatio.value) || 0;
+        const test = parseFloat(testRatio.value) || 0;
+        const total = train + dev + test;
+        
+        if (Math.abs(total - 1.0) > 0.001) {
+            splitBtn.disabled = true;
+            ratioStatus.textContent = `Total: ${total.toFixed(2)} (must be 1.00)`;
+            ratioStatus.className = 'invalid';
+        } else {
+            splitBtn.disabled = false;
+            ratioStatus.textContent = `Total: ${total.toFixed(2)} ✓`;
+            ratioStatus.className = 'valid';
+        }
+    }
+
+    [trainRatio, devRatio, testRatio].forEach(input => {
+        input.addEventListener('input', validateRatios);
+        input.addEventListener('change', validateRatios);
+    });
+
+    validateRatios();
+
+    form.addEventListener('submit', function(e) {
+        splitBtn.innerHTML = '⏳ Splitting...';
+        splitBtn.disabled = true;
+    });
+});
+
+function resetForm() {
+    document.getElementById('train_ratio').value = '0.7';
+    document.getElementById('dev_ratio').value = '0.15';
+    document.getElementById('test_ratio').value = '0.15';
+    document.getElementById('random_seed').value = '42';
+    document.getElementById('min_test_samples').value = '5';
+    document.getElementById('ensure_diverse_test').checked = true;
+    
+    document.getElementById('train_ratio').dispatchEvent(new Event('input'));
+}
+</script>
+{% endblock %}

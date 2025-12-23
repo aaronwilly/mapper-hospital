@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000458",
+    "name": "First458 Last458",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "458 Main St, City458, ST 80000",
+    "phone": "5550458"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD8",
+    "referring_provider": "Dr. PHYSICIAN458 (ID: 1234)",
+    "admission_datetime": "2025-01-01 15:38:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Transfer)",
+    "collection_datetime": "2025-01-01 15:38:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 15:38:00",
+    "message_type": "ADT^A02",
+    "message_control_id": "MSG000458",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

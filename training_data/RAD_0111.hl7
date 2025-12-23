@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054902||ORU^R01|MSG593949111|P|2.5.1
+PID|1||MR565880^^^HospitalMRN||Williams^Olivia||20251118|M||||||PH0591204567
+PV1|1|O
+ORC|RE|ORD442115111
+OBR|1|ORD691188111|ACC42810618|XR^Neck|||20251118054902|||||||||Radiologist^Reporting||||||||||20251118054902
+OBX|1|TX|RADREPORT||Moderate cardiomegaly; recommend clinical correlation.||||||F
+OBX|2|TX|IMPRESSION||Impression: Moderate cardiomegaly; recommend clinical correlation.||||||C

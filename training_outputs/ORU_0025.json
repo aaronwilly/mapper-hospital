@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4540415",
+    "dob": "1984-01-18",
+    "gender": "M",
+    "address": "1340 Pine Rd, Franklin, Hi 82350",
+    "phone": "(276)360-1043",
+    "name": "Anthony Miller"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-26 01:07:31",
+    "encounter_number": "71592"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "71592",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-07-12 12:27:07",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-12 12:42:07",
+    "reported_datetime": "2025-07-12 13:12:07",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 67.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

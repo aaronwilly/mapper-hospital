@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "3239478",
+    "dob": "1981-08-23",
+    "gender": "F",
+    "address": "6019 5Th Ave, Ashland, Ut 56825",
+    "phone": "(882)785-2433",
+    "name": "Linda Johnson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-10-05 11:28:02",
+    "encounter_number": "53272"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "53272",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-10-05 00:22:38",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-10-05 00:37:38",
+    "reported_datetime": "2025-10-05 01:07:38",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 16.53,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 4.53,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 419.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 11.45,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "H",
+      "notes": "High"
+    }
+  ]
+}

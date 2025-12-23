@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "1601160",
+    "dob": "1957-10-21",
+    "gender": "M",
+    "address": "9006 Main St, Clayton, Co 89194",
+    "phone": "(833)852-5990",
+    "name": "Richard Wilson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-23 15:12:51",
+    "encounter_number": "95799"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "95799",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-06-27 20:46:10",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-27 21:01:10",
+    "reported_datetime": "2025-06-27 21:31:10",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 158.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118055004||ORU^R01|MSG938278173|P|2.5.1
+PID|1||MR872891^^^HospitalMRN||Garcia^Mary||20251118|M||||||PH5369735261
+PV1|1|O
+ORC|RE|ORD831758173
+OBR|1|ORD707569173|ACC41162127|PET^Abdomen|||20251118055004|||||||||Radiologist^Reporting||||||||||20251118055004
+OBX|1|TX|RADREPORT||Normal study for age and technique.||||||F
+OBX|2|TX|IMPRESSION||Impression: Normal study for age and technique.||||||C

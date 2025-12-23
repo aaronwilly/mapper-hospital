@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "7987842",
+    "dob": "1957-10-16",
+    "gender": "M",
+    "address": "8693 Pine Rd, Georgetown, In 43422",
+    "phone": "(408)538-2295",
+    "name": "Thomas Wilson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-13 09:14:06",
+    "encounter_number": "22119"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "22119",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-08-23 00:43:09",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-23 00:58:09",
+    "reported_datetime": "2025-08-23 01:28:09",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 194.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

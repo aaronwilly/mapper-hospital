@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301103100||ADT^A03|MSG000031|P|2.3
+EVN|A03|20250301103100
+PID|1||PAT000031||Last31^First31||19700101|M|||31 Main St^^City31^ST^80000||5550031
+PV1|1|I|WARD1^1^1|ICU||||1234^Physician31^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for COPD. Treatment provided: Observation. Condition improved and the patient was discharged.
+IN1|1|POS|PLN00031|Humana|100 Health Ln^^Denver^CO^80202|3035550031|Humana Support|Humana Group|20250301103100|20250301103100|PAT000031|Self|20250301103100|Active
+IN2|31|SUB000031|SubscriberLast31^SubscriberFirst31|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00031|EmployerName31
+IN3|31|CERT00031|20250301103100|20250301103100|Humana Certification|Eligible|Full Coverage|POS

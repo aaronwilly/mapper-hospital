@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "9245415",
+    "dob": "2007-02-23",
+    "gender": "M",
+    "address": "5734 Sunset Blvd, Riverton, Or 58249",
+    "phone": "(721)368-7507",
+    "name": "Michael Jackson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-10-06 03:13:19",
+    "encounter_number": "10963"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "10963",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-07-31 09:07:03",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-31 09:22:03",
+    "reported_datetime": "2025-07-31 09:52:03",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 193.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

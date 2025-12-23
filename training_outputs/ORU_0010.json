@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "5098412",
+    "dob": "1974-08-21",
+    "gender": "F",
+    "address": "4679 Pine Rd, Clinton, Ny 49651",
+    "phone": "(826)869-9666",
+    "name": "Helen Williams"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-19 02:33:11",
+    "encounter_number": "49240"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "49240",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-09-26 18:50:54",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-26 19:05:54",
+    "reported_datetime": "2025-09-26 19:35:54",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 154.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

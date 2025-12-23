@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "1949670",
+    "dob": "1989-11-08",
+    "gender": "F",
+    "address": "4384 Hillcrest Rd, Milton, Ga 47567",
+    "phone": "(899)456-3399",
+    "name": "Linda Johnson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-18 11:59:59",
+    "encounter_number": "36738"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "36738",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-09-27 00:18:49",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-27 00:33:49",
+    "reported_datetime": "2025-09-27 01:03:49",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.9,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "7210098",
+    "dob": "1944-04-25",
+    "gender": "F",
+    "address": "4091 5Th Ave, Arlington, Mt 70003",
+    "phone": "(387)649-6799",
+    "name": "Mary Robinson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-24 12:18:09",
+    "encounter_number": "46152"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "46152",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-07-21 19:34:48",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-21 19:49:48",
+    "reported_datetime": "2025-07-21 20:19:48",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 162.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

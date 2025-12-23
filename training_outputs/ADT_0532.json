@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000432",
+    "name": "First432 Last432",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "432 Main St, City432, ST 80000",
+    "phone": "5550432"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD2",
+    "referring_provider": "Dr. PHYSICIAN432 (ID: 1234)",
+    "admission_datetime": "2025-01-01 15:12:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Update)",
+    "collection_datetime": "2025-01-01 15:12:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 15:12:00",
+    "message_type": "ADT^A08",
+    "message_control_id": "MSG000432",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "2609881",
+    "dob": "1992-10-08",
+    "gender": "F",
+    "address": "8824 3Rd St, Springfield, Sc 18581",
+    "phone": "(415)886-4492",
+    "name": "Margaret Williams"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-27 18:57:42",
+    "encounter_number": "36945"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "36945",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-07-07 17:08:51",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-07 17:23:51",
+    "reported_datetime": "2025-07-07 17:53:51",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 11.63,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "L",
+      "notes": "Low"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 4.14,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 282.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 7.16,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

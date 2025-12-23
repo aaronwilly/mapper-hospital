@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "8486970",
+    "dob": "1981-11-18",
+    "gender": "F",
+    "address": "2970 Oak Ave, Dayton, De 36588",
+    "phone": "(203)837-5146",
+    "name": "Elizabeth Martinez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-26 04:37:38",
+    "encounter_number": "75358"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "75358",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-09-10 14:50:57",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-10 15:05:57",
+    "reported_datetime": "2025-09-10 15:35:57",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.71,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301103500||ADT^A03|MSG000035|P|2.3
+EVN|A03|20250301103500
+PID|1||PAT000035||Last35^First35||19700101|M|||35 Main St^^City35^ST^80000||5550035
+PV1|1|I|WARD5^5^0|ICU||||1234^Physician35^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Headache. Treatment provided: Pain Management. Condition improved and the patient was discharged.
+IN1|1|PPO|PLN00035|Humana|100 Health Ln^^Denver^CO^80202|3035550035|Humana Support|Humana Group|20250301103500|20250301103500|PAT000035|Self|20250301103500|Active
+IN2|35|SUB000035|SubscriberLast35^SubscriberFirst35|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00035|EmployerName35
+IN3|35|CERT00035|20250301103500|20250301103500|Humana Certification|Eligible|Full Coverage|PPO

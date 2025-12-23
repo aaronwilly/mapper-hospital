@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "7221581",
+    "dob": "2000-08-10",
+    "gender": "M",
+    "address": "9988 Main St, Oakland, Mo 62513",
+    "phone": "(828)871-9536",
+    "name": "William Davis"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-18 00:59:32",
+    "encounter_number": "17531"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "17531",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-10-09 15:24:05",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-10-09 15:39:05",
+    "reported_datetime": "2025-10-09 16:09:05",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.25,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

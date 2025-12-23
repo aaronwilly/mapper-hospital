@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "9545877",
+    "dob": "2000-04-09",
+    "gender": "M",
+    "address": "2504 Highland Ave, Springfield, Or 87732",
+    "phone": "(578)890-8430",
+    "name": "Matthew Garcia"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-30 06:46:37",
+    "encounter_number": "33163"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "33163",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-09-11 11:55:09",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-11 12:10:09",
+    "reported_datetime": "2025-09-11 12:40:09",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 16.94,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.69,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 315.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 9.3,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

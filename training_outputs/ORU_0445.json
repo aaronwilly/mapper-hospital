@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "1322326",
+    "dob": "1980-08-18",
+    "gender": "M",
+    "address": "6246 Maple Dr, Dayton, Nh 59809",
+    "phone": "(597)236-5428",
+    "name": "Matthew Jackson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-28 10:31:31",
+    "encounter_number": "58076"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "58076",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-09-24 10:08:21",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-24 10:23:21",
+    "reported_datetime": "2025-09-24 10:53:21",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 68.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

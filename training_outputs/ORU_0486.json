@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "5523281",
+    "dob": "2002-06-01",
+    "gender": "M",
+    "address": "414 3Rd St, Franklin, Sc 78300",
+    "phone": "(580)224-8345",
+    "name": "James Jones"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-30 00:25:46",
+    "encounter_number": "70331"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "70331",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-08-24 20:53:30",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-24 21:08:30",
+    "reported_datetime": "2025-08-24 21:38:30",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 194.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

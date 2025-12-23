@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "5105930",
+    "dob": "1993-12-17",
+    "gender": "F",
+    "address": "9108 Riverview Dr, Milton, Mn 10648",
+    "phone": "(688)363-6647",
+    "name": "Patricia White"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-25 02:43:36",
+    "encounter_number": "61648"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "61648",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-06-26 05:52:14",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-06-26 06:07:14",
+    "reported_datetime": "2025-06-26 06:37:14",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.51,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

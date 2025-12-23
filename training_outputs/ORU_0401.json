@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "3006411",
+    "dob": "1949-06-22",
+    "gender": "M",
+    "address": "3236 Elm St, Clinton, Ne 84633",
+    "phone": "(853)212-9587",
+    "name": "William Martin"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-17 15:22:17",
+    "encounter_number": "57652"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "57652",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-08-29 04:16:15",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-29 04:31:15",
+    "reported_datetime": "2025-08-29 05:01:15",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 12.31,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 4.5,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 243.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 8.56,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

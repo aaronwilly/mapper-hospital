@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "1702283",
+    "dob": "1999-02-06",
+    "gender": "M",
+    "address": "3468 3Rd St, Milton, Al 59239",
+    "phone": "(817)732-5355",
+    "name": "Daniel Jackson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-25 10:28:28",
+    "encounter_number": "89216"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "89216",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-08-31 14:01:19",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-31 14:16:19",
+    "reported_datetime": "2025-08-31 14:46:19",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 14.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

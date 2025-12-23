@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4378948",
+    "dob": "1983-05-26",
+    "gender": "F",
+    "address": "7893 Oak Ave, Madison, Ms 59508",
+    "phone": "(371)682-8231",
+    "name": "Dorothy Anderson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-24 00:33:29",
+    "encounter_number": "66810"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "66810",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-08-17 19:42:54",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-17 19:57:54",
+    "reported_datetime": "2025-08-17 20:27:54",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.28,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

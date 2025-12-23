@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4261548",
+    "dob": "1951-02-24",
+    "gender": "M",
+    "address": "9605 Highland Ave, Milton, Mn 15754",
+    "phone": "(230)403-4241",
+    "name": "William Anderson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-10-05 14:46:26",
+    "encounter_number": "44340"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "44340",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-09-09 16:14:42",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-09 16:29:42",
+    "reported_datetime": "2025-09-09 16:59:42",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 4.13,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

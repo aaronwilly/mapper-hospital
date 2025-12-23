@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "1711620",
+    "dob": "1985-09-29",
+    "gender": "F",
+    "address": "8508 3Rd St, Georgetown, Wa 15144",
+    "phone": "(771)596-9456",
+    "name": "Susan Clark"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-10 20:57:02",
+    "encounter_number": "34884"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "34884",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-07-03 12:20:08",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-03 12:35:08",
+    "reported_datetime": "2025-07-03 13:05:08",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 13.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

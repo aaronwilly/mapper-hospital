@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "9909268",
+    "dob": "1990-09-10",
+    "gender": "M",
+    "address": "303 5Th Ave, Springfield, Sc 42613",
+    "phone": "(431)910-6641",
+    "name": "Paul Hernandez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-10-06 19:00:21",
+    "encounter_number": "60272"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "60272",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-10-02 21:04:51",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-10-02 21:19:51",
+    "reported_datetime": "2025-10-02 21:49:51",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 89.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 102.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 137.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 4.94,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

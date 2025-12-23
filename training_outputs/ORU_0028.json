@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "6423634",
+    "dob": "1997-05-22",
+    "gender": "M",
+    "address": "6632 Riverview Dr, Centerville, Al 96200",
+    "phone": "(755)673-7770",
+    "name": "David Rodriguez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-10-04 03:52:11",
+    "encounter_number": "57419"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "57419",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-07-05 20:51:59",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-05 21:06:59",
+    "reported_datetime": "2025-07-05 21:36:59",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.7,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

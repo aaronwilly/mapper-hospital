@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "3970445",
+    "dob": "1970-10-19",
+    "gender": "M",
+    "address": "416 Pine Rd, Oakland, Me 63964",
+    "phone": "(885)952-5065",
+    "name": "Mark Garcia"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-10-05 18:48:35",
+    "encounter_number": "60140"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "60140",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-06-28 05:59:11",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-06-28 06:14:11",
+    "reported_datetime": "2025-06-28 06:44:11",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 91.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 101.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 136.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 3.95,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "2782083",
+    "dob": "1962-12-25",
+    "gender": "M",
+    "address": "7815 Elm St, Milton, Il 41013",
+    "phone": "(307)378-7292",
+    "name": "James Perez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-11 20:24:06",
+    "encounter_number": "18116"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "18116",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-06-24 20:05:31",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-06-24 20:20:31",
+    "reported_datetime": "2025-06-24 20:50:31",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 13.77,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 4.76,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 443.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 5.37,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

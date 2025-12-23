@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "9147706",
+    "dob": "1964-08-08",
+    "gender": "M",
+    "address": "3512 Riverview Dr, Georgetown, Ar 31579",
+    "phone": "(588)202-7396",
+    "name": "Robert Wilson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-11 06:10:45",
+    "encounter_number": "47388"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "47388",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-09-16 11:56:33",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-16 12:11:33",
+    "reported_datetime": "2025-09-16 12:41:33",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 71.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 94.58,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "L",
+      "notes": "Low"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 135.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 3.63,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

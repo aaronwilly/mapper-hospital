@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block title %}Prediction Results{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h2>All Prediction Results ({{ records|length }} total)</h2>
+    
+    {% if records %}
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Message (Preview)</th>
+                <th>Predicted Records (Preview)</th>
+                <th>Confidence</th>
+                <th>Created At</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for record in records %}
+            <tr>
+                <td>{{ record.id }}</td>
+                <td style="max-width: 250px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">
+                    {{ record.hl7_message[:80] }}...
+                </td>
+                <td style="max-width: 300px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">
+                    {{ record.predicted_records|string|truncate(100) }}
+                </td>
+                <td>{{ "%.1f"|format(record.confidence_score * 100) }}%</td>
+                <td>{{ record.created_at }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    {% else %}
+    <p>No predictions yet. <a href="/prediction/predict">Make a prediction</a> to get started.</p>
+    {% endif %}
+    
+    <div style="margin-top: 2rem;">
+        <a href="/prediction/predict" class="btn">Make New Prediction</a>
+    </div>
+</div>
+{% endblock %}

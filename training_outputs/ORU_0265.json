@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "7247000",
+    "dob": "1948-06-30",
+    "gender": "F",
+    "address": "2817 3Rd St, Milton, Ri 66848",
+    "phone": "(928)266-2941",
+    "name": "Barbara Lopez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-12 17:59:00",
+    "encounter_number": "34856"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "34856",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-08-31 00:54:59",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-31 01:09:59",
+    "reported_datetime": "2025-08-31 01:39:59",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 195.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

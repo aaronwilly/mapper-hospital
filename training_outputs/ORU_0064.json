@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "9816043",
+    "dob": "1973-12-25",
+    "gender": "F",
+    "address": "5150 Pine Rd, Clinton, Ny 54869",
+    "phone": "(759)562-5331",
+    "name": "Lisa Taylor"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-25 15:44:43",
+    "encounter_number": "42311"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "42311",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-06-12 11:54:35",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-12 12:09:35",
+    "reported_datetime": "2025-06-12 12:39:35",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 81.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 100.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 144.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 4.11,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

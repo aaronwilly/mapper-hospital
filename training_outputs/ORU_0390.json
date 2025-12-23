@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "1293919",
+    "dob": "1967-09-16",
+    "gender": "F",
+    "address": "5328 Cedar Ln, Ashland, Az 88089",
+    "phone": "(314)565-1599",
+    "name": "Jennifer Wilson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-17 08:19:11",
+    "encounter_number": "42588"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "42588",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-09-24 17:28:45",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-24 17:43:45",
+    "reported_datetime": "2025-09-24 18:13:45",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 13.9,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.23,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 418.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 4.28,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

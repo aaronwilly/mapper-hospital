@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "7777424",
+    "dob": "1963-05-25",
+    "gender": "F",
+    "address": "7610 Cedar Ln, Clayton, Nd 30574",
+    "phone": "(381)609-5725",
+    "name": "Barbara Ramirez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-23 10:34:58",
+    "encounter_number": "70820"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "70820",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-07-27 22:58:00",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-27 23:13:00",
+    "reported_datetime": "2025-07-27 23:43:00",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.05,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

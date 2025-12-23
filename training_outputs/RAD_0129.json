@@ -1,0 +1,29 @@
+{
+  "patient": {
+    "patient_id": "MR902573",
+    "name": "Grace Smith",
+    "dob": "2025-11-18",
+    "gender": "M"
+  },
+  "visit": {
+    "visit_type": "Outpatient"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "ORD117750129",
+    "lab_test_ordered": "Pelvis (XR)",
+    "collection_datetime": "2025-11-18 05:49:20",
+    "ordering_provider": "Dr. Reporting (ID: Radiologist)",
+    "cpt_loinc_code": "XR"
+  },
+  "lab_results": [
+    {
+      "test_name": "Radiology Report",
+      "notes": "Normal study for age and technique."
+    },
+    {
+      "test_name": "Impression",
+      "notes": "Impression: Normal study for age and technique."
+    }
+  ]
+}

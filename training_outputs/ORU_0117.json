@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "5339457",
+    "dob": "1942-09-24",
+    "gender": "F",
+    "address": "9169 Hillcrest Rd, Dayton, Hi 99091",
+    "phone": "(543)870-2463",
+    "name": "Linda White"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-29 14:36:51",
+    "encounter_number": "50250"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "50250",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-07-28 12:02:22",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-28 12:17:22",
+    "reported_datetime": "2025-07-28 12:47:22",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 221.61,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "H",
+      "notes": "High"
+    }
+  ]
+}

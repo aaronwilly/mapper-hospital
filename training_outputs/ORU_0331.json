@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "9079485",
+    "dob": "1989-11-30",
+    "gender": "M",
+    "address": "1516 Elm St, Oakland, Oh 95449",
+    "phone": "(501)678-9123",
+    "name": "William Rodriguez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-24 08:11:02",
+    "encounter_number": "35304"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "35304",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-08-21 18:59:57",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-21 19:14:57",
+    "reported_datetime": "2025-08-21 19:44:57",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 52.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

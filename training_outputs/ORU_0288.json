@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4697296",
+    "dob": "1943-04-09",
+    "gender": "F",
+    "address": "4230 5Th Ave, Clinton, Tn 26134",
+    "phone": "(881)339-9757",
+    "name": "Karen Rodriguez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-17 04:50:01",
+    "encounter_number": "21854"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "21854",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-07-04 00:52:31",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-04 01:07:31",
+    "reported_datetime": "2025-07-04 01:37:31",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 3.34,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

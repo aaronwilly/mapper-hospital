@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4479126",
+    "dob": "1962-05-22",
+    "gender": "F",
+    "address": "741 2Nd St, Springfield, Ca 93737",
+    "phone": "(911)891-8567",
+    "name": "Linda Rodriguez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-30 08:12:21",
+    "encounter_number": "35480"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "35480",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-09-26 17:46:35",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-26 18:01:35",
+    "reported_datetime": "2025-09-26 18:31:35",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 17.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

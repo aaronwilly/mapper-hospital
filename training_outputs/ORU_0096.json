@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "1923227",
+    "dob": "1980-01-16",
+    "gender": "M",
+    "address": "2887 Oak Ave, Springfield, Va 27984",
+    "phone": "(918)211-3684",
+    "name": "Joseph Martin"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-10 10:07:20",
+    "encounter_number": "78551"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "78551",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-09-24 12:57:36",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-24 13:12:36",
+    "reported_datetime": "2025-09-24 13:42:36",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 109.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

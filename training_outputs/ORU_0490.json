@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "3584462",
+    "dob": "1970-08-17",
+    "gender": "F",
+    "address": "7762 Main St, Madison, Mn 25496",
+    "phone": "(515)441-8971",
+    "name": "Betty Wilson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-11 08:18:54",
+    "encounter_number": "87125"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "87125",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-09-04 13:53:22",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-04 14:08:22",
+    "reported_datetime": "2025-09-04 14:38:22",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 80.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 97.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 136.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 3.51,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

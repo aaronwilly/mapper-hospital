@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "5780038",
+    "dob": "1983-04-29",
+    "gender": "F",
+    "address": "92 Park Ave, Franklin, Ak 64306",
+    "phone": "(872)332-5501",
+    "name": "Helen Garcia"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-26 00:56:01",
+    "encounter_number": "93211"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "93211",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-10-08 10:55:36",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-10-08 11:10:36",
+    "reported_datetime": "2025-10-08 11:40:36",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 89.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 105.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 144.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 4.12,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

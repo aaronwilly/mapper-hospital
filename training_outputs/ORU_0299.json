@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "9268659",
+    "dob": "2006-10-30",
+    "gender": "M",
+    "address": "6956 5Th Ave, Centerville, Vt 27881",
+    "phone": "(691)709-9437",
+    "name": "Matthew Martinez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-19 03:21:40",
+    "encounter_number": "26343"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "26343",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-06-16 22:28:48",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-16 22:43:48",
+    "reported_datetime": "2025-06-16 23:13:48",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 93.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 104.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 135.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 5.04,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

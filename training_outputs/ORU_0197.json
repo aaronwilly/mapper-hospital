@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "1940437",
+    "dob": "1977-06-28",
+    "gender": "M",
+    "address": "711 Park Ave, Riverton, Id 95701",
+    "phone": "(883)735-8509",
+    "name": "John Hernandez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-13 03:12:35",
+    "encounter_number": "29523"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "29523",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-10-06 17:35:25",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-10-06 17:50:25",
+    "reported_datetime": "2025-10-06 18:20:25",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 17.05,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 6.13,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "H",
+      "notes": "High"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 175.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 9.75,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

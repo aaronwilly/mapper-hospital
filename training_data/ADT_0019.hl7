@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301101900||ADT^A03|MSG000019|P|2.3
+EVN|A03|20250301101900
+PID|1||PAT000019||Last19^First19||19700101|M|||19 Main St^^City19^ST^80000||5550019
+PV1|1|I|WARD9^19^4|ICU||||1234^Physician19^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Pneumonia. Treatment provided: IV Fluids. Condition improved and the patient was discharged.
+IN1|1|PPO|PLN00019|Kaiser|100 Health Ln^^Denver^CO^80202|3035550019|Kaiser Support|Kaiser Group|20250301101900|20250301101900|PAT000019|Self|20250301101900|Active
+IN2|19|SUB000019|SubscriberLast19^SubscriberFirst19|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00019|EmployerName19
+IN3|19|CERT00019|20250301101900|20250301101900|Kaiser Certification|Eligible|Full Coverage|PPO

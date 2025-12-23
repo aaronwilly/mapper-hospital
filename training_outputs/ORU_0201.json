@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "6468907",
+    "dob": "1970-03-12",
+    "gender": "M",
+    "address": "3266 Sunset Blvd, Ashland, Md 40154",
+    "phone": "(312)533-4731",
+    "name": "Matthew Anderson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-10-03 07:43:24",
+    "encounter_number": "36208"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "36208",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-07-28 05:06:31",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-28 05:21:31",
+    "reported_datetime": "2025-07-28 05:51:31",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.98,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

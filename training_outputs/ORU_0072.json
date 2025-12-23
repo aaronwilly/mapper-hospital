@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "3403511",
+    "dob": "1948-07-23",
+    "gender": "F",
+    "address": "8550 Maple Dr, Georgetown, Ma 46064",
+    "phone": "(262)770-3869",
+    "name": "Barbara Martinez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-19 07:11:29",
+    "encounter_number": "82856"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "82856",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-07-02 03:39:01",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-02 03:54:01",
+    "reported_datetime": "2025-07-02 04:24:01",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.6,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

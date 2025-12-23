@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "9832465",
+    "dob": "1985-02-21",
+    "gender": "M",
+    "address": "5817 Cedar Ln, Milton, Ms 20357",
+    "phone": "(582)615-8520",
+    "name": "Michael Martin"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-10-03 14:31:20",
+    "encounter_number": "49318"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "49318",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-09-29 07:59:23",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-29 08:14:23",
+    "reported_datetime": "2025-09-29 08:44:23",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 11.63,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "L",
+      "notes": "Low"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 4.87,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 439.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 10.82,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

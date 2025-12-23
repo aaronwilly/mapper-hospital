@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "2519046",
+    "dob": "1943-12-11",
+    "gender": "M",
+    "address": "9807 Highland Ave, Dayton, Tn 63036",
+    "phone": "(469)349-6573",
+    "name": "Michael Williams"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-29 08:18:00",
+    "encounter_number": "27436"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "27436",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-07-30 19:45:08",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-30 20:00:08",
+    "reported_datetime": "2025-07-30 20:30:08",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 1.41,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

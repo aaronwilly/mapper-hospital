@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "8577425",
+    "dob": "2005-03-15",
+    "gender": "M",
+    "address": "7309 4Th St, Ashland, Tn 77083",
+    "phone": "(988)615-4352",
+    "name": "Daniel Martinez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-10-07 21:13:43",
+    "encounter_number": "60784"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "60784",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-07-08 11:52:24",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-08 12:07:24",
+    "reported_datetime": "2025-07-08 12:37:24",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 3.75,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

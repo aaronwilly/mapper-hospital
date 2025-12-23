@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000350",
+    "name": "First350 Last350",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "350 Main St, City350, ST 80000",
+    "phone": "5550350"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD0",
+    "referring_provider": "Dr. PHYSICIAN350 (ID: 1234)",
+    "admission_datetime": "2025-01-01 13:50:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Transfer)",
+    "collection_datetime": "2025-01-01 13:50:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 13:50:00",
+    "message_type": "ADT^A02",
+    "message_control_id": "MSG000350",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

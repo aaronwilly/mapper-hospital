@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "1666754",
+    "dob": "1952-03-22",
+    "gender": "M",
+    "address": "1353 Park Ave, Ashland, Or 84085",
+    "phone": "(735)523-5272",
+    "name": "Charles Martin"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-19 11:18:23",
+    "encounter_number": "41285"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "41285",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-08-13 11:14:02",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-13 11:29:02",
+    "reported_datetime": "2025-08-13 11:59:02",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 144.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

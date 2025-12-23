@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "7031903",
+    "dob": "1944-11-03",
+    "gender": "F",
+    "address": "8806 4Th St, Ashland, Co 24335",
+    "phone": "(987)454-6816",
+    "name": "Margaret Johnson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-20 00:26:19",
+    "encounter_number": "15806"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "15806",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-07-06 10:40:20",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-06 10:55:20",
+    "reported_datetime": "2025-07-06 11:25:20",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 3.8,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "L",
+      "notes": "Low"
+    }
+  ]
+}

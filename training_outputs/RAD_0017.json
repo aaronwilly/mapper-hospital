@@ -1,0 +1,29 @@
+{
+  "patient": {
+    "patient_id": "MR730428",
+    "name": "Chloe Davis",
+    "dob": "2025-11-18",
+    "gender": "M"
+  },
+  "visit": {
+    "visit_type": "Outpatient"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "ORD53958817",
+    "lab_test_ordered": "Neck (XR)",
+    "collection_datetime": "2025-11-18 05:47:28",
+    "ordering_provider": "Dr. Reporting (ID: Radiologist)",
+    "cpt_loinc_code": "XR"
+  },
+  "lab_results": [
+    {
+      "test_name": "Radiology Report",
+      "notes": "Acute displaced fracture through the distal radius."
+    },
+    {
+      "test_name": "Impression",
+      "notes": "Impression: Acute displaced fracture through the distal radius."
+    }
+  ]
+}

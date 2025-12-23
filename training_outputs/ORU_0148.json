@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "5418274",
+    "dob": "1985-07-08",
+    "gender": "M",
+    "address": "4716 Oak Ave, Georgetown, Tx 54825",
+    "phone": "(277)767-3924",
+    "name": "Matthew Clark"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-30 09:52:25",
+    "encounter_number": "38647"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "38647",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-08-08 15:28:33",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-08 15:43:33",
+    "reported_datetime": "2025-08-08 16:13:33",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 76.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 105.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 136.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 3.63,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

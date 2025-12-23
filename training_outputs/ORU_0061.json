@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "1137194",
+    "dob": "1998-02-22",
+    "gender": "F",
+    "address": "7070 Pine Rd, Dayton, Ks 57943",
+    "phone": "(982)612-6995",
+    "name": "Elizabeth Moore"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-28 20:52:58",
+    "encounter_number": "84747"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "84747",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-09-04 20:04:06",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-04 20:19:06",
+    "reported_datetime": "2025-09-04 20:49:06",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 1.55,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

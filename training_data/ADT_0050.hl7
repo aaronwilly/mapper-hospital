@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301105000||ADT^A03|MSG000050|P|2.3
+EVN|A03|20250301105000
+PID|1||PAT000050||Last50^First50||19700101|M|||50 Main St^^City50^ST^80000||5550050
+PV1|1|I|WARD0^20^0|ICU||||1234^Physician50^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for COPD. Treatment provided: Pain Management. Condition improved and the patient was discharged.
+IN1|1|HMO|PLN00050|Kaiser|100 Health Ln^^Denver^CO^80202|3035550050|Kaiser Support|Kaiser Group|20250301105000|20250301105000|PAT000050|Self|20250301105000|Active
+IN2|50|SUB000050|SubscriberLast50^SubscriberFirst50|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00050|EmployerName50
+IN3|50|CERT00050|20250301105000|20250301105000|Kaiser Certification|Eligible|Full Coverage|HMO

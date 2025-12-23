@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4280754",
+    "dob": "1966-09-17",
+    "gender": "F",
+    "address": "1762 Pine Rd, Greenville, Al 61864",
+    "phone": "(540)835-7224",
+    "name": "Dorothy Martin"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-26 10:33:29",
+    "encounter_number": "66441"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "66441",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-08-30 00:46:59",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-30 01:01:59",
+    "reported_datetime": "2025-08-30 01:31:59",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 101.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

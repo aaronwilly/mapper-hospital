@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000076",
+    "name": "First76 Last76",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "76 Main St, City76, ST 80000",
+    "phone": "5550076"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD6",
+    "referring_provider": "Dr. PHYSICIAN76 (ID: 1234)",
+    "admission_datetime": "2025-01-01 09:16:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Register)",
+    "collection_datetime": "2025-01-01 09:16:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 09:16:00",
+    "message_type": "ADT^A04",
+    "message_control_id": "MSG000076",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

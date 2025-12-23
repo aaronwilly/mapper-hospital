@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "3427461",
+    "dob": "1996-02-16",
+    "gender": "M",
+    "address": "8860 Cedar Ln, Milton, Hi 24408",
+    "phone": "(876)226-3159",
+    "name": "William Ramirez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-29 14:04:57",
+    "encounter_number": "87182"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "87182",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-10-04 18:07:49",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-10-04 18:22:49",
+    "reported_datetime": "2025-10-04 18:52:49",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 121.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

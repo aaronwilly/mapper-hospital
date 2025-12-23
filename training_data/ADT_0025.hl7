@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301102500||ADT^A03|MSG000025|P|2.3
+EVN|A03|20250301102500
+PID|1||PAT000025||Last25^First25||19700101|M|||25 Main St^^City25^ST^80000||5550025
+PV1|1|I|WARD5^25^0|ICU||||1234^Physician25^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for COVID-19. Treatment provided: IV Fluids. Condition improved and the patient was discharged.
+IN1|1|POS|PLN00025|Cigna|100 Health Ln^^Denver^CO^80202|3035550025|Cigna Support|Cigna Group|20250301102500|20250301102500|PAT000025|Self|20250301102500|Active
+IN2|25|SUB000025|SubscriberLast25^SubscriberFirst25|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00025|EmployerName25
+IN3|25|CERT00025|20250301102500|20250301102500|Cigna Certification|Eligible|Full Coverage|POS

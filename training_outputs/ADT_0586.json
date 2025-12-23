@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000486",
+    "name": "First486 Last486",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "486 Main St, City486, ST 80000",
+    "phone": "5550486"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD6",
+    "referring_provider": "Dr. PHYSICIAN486 (ID: 1234)",
+    "admission_datetime": "2025-01-01 16:06:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Update)",
+    "collection_datetime": "2025-01-01 16:06:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 16:06:00",
+    "message_type": "ADT^A08",
+    "message_control_id": "MSG000486",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

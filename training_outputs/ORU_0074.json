@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4188068",
+    "dob": "1941-04-08",
+    "gender": "M",
+    "address": "1932 Sunset Blvd, Milton, Nh 41797",
+    "phone": "(912)818-4350",
+    "name": "Michael Robinson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-11 14:01:54",
+    "encounter_number": "82362"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "82362",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-08-02 23:07:34",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-02 23:22:34",
+    "reported_datetime": "2025-08-02 23:52:34",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.41,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

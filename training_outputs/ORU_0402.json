@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4187908",
+    "dob": "1941-12-31",
+    "gender": "F",
+    "address": "1053 Highland Ave, Dayton, De 78492",
+    "phone": "(510)262-4403",
+    "name": "Patricia White"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-10-03 01:25:18",
+    "encounter_number": "86188"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "86188",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-06-20 20:53:08",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-06-20 21:08:08",
+    "reported_datetime": "2025-06-20 21:38:08",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 0.88,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

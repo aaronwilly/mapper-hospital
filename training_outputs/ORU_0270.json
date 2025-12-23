@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "3153282",
+    "dob": "1980-05-17",
+    "gender": "M",
+    "address": "168 2Nd St, Milton, Tn 56486",
+    "phone": "(547)430-7867",
+    "name": "Charles Ramirez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-19 08:03:33",
+    "encounter_number": "80464"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "80464",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-07-30 21:34:22",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-30 21:49:22",
+    "reported_datetime": "2025-07-30 22:19:22",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 16.4,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.15,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 345.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 6.73,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

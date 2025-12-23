@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301110700||ADT^A03|MSG000067|P|2.3
+EVN|A03|20250301110700
+PID|1||PAT000067||Last67^First67||19700101|M|||67 Main St^^City67^ST^80000||5550067
+PV1|1|I|WARD7^7^2|ICU||||1234^Physician67^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Headache. Treatment provided: IV Fluids. Condition improved and the patient was discharged.
+IN1|1|EPO|PLN00067|Kaiser|100 Health Ln^^Denver^CO^80202|3035550067|Kaiser Support|Kaiser Group|20250301110700|20250301110700|PAT000067|Self|20250301110700|Active
+IN2|67|SUB000067|SubscriberLast67^SubscriberFirst67|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00067|EmployerName67
+IN3|67|CERT00067|20250301110700|20250301110700|Kaiser Certification|Eligible|Full Coverage|EPO

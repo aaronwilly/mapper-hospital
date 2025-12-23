@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "1937270",
+    "dob": "1940-10-09",
+    "gender": "M",
+    "address": "2267 Oak Ave, Oakland, Va 28753",
+    "phone": "(586)950-1431",
+    "name": "Mark Davis"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-10 07:16:56",
+    "encounter_number": "58717"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "58717",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-08-10 01:07:16",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-10 01:22:16",
+    "reported_datetime": "2025-08-10 01:52:16",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 12.43,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 6.26,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "H",
+      "notes": "High"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 243.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 4.98,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

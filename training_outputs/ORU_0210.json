@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "6331091",
+    "dob": "1953-09-04",
+    "gender": "F",
+    "address": "9923 3Rd St, Springfield, Tn 57325",
+    "phone": "(607)351-8006",
+    "name": "Barbara Taylor"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-28 09:10:16",
+    "encounter_number": "11597"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "11597",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-08-14 02:19:08",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-14 02:34:08",
+    "reported_datetime": "2025-08-14 03:04:08",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 106.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

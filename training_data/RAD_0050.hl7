@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054801||ORU^R01|MSG43755350|P|2.5.1
+PID|1||MR149191^^^HospitalMRN||Taylor^John||20251118|F||||||PH3753074007
+PV1|1|O
+ORC|RE|ORD03189750
+OBR|1|ORD37844050|ACC53447616|NM^Chest|||20251118054801|||||||||Radiologist^Reporting||||||||||20251118054801
+OBX|1|TX|RADREPORT||Mild degenerative changes without acute osseous abnormality.||||||F
+OBX|2|TX|IMPRESSION||Impression: Mild degenerative changes without acute osseous abnormality.||||||F

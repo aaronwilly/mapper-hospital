@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "5609255",
+    "dob": "1963-10-04",
+    "gender": "F",
+    "address": "3006 Hillcrest Rd, Dayton, Nm 46735",
+    "phone": "(607)427-3101",
+    "name": "Susan Lewis"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-24 07:20:17",
+    "encounter_number": "72694"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "72694",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-08-21 16:22:52",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-21 16:37:52",
+    "reported_datetime": "2025-08-21 17:07:52",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 2.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

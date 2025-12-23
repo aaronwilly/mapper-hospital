@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054814||ORU^R01|MSG75863663|P|2.5.1
+PID|1||MR361799^^^HospitalMRN||Gonzalez^Linda||20251118|F||||||PH8751386614
+PV1|1|O
+ORC|RE|ORD30336963
+OBR|1|ORD03798463|ACC68422021|PET^Extremity|||20251118054814|||||||||Radiologist^Reporting||||||||||20251118054814
+OBX|1|TX|RADREPORT||No acute fracture identified.||||||F
+OBX|2|TX|IMPRESSION||Impression: No acute fracture identified.||||||C

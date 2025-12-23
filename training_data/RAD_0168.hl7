@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054959||ORU^R01|MSG937061168|P|2.5.1
+PID|1||MR912561^^^HospitalMRN||Anderson^Chloe||20251118|M||||||PH7693595148
+PV1|1|O
+ORC|RE|ORD239633168
+OBR|1|ORD933980168|ACC87067317|US^Neck|||20251118054959|||||||||Radiologist^Reporting||||||||||20251118054959
+OBX|1|TX|RADREPORT||No acute cardiopulmonary disease identified.||||||F
+OBX|2|TX|IMPRESSION||Impression: No acute cardiopulmonary disease identified.||||||C

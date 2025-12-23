@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301111200||ADT^A03|MSG000072|P|2.3
+EVN|A03|20250301111200
+PID|1||PAT000072||Last72^First72||19700101|M|||72 Main St^^City72^ST^80000||5550072
+PV1|1|I|WARD2^12^2|ICU||||1234^Physician72^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Fracture. Treatment provided: Rest. Condition improved and the patient was discharged.
+IN1|1|PPO|PLN00072|United Health|100 Health Ln^^Denver^CO^80202|3035550072|United Health Support|United Health Group|20250301111200|20250301111200|PAT000072|Self|20250301111200|Active
+IN2|72|SUB000072|SubscriberLast72^SubscriberFirst72|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00072|EmployerName72
+IN3|72|CERT00072|20250301111200|20250301111200|United Health Certification|Eligible|Full Coverage|PPO

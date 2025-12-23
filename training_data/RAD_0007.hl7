@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054718||ORU^R01|MSG9804207|P|2.5.1
+PID|1||MR147519^^^HospitalMRN||Rodriguez^Sam||20251118|M||||||PH5851138788
+PV1|1|O
+ORC|RE|ORD2217847
+OBR|1|ORD3988827|ACC19898807|NM^Extremity|||20251118054718|||||||||Radiologist^Reporting||||||||||20251118054718
+OBX|1|TX|RADREPORT||No acute cardiopulmonary disease identified.||||||F
+OBX|2|TX|IMPRESSION||Impression: No acute cardiopulmonary disease identified.||||||C

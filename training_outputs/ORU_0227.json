@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "1938272",
+    "dob": "1963-10-18",
+    "gender": "F",
+    "address": "8750 Elm St, Oakland, Dc 51482",
+    "phone": "(758)633-8780",
+    "name": "Betty Jackson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-10-03 12:38:00",
+    "encounter_number": "28993"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "28993",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-10-07 23:14:50",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-10-07 23:29:50",
+    "reported_datetime": "2025-10-07 23:59:50",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 171.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

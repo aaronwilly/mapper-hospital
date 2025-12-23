@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000016",
+    "name": "First16 Last16",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "16 Main St, City16, ST 80000",
+    "phone": "5550016"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD6",
+    "referring_provider": "Dr. PHYSICIAN16 (ID: 1234)",
+    "admission_datetime": "2025-01-01 08:16:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Register)",
+    "collection_datetime": "2025-01-01 08:16:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 08:16:00",
+    "message_type": "ADT^A04",
+    "message_control_id": "MSG000016",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

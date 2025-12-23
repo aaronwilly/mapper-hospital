@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "9567311",
+    "dob": "1969-09-01",
+    "gender": "M",
+    "address": "6776 Oak Ave, Clinton, Tn 84511",
+    "phone": "(459)563-5175",
+    "name": "Thomas Brown"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-10-08 04:24:56",
+    "encounter_number": "12132"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "12132",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-07-02 16:06:41",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-02 16:21:41",
+    "reported_datetime": "2025-07-02 16:51:41",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 92.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 105.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 145.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 4.79,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

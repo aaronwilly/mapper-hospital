@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "7486822",
+    "dob": "1977-05-16",
+    "gender": "F",
+    "address": "3070 2Nd St, Oakland, Nj 58148",
+    "phone": "(731)473-2353",
+    "name": "Nancy Anderson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-27 19:52:18",
+    "encounter_number": "66440"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "66440",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-08-30 19:00:36",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-30 19:15:36",
+    "reported_datetime": "2025-08-30 19:45:36",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 154.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

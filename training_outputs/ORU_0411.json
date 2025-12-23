@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "4503204",
+    "dob": "1989-09-10",
+    "gender": "F",
+    "address": "4973 Pine Rd, Georgetown, Ky 40537",
+    "phone": "(422)563-1447",
+    "name": "Helen Davis"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-12 06:44:19",
+    "encounter_number": "26136"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "26136",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-08-23 20:57:13",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-23 21:12:13",
+    "reported_datetime": "2025-08-23 21:42:13",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 94.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 97.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 133.59,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "L",
+      "notes": "Low"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 3.69,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

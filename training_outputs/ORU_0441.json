@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "9682223",
+    "dob": "1969-01-19",
+    "gender": "M",
+    "address": "2964 2Nd St, Springfield, Ut 37060",
+    "phone": "(595)781-3823",
+    "name": "Daniel Gonzalez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-17 02:14:02",
+    "encounter_number": "30428"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "30428",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-09-21 07:46:15",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-21 08:01:15",
+    "reported_datetime": "2025-09-21 08:31:15",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 74.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 103.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 144.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 4.5,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

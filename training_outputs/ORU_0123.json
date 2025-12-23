@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "1983923",
+    "dob": "1993-06-27",
+    "gender": "M",
+    "address": "1709 Park Ave, Dayton, Or 73265",
+    "phone": "(782)894-8178",
+    "name": "James Jones"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-21 08:55:09",
+    "encounter_number": "57002"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "57002",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-06-15 04:58:24",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-15 05:13:24",
+    "reported_datetime": "2025-06-15 05:43:24",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 3.87,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "L",
+      "notes": "Low"
+    }
+  ]
+}

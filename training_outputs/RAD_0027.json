@@ -1,0 +1,29 @@
+{
+  "patient": {
+    "patient_id": "MR690535",
+    "name": "Emma Williams",
+    "dob": "2025-11-18",
+    "gender": "M"
+  },
+  "visit": {
+    "visit_type": "Outpatient"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "ORD75124427",
+    "lab_test_ordered": "Spine (NM)",
+    "collection_datetime": "2025-11-18 05:47:38",
+    "ordering_provider": "Dr. Reporting (ID: Radiologist)",
+    "cpt_loinc_code": "NM"
+  },
+  "lab_results": [
+    {
+      "test_name": "Radiology Report",
+      "notes": "Moderate cardiomegaly; recommend clinical correlation."
+    },
+    {
+      "test_name": "Impression",
+      "notes": "Impression: Moderate cardiomegaly; recommend clinical correlation."
+    }
+  ]
+}

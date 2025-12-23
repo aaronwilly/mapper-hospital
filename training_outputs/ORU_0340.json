@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "8637262",
+    "dob": "1995-01-24",
+    "gender": "M",
+    "address": "218 5Th Ave, Clinton, Nc 53785",
+    "phone": "(221)381-5322",
+    "name": "David Lewis"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-10-05 22:23:28",
+    "encounter_number": "87857"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "87857",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-08-09 13:44:02",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-09 13:59:02",
+    "reported_datetime": "2025-08-09 14:29:02",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 15.12,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.67,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 235.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 9.43,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

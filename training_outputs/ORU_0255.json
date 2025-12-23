@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "7377917",
+    "dob": "1976-04-05",
+    "gender": "F",
+    "address": "3495 4Th St, Clayton, Nm 46872",
+    "phone": "(246)365-9750",
+    "name": "Betty Perez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-10-08 11:47:58",
+    "encounter_number": "21759"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "21759",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-09-05 07:01:05",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-05 07:16:05",
+    "reported_datetime": "2025-09-05 07:46:05",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 4.28,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

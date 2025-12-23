@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4085098",
+    "dob": "2005-09-19",
+    "gender": "F",
+    "address": "2058 Sunset Blvd, Franklin, Tn 42983",
+    "phone": "(961)917-2311",
+    "name": "Maria Garcia"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-10-05 08:17:22",
+    "encounter_number": "23501"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "23501",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-10-04 21:47:08",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-10-04 22:02:08",
+    "reported_datetime": "2025-10-04 22:32:08",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 2.93,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

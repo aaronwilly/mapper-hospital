@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "8795419",
+    "dob": "1947-11-24",
+    "gender": "F",
+    "address": "8712 3Rd St, Arlington, Md 68008",
+    "phone": "(827)936-9270",
+    "name": "Linda Sanchez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-14 02:47:53",
+    "encounter_number": "68446"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "68446",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-07-06 13:44:37",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-06 13:59:37",
+    "reported_datetime": "2025-07-06 14:29:37",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 70.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

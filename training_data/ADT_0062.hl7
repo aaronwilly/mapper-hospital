@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301110200||ADT^A03|MSG000062|P|2.3
+EVN|A03|20250301110200
+PID|1||PAT000062||Last62^First62||19700101|M|||62 Main St^^City62^ST^80000||5550062
+PV1|1|I|WARD2^2^2|ICU||||1234^Physician62^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Flu. Treatment provided: Pain Management. Condition improved and the patient was discharged.
+IN1|1|EPO|PLN00062|Kaiser|100 Health Ln^^Denver^CO^80202|3035550062|Kaiser Support|Kaiser Group|20250301110200|20250301110200|PAT000062|Self|20250301110200|Active
+IN2|62|SUB000062|SubscriberLast62^SubscriberFirst62|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00062|EmployerName62
+IN3|62|CERT00062|20250301110200|20250301110200|Kaiser Certification|Eligible|Full Coverage|EPO

@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "1738700",
+    "dob": "1946-02-24",
+    "gender": "M",
+    "address": "9746 Riverview Dr, Riverton, Me 71194",
+    "phone": "(247)305-9529",
+    "name": "John Martinez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-17 11:22:06",
+    "encounter_number": "12946"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "12946",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-08-30 15:26:36",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-30 15:41:36",
+    "reported_datetime": "2025-08-30 16:11:36",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 94.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 97.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 137.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 3.52,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

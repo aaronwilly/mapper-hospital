@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "8484373",
+    "dob": "1991-11-09",
+    "gender": "F",
+    "address": "7785 4Th St, Centerville, Mi 55121",
+    "phone": "(367)464-2480",
+    "name": "Susan Martin"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-10-10 08:40:16",
+    "encounter_number": "16507"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "16507",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-07-20 14:32:58",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-20 14:47:58",
+    "reported_datetime": "2025-07-20 15:17:58",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 86.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 107.27,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "H",
+      "notes": "High"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 146.15,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "H",
+      "notes": "High"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 3.51,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

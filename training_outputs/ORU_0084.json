@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "9099554",
+    "dob": "1998-05-30",
+    "gender": "M",
+    "address": "4850 Park Ave, Dayton, Co 25213",
+    "phone": "(947)345-6707",
+    "name": "David Smith"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-30 06:10:02",
+    "encounter_number": "37114"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "37114",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-09-28 06:47:32",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-28 07:02:32",
+    "reported_datetime": "2025-09-28 07:32:32",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 3.81,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "L",
+      "notes": "Low"
+    }
+  ]
+}

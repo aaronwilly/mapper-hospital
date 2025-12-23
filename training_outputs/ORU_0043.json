@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "7631419",
+    "dob": "1954-01-08",
+    "gender": "F",
+    "address": "907 Main St, Franklin, Ma 37686",
+    "phone": "(985)340-5186",
+    "name": "Mary Davis"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-30 18:22:37",
+    "encounter_number": "11013"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "11013",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-08-23 03:21:17",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-23 03:36:17",
+    "reported_datetime": "2025-08-23 04:06:17",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 100.57,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "H",
+      "notes": "High"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 107.36,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "H",
+      "notes": "High"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 144.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 4.52,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

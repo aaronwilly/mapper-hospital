@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000026",
+    "name": "First26 Last26",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "26 Main St, City26, ST 80000",
+    "phone": "5550026"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD6",
+    "referring_provider": "Dr. PHYSICIAN26 (ID: 1234)",
+    "admission_datetime": "2025-01-01 08:26:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Transfer)",
+    "collection_datetime": "2025-01-01 08:26:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 08:26:00",
+    "message_type": "ADT^A02",
+    "message_control_id": "MSG000026",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

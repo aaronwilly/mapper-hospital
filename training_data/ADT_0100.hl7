@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301114000||ADT^A03|MSG000100|P|2.3
+EVN|A03|20250301114000
+PID|1||PAT000100||Last100^First100||19700101|M|||100 Main St^^City100^ST^80000||5550100
+PV1|1|I|WARD0^10^0|ICU||||1234^Physician100^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for COVID-19. Treatment provided: Steroids. Condition improved and the patient was discharged.
+IN1|1|PPO|PLN00100|Blue Cross|100 Health Ln^^Denver^CO^80202|3035550100|Blue Cross Support|Blue Cross Group|20250301114000|20250301114000|PAT000100|Self|20250301114000|Active
+IN2|100|SUB000100|SubscriberLast100^SubscriberFirst100|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00100|EmployerName100
+IN3|100|CERT00100|20250301114000|20250301114000|Blue Cross Certification|Eligible|Full Coverage|PPO

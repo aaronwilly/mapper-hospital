@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "1687078",
+    "dob": "1988-04-16",
+    "gender": "F",
+    "address": "4646 Riverview Dr, Arlington, Dc 16972",
+    "phone": "(700)513-1083",
+    "name": "Mary Anderson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-29 22:43:19",
+    "encounter_number": "16540"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "16540",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-07-02 04:28:06",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-02 04:43:06",
+    "reported_datetime": "2025-07-02 05:13:06",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 182.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

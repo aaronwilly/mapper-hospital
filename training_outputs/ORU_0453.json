@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "6554277",
+    "dob": "1945-02-20",
+    "gender": "F",
+    "address": "3194 Highland Ave, Fairview, Md 92926",
+    "phone": "(786)434-4883",
+    "name": "Dorothy Sanchez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-25 02:14:11",
+    "encounter_number": "71571"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "71571",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-08-22 17:20:38",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-22 17:35:38",
+    "reported_datetime": "2025-08-22 18:05:38",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 14.54,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.89,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 184.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 9.44,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

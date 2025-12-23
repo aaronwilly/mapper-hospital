@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301100100||ADT^A03|MSG000001|P|2.3
+EVN|A03|20250301100100
+PID|1||PAT000001||Last1^First1||19700101|M|||1 Main St^^City1^ST^80000||5550001
+PV1|1|I|WARD1^1^1|ICU||||1234^Physician1^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for COPD. Treatment provided: IV Fluids. Condition improved and the patient was discharged.
+IN1|1|HMO|PLN00001|United Health|100 Health Ln^^Denver^CO^80202|3035550001|United Health Support|United Health Group|20250301100100|20250301100100|PAT000001|Self|20250301100100|Active
+IN2|1|SUB000001|SubscriberLast1^SubscriberFirst1|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00001|EmployerName1
+IN3|1|CERT00001|20250301100100|20250301100100|United Health Certification|Eligible|Full Coverage|HMO

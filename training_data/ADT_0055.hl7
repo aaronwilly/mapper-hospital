@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301105500||ADT^A03|MSG000055|P|2.3
+EVN|A03|20250301105500
+PID|1||PAT000055||Last55^First55||19700101|M|||55 Main St^^City55^ST^80000||5550055
+PV1|1|I|WARD5^25^0|ICU||||1234^Physician55^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Allergy. Treatment provided: Antihistamines. Condition improved and the patient was discharged.
+IN1|1|PPO|PLN00055|Humana|100 Health Ln^^Denver^CO^80202|3035550055|Humana Support|Humana Group|20250301105500|20250301105500|PAT000055|Self|20250301105500|Active
+IN2|55|SUB000055|SubscriberLast55^SubscriberFirst55|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00055|EmployerName55
+IN3|55|CERT00055|20250301105500|20250301105500|Humana Certification|Eligible|Full Coverage|PPO

@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000255",
+    "name": "First255 Last255",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "255 Main St, City255, ST 80000",
+    "phone": "5550255"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD5",
+    "referring_provider": "Dr. PHYSICIAN255 (ID: 1234)",
+    "admission_datetime": "2025-01-01 12:15:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Discharge)",
+    "collection_datetime": "2025-01-01 12:15:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 12:15:00",
+    "message_type": "ADT^A03",
+    "message_control_id": "MSG000255",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

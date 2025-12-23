@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "6070402",
+    "dob": "1962-11-15",
+    "gender": "F",
+    "address": "8745 5Th Ave, Dayton, Mo 86818",
+    "phone": "(515)951-7743",
+    "name": "Elizabeth Thompson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-13 19:30:35",
+    "encounter_number": "24322"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "24322",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-09-06 15:07:01",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-06 15:22:01",
+    "reported_datetime": "2025-09-06 15:52:01",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 67.12,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "L",
+      "notes": "Low"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 106.92,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "H",
+      "notes": "High"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 139.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 3.77,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

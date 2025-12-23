@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "1226440",
+    "dob": "1936-09-12",
+    "gender": "M",
+    "address": "163 Hillcrest Rd, Riverton, Ny 54353",
+    "phone": "(924)287-4314",
+    "name": "Daniel Martin"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-25 02:15:09",
+    "encounter_number": "68238"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "68238",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-09-21 13:52:07",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-21 14:07:07",
+    "reported_datetime": "2025-09-21 14:37:07",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.2,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

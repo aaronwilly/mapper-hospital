@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "8871835",
+    "dob": "1959-10-13",
+    "gender": "M",
+    "address": "146 Sunset Blvd, Dayton, Nj 72530",
+    "phone": "(506)209-8052",
+    "name": "David Martinez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-21 14:19:38",
+    "encounter_number": "10946"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "10946",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-06-20 02:20:11",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-06-20 02:35:11",
+    "reported_datetime": "2025-06-20 03:05:11",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.18,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "9307817",
+    "dob": "1992-06-21",
+    "gender": "M",
+    "address": "8604 2Nd St, Fairview, Wa 81707",
+    "phone": "(628)608-1151",
+    "name": "Paul Wilson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-10-07 06:53:24",
+    "encounter_number": "48564"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "48564",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-08-30 00:21:01",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-30 00:36:01",
+    "reported_datetime": "2025-08-30 01:06:01",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 2.55,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

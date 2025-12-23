@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "1303099",
+    "dob": "1953-05-02",
+    "gender": "M",
+    "address": "1656 Pine Rd, Greenville, Dc 80078",
+    "phone": "(959)600-3759",
+    "name": "Robert Clark"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-19 22:20:14",
+    "encounter_number": "98785"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "98785",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-09-18 14:51:24",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-18 15:06:24",
+    "reported_datetime": "2025-09-18 15:36:24",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 12.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "4817030",
+    "dob": "1958-02-14",
+    "gender": "F",
+    "address": "1009 Riverview Dr, Georgetown, Nv 64870",
+    "phone": "(748)903-8779",
+    "name": "Karen Jackson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-12 14:09:57",
+    "encounter_number": "72424"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "72424",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-08-07 01:56:53",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-07 02:11:53",
+    "reported_datetime": "2025-08-07 02:41:53",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 16.16,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.97,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 248.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 6.96,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

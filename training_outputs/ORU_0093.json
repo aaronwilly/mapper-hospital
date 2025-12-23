@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4574477",
+    "dob": "1951-06-11",
+    "gender": "M",
+    "address": "2490 Highland Ave, Georgetown, Ri 99989",
+    "phone": "(653)422-2420",
+    "name": "Joseph Lopez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-10-06 18:15:41",
+    "encounter_number": "87276"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "87276",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-08-31 17:39:16",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-31 17:54:16",
+    "reported_datetime": "2025-08-31 18:24:16",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.96,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "3277572",
+    "dob": "1964-08-04",
+    "gender": "F",
+    "address": "2555 5Th Ave, Clinton, Ny 53923",
+    "phone": "(673)623-1917",
+    "name": "Karen Johnson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-10-01 02:10:35",
+    "encounter_number": "98892"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "98892",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-09-14 01:43:23",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-14 01:58:23",
+    "reported_datetime": "2025-09-14 02:28:23",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 11.26,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "L",
+      "notes": "Low"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 4.75,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 234.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 6.73,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

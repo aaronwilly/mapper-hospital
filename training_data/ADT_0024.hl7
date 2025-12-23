@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301102400||ADT^A03|MSG000024|P|2.3
+EVN|A03|20250301102400
+PID|1||PAT000024||Last24^First24||19700101|M|||24 Main St^^City24^ST^80000||5550024
+PV1|1|I|WARD4^24^4|ICU||||1234^Physician24^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for COPD. Treatment provided: Rest. Condition improved and the patient was discharged.
+IN1|1|PPO|PLN00024|Aetna|100 Health Ln^^Denver^CO^80202|3035550024|Aetna Support|Aetna Group|20250301102400|20250301102400|PAT000024|Self|20250301102400|Active
+IN2|24|SUB000024|SubscriberLast24^SubscriberFirst24|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00024|EmployerName24
+IN3|24|CERT00024|20250301102400|20250301102400|Aetna Certification|Eligible|Full Coverage|PPO

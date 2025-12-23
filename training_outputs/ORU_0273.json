@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4012820",
+    "dob": "1952-05-15",
+    "gender": "M",
+    "address": "7089 2Nd St, Georgetown, Tn 34044",
+    "phone": "(915)782-2565",
+    "name": "Richard Davis"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-18 21:09:20",
+    "encounter_number": "41417"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "41417",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-09-03 20:18:55",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-03 20:33:55",
+    "reported_datetime": "2025-09-03 21:03:55",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 3.52,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

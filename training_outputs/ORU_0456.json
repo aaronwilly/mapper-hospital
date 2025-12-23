@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "1579384",
+    "dob": "1950-01-17",
+    "gender": "F",
+    "address": "4645 Elm St, Arlington, Wi 84518",
+    "phone": "(240)723-1915",
+    "name": "Dorothy Clark"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-18 17:56:39",
+    "encounter_number": "75100"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "75100",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-09-27 03:42:42",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-27 03:57:42",
+    "reported_datetime": "2025-09-27 04:27:42",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 81.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 102.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 136.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 4.37,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

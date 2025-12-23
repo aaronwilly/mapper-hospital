@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054842||ORU^R01|MSG69464991|P|2.5.1
+PID|1||MR336763^^^HospitalMRN||Garcia^Alex||20251118|F||||||PH7975418122
+PV1|1|O
+ORC|RE|ORD77230991
+OBR|1|ORD32741591|ACC07591609|US^Spine|||20251118054842|||||||||Radiologist^Reporting||||||||||20251118054842
+OBX|1|TX|RADREPORT||Normal study for age and technique.||||||F
+OBX|2|TX|IMPRESSION||Impression: Normal study for age and technique.||||||F

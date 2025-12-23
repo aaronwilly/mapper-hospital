@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301110000||ADT^A03|MSG000060|P|2.3
+EVN|A03|20250301110000
+PID|1||PAT000060||Last60^First60||19700101|M|||60 Main St^^City60^ST^80000||5550060
+PV1|1|I|WARD0^0^0|ICU||||1234^Physician60^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Pneumonia. Treatment provided: Pain Management. Condition improved and the patient was discharged.
+IN1|1|PPO|PLN00060|Blue Cross|100 Health Ln^^Denver^CO^80202|3035550060|Blue Cross Support|Blue Cross Group|20250301110000|20250301110000|PAT000060|Self|20250301110000|Active
+IN2|60|SUB000060|SubscriberLast60^SubscriberFirst60|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00060|EmployerName60
+IN3|60|CERT00060|20250301110000|20250301110000|Blue Cross Certification|Eligible|Full Coverage|PPO

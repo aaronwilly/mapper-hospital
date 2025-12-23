@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "8070308",
+    "dob": "2000-09-22",
+    "gender": "M",
+    "address": "6049 2Nd St, Milton, Fl 68547",
+    "phone": "(840)591-3571",
+    "name": "John Lee"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-26 11:18:35",
+    "encounter_number": "24122"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "24122",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-07-12 00:39:43",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-12 00:54:43",
+    "reported_datetime": "2025-07-12 01:24:43",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 80.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 97.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 134.02,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "L",
+      "notes": "Low"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 4.83,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054913||ORU^R01|MSG593034122|P|2.5.1
+PID|1||MR367571^^^HospitalMRN||Lopez^Mary||20251118|F||||||PH2149592723
+PV1|1|O
+ORC|RE|ORD262034122
+OBR|1|ORD890840122|ACC17652679|NM^Neck|||20251118054913|||||||||Radiologist^Reporting||||||||||20251118054913
+OBX|1|TX|RADREPORT||Normal study for age and technique.||||||F
+OBX|2|TX|IMPRESSION||Impression: Normal study for age and technique.||||||C

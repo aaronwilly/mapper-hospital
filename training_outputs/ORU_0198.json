@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4700592",
+    "dob": "2002-02-16",
+    "gender": "F",
+    "address": "3330 Park Ave, Madison, Wa 98918",
+    "phone": "(611)532-2979",
+    "name": "Dorothy Sanchez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-22 02:52:13",
+    "encounter_number": "28000"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "28000",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-09-18 10:31:48",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-18 10:46:48",
+    "reported_datetime": "2025-09-18 11:16:48",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 2.1,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

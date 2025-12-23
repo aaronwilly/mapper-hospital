@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "2309997",
+    "dob": "1946-06-02",
+    "gender": "M",
+    "address": "8844 Hillcrest Rd, Arlington, Ma 90352",
+    "phone": "(254)551-9765",
+    "name": "Michael Taylor"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-25 06:12:52",
+    "encounter_number": "77195"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "77195",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-08-26 12:01:07",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-26 12:16:07",
+    "reported_datetime": "2025-08-26 12:46:07",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.96,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

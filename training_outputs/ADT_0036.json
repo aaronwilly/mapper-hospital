@@ -1,0 +1,66 @@
+{
+  "patient": {
+    "patient_id": "PAT000036",
+    "name": "First36 Last36",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "36 Main St, City36, ST 80000",
+    "phone": "5550036"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD6",
+    "referring_provider": "Dr. PHYSICIAN36 (ID: 1234)",
+    "admission_datetime": "2025-03-01 10:36:00"
+  },
+  "order": {
+    "special_note": "Patient treated for Pneumonia. Treatment provided: Pain Management. Condition improved and the patient was discharged.",
+    "order_control": "ADT Event (Discharge)",
+    "collection_datetime": "2025-03-01 10:36:00",
+    "observation_identifier": {
+      "code": "DSUM",
+      "description": "DischargeSummary"
+    }
+  },
+  "insurance_results": [
+    {
+      "plan_type": "HMO",
+      "plan_id": "PLN00036",
+      "insurance_company": "Humana",
+      "insurance_address": "100 Health Ln, Denver, CO 80202",
+      "policy_effective_date": "2025-03-01 10:36:00",
+      "segment_type": "IN1"
+    },
+    {
+      "subscriber_id": "SUB000036",
+      "subscriber_name": "Subscriberfirst36 Subscriberlast36",
+      "subscriber_dob": "1970-01-01",
+      "subscriber_gender": "M",
+      "subscriber_address": "123 Employer Rd, Denver, CO 80203",
+      "employer_id": "EMP00036",
+      "employer_name": "EmployerName36",
+      "segment_type": "IN2"
+    },
+    {
+      "certification_number": "CERT00036",
+      "certification_begin_date": "2025-03-01 10:36:00",
+      "certification_end_date": "2025-03-01 10:36:00",
+      "certification_agency": "Humana Certification",
+      "certification_status": "Eligible",
+      "coverage_type": "Full Coverage",
+      "plan_type": "HMO",
+      "segment_type": "IN3"
+    }
+  ],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-03-01 10:36:00",
+    "message_type": "ADT^A03",
+    "message_control_id": "MSG000036",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

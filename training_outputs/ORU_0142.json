@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "2821504",
+    "dob": "2006-04-21",
+    "gender": "F",
+    "address": "3325 3Rd St, Clayton, Nm 99701",
+    "phone": "(629)353-2577",
+    "name": "Maria Jones"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-25 00:21:47",
+    "encounter_number": "88618"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "88618",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-09-29 05:11:15",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-29 05:26:15",
+    "reported_datetime": "2025-09-29 05:56:15",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 16.26,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.04,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 172.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 7.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

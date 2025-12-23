@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "5638893",
+    "dob": "1942-10-13",
+    "gender": "M",
+    "address": "9669 Hillcrest Rd, Centerville, Pa 47093",
+    "phone": "(302)398-5853",
+    "name": "Matthew Taylor"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-29 16:12:44",
+    "encounter_number": "49618"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "49618",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-10-05 20:45:37",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-10-05 21:00:37",
+    "reported_datetime": "2025-10-05 21:30:37",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 192.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

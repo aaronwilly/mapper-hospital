@@ -1,0 +1,29 @@
+{
+  "patient": {
+    "patient_id": "MR921224",
+    "name": "James Davis",
+    "dob": "2025-11-18",
+    "gender": "M"
+  },
+  "visit": {
+    "visit_type": "Outpatient"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "ORD780968135",
+    "lab_test_ordered": "Neck (PET)",
+    "collection_datetime": "2025-11-18 05:49:26",
+    "ordering_provider": "Dr. Reporting (ID: Radiologist)",
+    "cpt_loinc_code": "PET"
+  },
+  "lab_results": [
+    {
+      "test_name": "Radiology Report",
+      "notes": "No acute fracture identified."
+    },
+    {
+      "test_name": "Impression",
+      "notes": "Impression: No acute fracture identified."
+    }
+  ]
+}

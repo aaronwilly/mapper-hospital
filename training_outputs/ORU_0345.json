@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "8175098",
+    "dob": "1965-12-07",
+    "gender": "F",
+    "address": "6899 Park Ave, Clinton, Ak 83257",
+    "phone": "(227)985-7896",
+    "name": "Susan Lopez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-16 17:37:37",
+    "encounter_number": "90636"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "90636",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-08-24 18:06:41",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-24 18:21:41",
+    "reported_datetime": "2025-08-24 18:51:41",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 4.76,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "H",
+      "notes": "High"
+    }
+  ]
+}

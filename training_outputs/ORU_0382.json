@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "6293899",
+    "dob": "1970-08-25",
+    "gender": "F",
+    "address": "3712 Riverview Dr, Franklin, Ky 36112",
+    "phone": "(381)502-5249",
+    "name": "Linda Jackson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-26 13:06:49",
+    "encounter_number": "22112"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "22112",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-08-26 23:22:38",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-26 23:37:38",
+    "reported_datetime": "2025-08-27 00:07:38",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 217.71,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "H",
+      "notes": "High"
+    }
+  ]
+}

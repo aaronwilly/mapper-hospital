@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "4962012",
+    "dob": "1992-04-05",
+    "gender": "F",
+    "address": "1286 Sunset Blvd, Dayton, Va 85260",
+    "phone": "(698)317-8584",
+    "name": "Margaret Thompson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-23 19:11:24",
+    "encounter_number": "68355"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "68355",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-07-26 18:47:10",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-26 19:02:10",
+    "reported_datetime": "2025-07-26 19:32:10",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 15.55,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 3.87,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "L",
+      "notes": "Low"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 150.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 8.63,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

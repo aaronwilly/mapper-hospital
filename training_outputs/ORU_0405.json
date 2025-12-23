@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "3636248",
+    "dob": "1978-07-28",
+    "gender": "M",
+    "address": "8471 2Nd St, Ashland, Pa 64645",
+    "phone": "(943)475-4747",
+    "name": "Charles Perez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-25 11:41:28",
+    "encounter_number": "58600"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "58600",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-06-26 11:15:50",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-26 11:30:50",
+    "reported_datetime": "2025-06-26 12:00:50",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 195.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

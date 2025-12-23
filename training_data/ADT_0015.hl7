@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301101500||ADT^A03|MSG000015|P|2.3
+EVN|A03|20250301101500
+PID|1||PAT000015||Last15^First15||19700101|M|||15 Main St^^City15^ST^80000||5550015
+PV1|1|I|WARD5^15^0|ICU||||1234^Physician15^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Diabetes. Treatment provided: Antibiotics. Condition improved and the patient was discharged.
+IN1|1|PPO|PLN00015|Kaiser|100 Health Ln^^Denver^CO^80202|3035550015|Kaiser Support|Kaiser Group|20250301101500|20250301101500|PAT000015|Self|20250301101500|Active
+IN2|15|SUB000015|SubscriberLast15^SubscriberFirst15|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00015|EmployerName15
+IN3|15|CERT00015|20250301101500|20250301101500|Kaiser Certification|Eligible|Full Coverage|PPO

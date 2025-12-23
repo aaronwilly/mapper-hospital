@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "9829103",
+    "dob": "1971-08-28",
+    "gender": "F",
+    "address": "9647 3Rd St, Centerville, Wv 61744",
+    "phone": "(470)798-9172",
+    "name": "Patricia Lopez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-27 06:43:21",
+    "encounter_number": "74165"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "74165",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-08-07 18:07:01",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-07 18:22:01",
+    "reported_datetime": "2025-08-07 18:52:01",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 86.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 97.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 142.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 4.69,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054714||ORU^R01|MSG3959803|P|2.5.1
+PID|1||MR773210^^^HospitalMRN||Moore^Pat||20251118|F||||||PH9751685131
+PV1|1|O
+ORC|RE|ORD9995413
+OBR|1|ORD5169153|ACC82250789|XR^Neck|||20251118054714|||||||||Radiologist^Reporting||||||||||20251118054714
+OBX|1|TX|RADREPORT||Moderate cardiomegaly; recommend clinical correlation.||||||F
+OBX|2|TX|IMPRESSION||Impression: Moderate cardiomegaly; recommend clinical correlation.||||||C

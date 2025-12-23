@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "2270273",
+    "dob": "1950-06-25",
+    "gender": "F",
+    "address": "7439 Highland Ave, Greenville, Wv 65965",
+    "phone": "(908)883-6298",
+    "name": "Lisa Robinson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-10-05 20:03:05",
+    "encounter_number": "46344"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "46344",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-10-03 13:20:36",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-10-03 13:35:36",
+    "reported_datetime": "2025-10-03 14:05:36",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 214.01,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "H",
+      "notes": "High"
+    }
+  ]
+}

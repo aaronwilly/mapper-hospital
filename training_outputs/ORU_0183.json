@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "8813071",
+    "dob": "1956-11-06",
+    "gender": "M",
+    "address": "2169 Oak Ave, Clayton, Ut 71377",
+    "phone": "(299)666-6085",
+    "name": "Paul Harris"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-20 05:48:03",
+    "encounter_number": "71675"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "71675",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-09-07 09:30:45",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-07 09:45:45",
+    "reported_datetime": "2025-09-07 10:15:45",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 4.02,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

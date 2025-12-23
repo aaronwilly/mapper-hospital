@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301100900||ADT^A03|MSG000009|P|2.3
+EVN|A03|20250301100900
+PID|1||PAT000009||Last9^First9||19700101|M|||9 Main St^^City9^ST^80000||5550009
+PV1|1|I|WARD9^9^4|ICU||||1234^Physician9^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Pneumonia. Treatment provided: Physical Therapy. Condition improved and the patient was discharged.
+IN1|1|EPO|PLN00009|Cigna|100 Health Ln^^Denver^CO^80202|3035550009|Cigna Support|Cigna Group|20250301100900|20250301100900|PAT000009|Self|20250301100900|Active
+IN2|9|SUB000009|SubscriberLast9^SubscriberFirst9|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00009|EmployerName9
+IN3|9|CERT00009|20250301100900|20250301100900|Cigna Certification|Eligible|Full Coverage|EPO

@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "6066483",
+    "dob": "1969-11-18",
+    "gender": "M",
+    "address": "6575 Main St, Fairview, Wa 43666",
+    "phone": "(938)868-2298",
+    "name": "David Robinson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-10 18:30:23",
+    "encounter_number": "35119"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "35119",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-08-06 03:06:55",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-06 03:21:55",
+    "reported_datetime": "2025-08-06 03:51:55",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 1.28,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

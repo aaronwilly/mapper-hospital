@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "1217520",
+    "dob": "1941-01-26",
+    "gender": "F",
+    "address": "4127 Maple Dr, Arlington, Wv 68073",
+    "phone": "(430)848-7025",
+    "name": "Margaret Johnson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-23 00:46:36",
+    "encounter_number": "35751"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "35751",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-09-18 20:02:03",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-18 20:17:03",
+    "reported_datetime": "2025-09-18 20:47:03",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.69,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

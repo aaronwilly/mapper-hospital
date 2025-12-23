@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118055015||ORU^R01|MSG921669184|P|2.5.1
+PID|1||MR982182^^^HospitalMRN||Williams^Robert||20251118|M||||||PH6037220689
+PV1|1|O
+ORC|RE|ORD576926184
+OBR|1|ORD741444184|ACC24326834|NM^Spine|||20251118055015|||||||||Radiologist^Reporting||||||||||20251118055015
+OBX|1|TX|RADREPORT||Normal study for age and technique.||||||F
+OBX|2|TX|IMPRESSION||Impression: Normal study for age and technique.||||||F

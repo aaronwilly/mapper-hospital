@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "2761653",
+    "dob": "1937-07-26",
+    "gender": "F",
+    "address": "2033 Pine Rd, Centerville, Vt 50180",
+    "phone": "(802)701-2565",
+    "name": "Barbara Gonzalez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-29 01:54:50",
+    "encounter_number": "46961"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "46961",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-06-18 20:59:57",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-18 21:14:57",
+    "reported_datetime": "2025-06-18 21:44:57",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 16.43,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.58,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 356.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 4.89,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

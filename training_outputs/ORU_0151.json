@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "6033738",
+    "dob": "1985-04-10",
+    "gender": "F",
+    "address": "9220 Riverview Dr, Arlington, Ar 62219",
+    "phone": "(301)907-3676",
+    "name": "Karen Taylor"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-10-04 13:29:13",
+    "encounter_number": "72460"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "72460",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-09-07 09:36:11",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-07 09:51:11",
+    "reported_datetime": "2025-09-07 10:21:11",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 105.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

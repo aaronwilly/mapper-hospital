@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301101000||ADT^A03|MSG000010|P|2.3
+EVN|A03|20250301101000
+PID|1||PAT000010||Last10^First10||19700101|M|||10 Main St^^City10^ST^80000||5550010
+PV1|1|I|WARD0^10^0|ICU||||1234^Physician10^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for COVID-19. Treatment provided: Bronchodilators. Condition improved and the patient was discharged.
+IN1|1|HMO|PLN00010|United Health|100 Health Ln^^Denver^CO^80202|3035550010|United Health Support|United Health Group|20250301101000|20250301101000|PAT000010|Self|20250301101000|Active
+IN2|10|SUB000010|SubscriberLast10^SubscriberFirst10|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00010|EmployerName10
+IN3|10|CERT00010|20250301101000|20250301101000|United Health Certification|Eligible|Full Coverage|HMO

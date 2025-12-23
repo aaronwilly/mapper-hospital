@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "7555022",
+    "dob": "2006-10-14",
+    "gender": "M",
+    "address": "6102 Main St, Centerville, Wy 11594",
+    "phone": "(315)737-5356",
+    "name": "William Jones"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-24 22:25:23",
+    "encounter_number": "49759"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "49759",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-06-30 14:58:12",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-30 15:13:12",
+    "reported_datetime": "2025-06-30 15:43:12",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.34,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

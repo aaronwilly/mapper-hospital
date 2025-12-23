@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "8106422",
+    "dob": "1982-12-19",
+    "gender": "M",
+    "address": "732 Main St, Madison, Wv 27146",
+    "phone": "(852)468-3647",
+    "name": "James Lee"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-26 02:39:34",
+    "encounter_number": "66057"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "66057",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-06-12 17:19:07",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-06-12 17:34:07",
+    "reported_datetime": "2025-06-12 18:04:07",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 12.81,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 4.62,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 170.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 5.47,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

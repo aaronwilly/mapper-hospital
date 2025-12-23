@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "5014016",
+    "dob": "1943-04-26",
+    "gender": "F",
+    "address": "7900 Park Ave, Georgetown, Dc 94451",
+    "phone": "(884)887-5956",
+    "name": "Nancy Hernandez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-10-04 05:30:57",
+    "encounter_number": "96007"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "96007",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-09-16 10:10:52",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-16 10:25:52",
+    "reported_datetime": "2025-09-16 10:55:52",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.29,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

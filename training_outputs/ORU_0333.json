@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "3051914",
+    "dob": "2006-12-04",
+    "gender": "M",
+    "address": "5229 Sunset Blvd, Springfield, Va 53105",
+    "phone": "(418)676-6268",
+    "name": "Anthony Hernandez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-23 20:20:02",
+    "encounter_number": "60540"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "60540",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-09-13 18:59:54",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-13 19:14:54",
+    "reported_datetime": "2025-09-13 19:44:54",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 3.05,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

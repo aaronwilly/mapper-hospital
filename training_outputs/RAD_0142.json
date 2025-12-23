@@ -1,0 +1,29 @@
+{
+  "patient": {
+    "patient_id": "MR161130",
+    "name": "Daniel Smith",
+    "dob": "2025-11-18",
+    "gender": "F"
+  },
+  "visit": {
+    "visit_type": "Outpatient"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "ORD926403142",
+    "lab_test_ordered": "Chest (CT)",
+    "collection_datetime": "2025-11-18 05:49:33",
+    "ordering_provider": "Dr. Reporting (ID: Radiologist)",
+    "cpt_loinc_code": "CT"
+  },
+  "lab_results": [
+    {
+      "test_name": "Radiology Report",
+      "notes": "Normal study for age and technique."
+    },
+    {
+      "test_name": "Impression",
+      "notes": "Impression: Normal study for age and technique."
+    }
+  ]
+}

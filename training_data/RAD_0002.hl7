@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054713||ORU^R01|MSG6332292|P|2.5.1
+PID|1||MR652429^^^HospitalMRN||Lee^Alex||20251118|M||||||PH6872032298
+PV1|1|O
+ORC|RE|ORD3639422
+OBR|1|ORD0016742|ACC52583295|MR^Extremity|||20251118054713|||||||||Radiologist^Reporting||||||||||20251118054713
+OBX|1|TX|RADREPORT||No acute cardiopulmonary disease identified.||||||F
+OBX|2|TX|IMPRESSION||Impression: No acute cardiopulmonary disease identified.||||||C

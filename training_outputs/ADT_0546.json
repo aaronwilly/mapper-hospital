@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000446",
+    "name": "First446 Last446",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "446 Main St, City446, ST 80000",
+    "phone": "5550446"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD6",
+    "referring_provider": "Dr. PHYSICIAN446 (ID: 1234)",
+    "admission_datetime": "2025-01-01 15:26:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Transfer)",
+    "collection_datetime": "2025-01-01 15:26:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 15:26:00",
+    "message_type": "ADT^A02",
+    "message_control_id": "MSG000446",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

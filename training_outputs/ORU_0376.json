@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "3557213",
+    "dob": "1998-07-20",
+    "gender": "M",
+    "address": "3556 Cedar Ln, Fairview, Ks 83880",
+    "phone": "(304)329-9557",
+    "name": "James Jackson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-20 08:48:10",
+    "encounter_number": "53274"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "53274",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-06-29 00:19:18",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-06-29 00:34:18",
+    "reported_datetime": "2025-06-29 01:04:18",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 200.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

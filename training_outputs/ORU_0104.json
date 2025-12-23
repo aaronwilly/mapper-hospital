@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "3914404",
+    "dob": "1991-12-28",
+    "gender": "F",
+    "address": "3885 4Th St, Madison, Wa 57026",
+    "phone": "(805)228-6761",
+    "name": "Jennifer Robinson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-22 17:34:18",
+    "encounter_number": "83807"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "83807",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-09-18 04:53:21",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-18 05:08:21",
+    "reported_datetime": "2025-09-18 05:38:21",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 56.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

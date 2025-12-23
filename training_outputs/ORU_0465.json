@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "7590085",
+    "dob": "1988-02-19",
+    "gender": "F",
+    "address": "9463 Elm St, Oakland, Mt 23949",
+    "phone": "(431)855-8432",
+    "name": "Margaret Perez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-14 15:53:19",
+    "encounter_number": "10078"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "10078",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-06-15 20:06:59",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-06-15 20:21:59",
+    "reported_datetime": "2025-06-15 20:51:59",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 79.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 104.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 138.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 3.4,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "L",
+      "notes": "Low"
+    }
+  ]
+}

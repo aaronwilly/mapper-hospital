@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301103600||ADT^A03|MSG000036|P|2.3
+EVN|A03|20250301103600
+PID|1||PAT000036||Last36^First36||19700101|M|||36 Main St^^City36^ST^80000||5550036
+PV1|1|I|WARD6^6^1|ICU||||1234^Physician36^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Pneumonia. Treatment provided: Pain Management. Condition improved and the patient was discharged.
+IN1|1|HMO|PLN00036|Humana|100 Health Ln^^Denver^CO^80202|3035550036|Humana Support|Humana Group|20250301103600|20250301103600|PAT000036|Self|20250301103600|Active
+IN2|36|SUB000036|SubscriberLast36^SubscriberFirst36|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00036|EmployerName36
+IN3|36|CERT00036|20250301103600|20250301103600|Humana Certification|Eligible|Full Coverage|HMO

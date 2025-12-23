@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "3202464",
+    "dob": "1960-07-13",
+    "gender": "F",
+    "address": "2805 Main St, Springfield, Tn 56771",
+    "phone": "(533)687-8654",
+    "name": "Lisa Jones"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-11 12:49:38",
+    "encounter_number": "81898"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "81898",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-07-27 00:59:17",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-27 01:14:17",
+    "reported_datetime": "2025-07-27 01:44:17",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 90.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 101.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 138.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 4.21,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

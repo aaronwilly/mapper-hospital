@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "6311628",
+    "dob": "1980-11-24",
+    "gender": "M",
+    "address": "9353 Hillcrest Rd, Dayton, Tx 49917",
+    "phone": "(645)935-6640",
+    "name": "Michael Perez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-22 22:26:59",
+    "encounter_number": "90149"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "90149",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-10-03 09:18:09",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-10-03 09:33:09",
+    "reported_datetime": "2025-10-03 10:03:09",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 91.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

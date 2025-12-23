@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "5374737",
+    "dob": "1987-05-22",
+    "gender": "F",
+    "address": "3930 Main St, Ashland, Tx 83096",
+    "phone": "(224)253-4694",
+    "name": "Linda Brown"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-10-09 21:12:35",
+    "encounter_number": "38704"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "38704",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-08-31 10:59:14",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-08-31 11:14:14",
+    "reported_datetime": "2025-08-31 11:44:14",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 4.91,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "H",
+      "notes": "High"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "8221021",
+    "dob": "1997-02-06",
+    "gender": "M",
+    "address": "6295 2Nd St, Madison, Mo 68006",
+    "phone": "(670)236-1538",
+    "name": "Anthony Johnson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-23 11:42:43",
+    "encounter_number": "31514"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "31514",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-07-11 08:34:46",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-11 08:49:46",
+    "reported_datetime": "2025-07-11 09:19:46",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 175.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

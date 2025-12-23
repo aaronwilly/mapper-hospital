@@ -1,0 +1,29 @@
+{
+  "patient": {
+    "patient_id": "MR767650",
+    "name": "Sara Williams",
+    "dob": "2025-11-18",
+    "gender": "M"
+  },
+  "visit": {
+    "visit_type": "Outpatient"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "ORD100846155",
+    "lab_test_ordered": "Chest (US)",
+    "collection_datetime": "2025-11-18 05:49:46",
+    "ordering_provider": "Dr. Reporting (ID: Radiologist)",
+    "cpt_loinc_code": "US"
+  },
+  "lab_results": [
+    {
+      "test_name": "Radiology Report",
+      "notes": "No acute intracranial hemorrhage or mass effect identified."
+    },
+    {
+      "test_name": "Impression",
+      "notes": "Impression: No acute intracranial hemorrhage or mass effect identified."
+    }
+  ]
+}

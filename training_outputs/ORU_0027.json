@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "5521644",
+    "dob": "1956-02-03",
+    "gender": "M",
+    "address": "669 Hillcrest Rd, Milton, Hi 71669",
+    "phone": "(731)867-8245",
+    "name": "Anthony Perez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-10-05 01:26:03",
+    "encounter_number": "67132"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "67132",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-08-27 07:52:40",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-27 08:07:40",
+    "reported_datetime": "2025-08-27 08:37:40",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 4.53,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

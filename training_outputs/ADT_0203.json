@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000103",
+    "name": "First103 Last103",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "103 Main St, City103, ST 80000",
+    "phone": "5550103"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD3",
+    "referring_provider": "Dr. PHYSICIAN103 (ID: 1234)",
+    "admission_datetime": "2025-01-01 09:43:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Admit)",
+    "collection_datetime": "2025-01-01 09:43:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 09:43:00",
+    "message_type": "ADT^A01",
+    "message_control_id": "MSG000103",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

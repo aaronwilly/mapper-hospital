@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "1360516",
+    "dob": "2004-03-22",
+    "gender": "F",
+    "address": "4063 Highland Ave, Centerville, Ma 53721",
+    "phone": "(701)602-3572",
+    "name": "Margaret Robinson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-29 09:55:58",
+    "encounter_number": "56580"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "56580",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-09-05 20:29:16",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-05 20:44:16",
+    "reported_datetime": "2025-09-05 21:14:16",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 3.74,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

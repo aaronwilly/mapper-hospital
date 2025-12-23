@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4910362",
+    "dob": "1988-12-05",
+    "gender": "F",
+    "address": "829 Sunset Blvd, Riverton, Mo 51996",
+    "phone": "(840)742-4156",
+    "name": "Karen Perez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-09-14 15:33:43",
+    "encounter_number": "74920"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "74920",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-07-09 01:11:54",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-09 01:26:54",
+    "reported_datetime": "2025-07-09 01:56:54",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 20.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

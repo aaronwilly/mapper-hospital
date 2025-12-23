@@ -1,0 +1,66 @@
+{
+  "patient": {
+    "patient_id": "PAT000096",
+    "name": "First96 Last96",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "96 Main St, City96, ST 80000",
+    "phone": "5550096"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD6",
+    "referring_provider": "Dr. PHYSICIAN96 (ID: 1234)",
+    "admission_datetime": "2025-03-01 11:36:00"
+  },
+  "order": {
+    "special_note": "Patient treated for Hypertension. Treatment provided: Antibiotics. Condition improved and the patient was discharged.",
+    "order_control": "ADT Event (Discharge)",
+    "collection_datetime": "2025-03-01 11:36:00",
+    "observation_identifier": {
+      "code": "DSUM",
+      "description": "DischargeSummary"
+    }
+  },
+  "insurance_results": [
+    {
+      "plan_type": "EPO",
+      "plan_id": "PLN00096",
+      "insurance_company": "Kaiser",
+      "insurance_address": "100 Health Ln, Denver, CO 80202",
+      "policy_effective_date": "2025-03-01 11:36:00",
+      "segment_type": "IN1"
+    },
+    {
+      "subscriber_id": "SUB000096",
+      "subscriber_name": "Subscriberfirst96 Subscriberlast96",
+      "subscriber_dob": "1970-01-01",
+      "subscriber_gender": "M",
+      "subscriber_address": "123 Employer Rd, Denver, CO 80203",
+      "employer_id": "EMP00096",
+      "employer_name": "EmployerName96",
+      "segment_type": "IN2"
+    },
+    {
+      "certification_number": "CERT00096",
+      "certification_begin_date": "2025-03-01 11:36:00",
+      "certification_end_date": "2025-03-01 11:36:00",
+      "certification_agency": "Kaiser Certification",
+      "certification_status": "Eligible",
+      "coverage_type": "Full Coverage",
+      "plan_type": "EPO",
+      "segment_type": "IN3"
+    }
+  ],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-03-01 11:36:00",
+    "message_type": "ADT^A03",
+    "message_control_id": "MSG000096",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

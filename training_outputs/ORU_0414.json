@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "1477784",
+    "dob": "1937-07-08",
+    "gender": "F",
+    "address": "433 Elm St, Springfield, Nh 14485",
+    "phone": "(952)347-7679",
+    "name": "Dorothy Hernandez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-09-23 09:01:05",
+    "encounter_number": "88447"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "88447",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-09-28 22:12:05",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-28 22:27:05",
+    "reported_datetime": "2025-09-28 22:57:05",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 72.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 103.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 141.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 4.36,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

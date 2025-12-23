@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "9277057",
+    "dob": "1987-04-08",
+    "gender": "M",
+    "address": "7295 Hillcrest Rd, Oakland, Dc 23308",
+    "phone": "(368)342-3162",
+    "name": "David Ramirez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-10 00:42:38",
+    "encounter_number": "83763"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "83763",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-07-01 07:05:26",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-01 07:20:26",
+    "reported_datetime": "2025-07-01 07:50:26",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 27.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

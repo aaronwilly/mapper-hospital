@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301100500||ADT^A03|MSG000005|P|2.3
+EVN|A03|20250301100500
+PID|1||PAT000005||Last5^First5||19700101|M|||5 Main St^^City5^ST^80000||5550005
+PV1|1|I|WARD5^5^0|ICU||||1234^Physician5^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for Diabetes. Treatment provided: Insulin. Condition improved and the patient was discharged.
+IN1|1|HMO|PLN00005|Blue Cross|100 Health Ln^^Denver^CO^80202|3035550005|Blue Cross Support|Blue Cross Group|20250301100500|20250301100500|PAT000005|Self|20250301100500|Active
+IN2|5|SUB000005|SubscriberLast5^SubscriberFirst5|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00005|EmployerName5
+IN3|5|CERT00005|20250301100500|20250301100500|Blue Cross Certification|Eligible|Full Coverage|HMO

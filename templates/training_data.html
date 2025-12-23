@@ -1,0 +1,226 @@
+{% extends "base.html" %}
+
+{% block title %}Training Data{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h2>Training Data</h2>
+    
+    {% if success %}
+    <div class="alert alert-success">{{ success }}</div>
+    {% endif %}
+    
+    {% if error %}
+    <div class="alert alert-error">{{ error }}</div>
+    {% endif %}
+    
+    <!-- File-based Training Data -->
+<div class="card">
+    <h3>Training Files ({{ total_files }} file pairs)</h3>
+    
+    {% if file_data or total_files > 0 %}
+    <div style="margin-bottom: 1rem; padding: 1rem; background: #e8f5e8; border-radius: 4px;">
+        <p><strong>✅ {{ total_files }} training files ready for training!</strong></p>
+        <p style="margin: 0; color: #666;">
+            <strong>Breakdown:</strong> {{ oru_count }} ORU (Lab) files, {{ rad_count }} RAD (Radiology) files, {{ adt_count }} ADT (Event) files
+        </p>
+        <p style="margin: 0.5rem 0 0 0; color: #666;">
+            Training data is loaded directly from files. No database loading required.
+            <a href="/training/train" style="margin-left: 1rem;">🤖 Go Train Model</a>
+        </p>
+    </div>
+    
+    <!-- Filter Buttons -->
+    <div style="margin-bottom: 1rem; display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap;">
+        <strong>Filter by Type:</strong>
+        <button class="btn" onclick="applyFilter('all')" style="{% if filter_type == 'all' %}background: #4CAF50; color: white;{% endif %}">
+            All ({{ total_files }})
+        </button>
+        <button class="btn" onclick="applyFilter('ORU')" style="{% if filter_type == 'ORU' %}background: #1976d2; color: white;{% endif %}">
+            ORU - Lab Reports ({{ oru_count }})
+        </button>
+        <button class="btn" onclick="applyFilter('RAD')" style="{% if filter_type == 'RAD' %}background: #9c27b0; color: white;{% endif %}">
+            RAD - Radiology ({{ rad_count }})
+        </button>
+        <button class="btn" onclick="applyFilter('ADT')" style="{% if filter_type == 'ADT' %}background: #f57c00; color: white;{% endif %}">
+            ADT - Events ({{ adt_count }})
+        </button>
+    </div>
+    
+    <!-- Display Info -->
+    <div style="margin-bottom: 1rem; padding: 0.5rem; background: #f5f5f5; border-radius: 4px; font-size: 0.9rem;">
+        Showing <strong>{{ showing_count }}</strong> random files of <strong>{{ total_filtered }}</strong> total 
+        {% if filter_type != 'all' %}(filtered: {{ filter_type }}){% endif %}
+        <span style="color: #666; margin-left: 1rem;">✨ Files are displayed randomly</span>
+    </div>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>File ID</th>
+                <th>Type</th>
+                <th>Input File</th>
+                <th>Output File</th>
+                <th>Input Size</th>
+                <th>Output Size</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for file in file_data %}
+            <tr>
+                <td>{{ file.id }}</td>
+                <td><span style="padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: bold; {% if file.type == 'ORU' %}background: #e3f2fd; color: #1976d2;{% elif file.type == 'RAD' %}background: #f3e5f5; color: #9c27b0;{% else %}background: #fff3e0; color: #f57c00;{% endif %}">{{ file.type }}</span></td>
+                <td>
+                    <code>{{ file.input_filename }}</code>
+                </td>
+                <td>
+                    <code>{{ file.output_filename }}</code>
+                </td>
+                <td>{{ "%.1f"|format(file.input_size / 1024) }} KB</td>
+                <td>{{ "%.1f"|format(file.output_size / 1024) }} KB</td>
+                <td>
+                    <button class="btn btn-small" onclick="previewFile('{{ file.input_path|replace('\\', '/') }}', '{{ file.output_path|replace('\\', '/') }}', '{{ file.id }}')">
+                        👁️ Preview
+                    </button>
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    
+    {% else %}
+    <p>No training files found in training_data/ and training_outputs/ folders.</p>
+    <p>Expected files: <code>ORU_0001.hl7</code>/<code>ORU_0001.json</code> pairs (Lab reports) or <code>ADT_0001.hl7</code>/<code>ADT_0001.json</code> pairs (ADT events).</p>
+    {% endif %}
+</div>
+
+<!-- File Preview Modal -->
+<div id="previewModal" class="modal" style="display: none;">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h3>File Preview - <span id="previewId"></span></h3>
+        <div style="display: flex; gap: 1rem;">
+            <div style="flex: 1;">
+                <h4>Input (HL7 Message)</h4>
+                <pre id="previewInput" style="background: #f5f5f5; padding: 1rem; border-radius: 4px; max-height: 300px; overflow-y: auto; font-size: 12px;"></pre>
+            </div>
+            <div style="flex: 1;">
+                <h4>Output (JSON Structure)</h4>
+                <pre id="previewOutput" style="background: #f5f5f5; padding: 1rem; border-radius: 4px; max-height: 300px; overflow-y: auto; font-size: 12px;"></pre>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+.modal {
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+    background-color: white;
+    margin: 5% auto;
+    padding: 2rem;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 1200px;
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover {
+    color: black;
+}
+
+.btn-small {
+    padding: 4px 8px;
+    font-size: 12px;
+}
+</style>
+
+<script>
+function applyFilter(filterType) {
+    const url = new URL(window.location.href);
+    url.searchParams.set('filter', filterType);
+    window.location.href = url.toString();
+}
+
+function previewFile(inputPath, outputPath, fileId) {
+    console.log('Previewing files:', inputPath, outputPath, fileId);
+    document.getElementById('previewId').textContent = fileId;
+    
+    // Show loading state
+    document.getElementById('previewInput').textContent = 'Loading...';
+    document.getElementById('previewOutput').textContent = 'Loading...';
+    
+    // Load input file
+    fetch('/training/preview-file?path=' + encodeURIComponent(inputPath))
+        .then(response => {
+            if (!response.ok) {
+                throw new Error(`HTTP error! status: ${response.status}`);
+            }
+            return response.text();
+        })
+        .then(data => {
+            document.getElementById('previewInput').textContent = data;
+        })
+        .catch(error => {
+            console.error('Error loading input file:', error);
+            document.getElementById('previewInput').textContent = 'Error loading file: ' + error.message;
+        });
+    
+    // Load output file
+    fetch('/training/preview-file?path=' + encodeURIComponent(outputPath))
+        .then(response => {
+            if (!response.ok) {
+                throw new Error(`HTTP error! status: ${response.status}`);
+            }
+            return response.text();
+        })
+        .then(data => {
+            // Try to format JSON if it's JSON
+            try {
+                const jsonData = JSON.parse(data);
+                document.getElementById('previewOutput').textContent = JSON.stringify(jsonData, null, 2);
+            } catch {
+                document.getElementById('previewOutput').textContent = data;
+            }
+        })
+        .catch(error => {
+            console.error('Error loading output file:', error);
+            document.getElementById('previewOutput').textContent = 'Error loading file: ' + error.message;
+        });
+    
+    document.getElementById('previewModal').style.display = 'block';
+}
+
+function closeModal() {
+    document.getElementById('previewModal').style.display = 'none';
+}
+
+// Close modal when clicking outside
+window.onclick = function(event) {
+    const modal = document.getElementById('previewModal');
+    if (event.target == modal) {
+        modal.style.display = 'none';
+    }
+}
+
+</script>
+
+{% endblock %}

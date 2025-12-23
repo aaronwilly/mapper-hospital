@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000403",
+    "name": "First403 Last403",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "403 Main St, City403, ST 80000",
+    "phone": "5550403"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD3",
+    "referring_provider": "Dr. PHYSICIAN403 (ID: 1234)",
+    "admission_datetime": "2025-01-01 14:43:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Admit)",
+    "collection_datetime": "2025-01-01 14:43:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 14:43:00",
+    "message_type": "ADT^A01",
+    "message_control_id": "MSG000403",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

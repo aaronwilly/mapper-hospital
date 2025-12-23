@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000214",
+    "name": "First214 Last214",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "214 Main St, City214, ST 80000",
+    "phone": "5550214"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD4",
+    "referring_provider": "Dr. PHYSICIAN214 (ID: 1234)",
+    "admission_datetime": "2025-01-01 11:34:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Register)",
+    "collection_datetime": "2025-01-01 11:34:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 11:34:00",
+    "message_type": "ADT^A04",
+    "message_control_id": "MSG000214",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "6907545",
+    "dob": "1953-05-28",
+    "gender": "F",
+    "address": "8828 3Rd St, Franklin, Ut 22977",
+    "phone": "(878)245-4884",
+    "name": "Margaret Robinson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-10-04 17:35:15",
+    "encounter_number": "49283"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "49283",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-09-13 01:11:57",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-09-13 01:26:57",
+    "reported_datetime": "2025-09-13 01:56:57",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 2.13,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

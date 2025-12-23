@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "4860680",
+    "dob": "1973-04-13",
+    "gender": "F",
+    "address": "1379 4Th St, Oakland, Mt 79067",
+    "phone": "(791)910-4593",
+    "name": "Margaret Moore"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-10-08 14:10:56",
+    "encounter_number": "57409"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "57409",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-07-31 05:29:25",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-31 05:44:25",
+    "reported_datetime": "2025-07-31 06:14:25",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 92.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000064",
+    "name": "First64 Last64",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "64 Main St, City64, ST 80000",
+    "phone": "5550064"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD4",
+    "referring_provider": "Dr. PHYSICIAN64 (ID: 1234)",
+    "admission_datetime": "2025-01-01 09:04:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Register)",
+    "collection_datetime": "2025-01-01 09:04:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 09:04:00",
+    "message_type": "ADT^A04",
+    "message_control_id": "MSG000064",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

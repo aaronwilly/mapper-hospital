@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "2368490",
+    "dob": "1977-04-24",
+    "gender": "M",
+    "address": "7411 Hillcrest Rd, Riverton, Nv 43786",
+    "phone": "(220)820-1997",
+    "name": "David Lee"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-10-09 09:09:34",
+    "encounter_number": "22516"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "22516",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-10-10 10:50:41",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-10-10 11:05:41",
+    "reported_datetime": "2025-10-10 11:35:41",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 15.12,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 4.14,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 405.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 5.53,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

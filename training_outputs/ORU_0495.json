@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "9870703",
+    "dob": "1954-10-24",
+    "gender": "F",
+    "address": "3232 Park Ave, Milton, Vt 15167",
+    "phone": "(665)936-9964",
+    "name": "Margaret Gonzalez"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-23 06:07:37",
+    "encounter_number": "15834"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "15834",
+    "ordering_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "lab_test_ordered": "Hemoglobin A1c (A1C)",
+    "collection_datetime": "2025-07-26 23:54:56",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-27 00:09:56",
+    "reported_datetime": "2025-07-27 00:39:56",
+    "cpt_loinc_code": "4548-4"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN A1C",
+      "value": 5.46,
+      "units": "%",
+      "reference_range": "4.0-5.6",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

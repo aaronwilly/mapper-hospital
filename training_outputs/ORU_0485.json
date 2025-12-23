@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "7975966",
+    "dob": "2003-03-08",
+    "gender": "M",
+    "address": "4030 Pine Rd, Dayton, Sc 23275",
+    "phone": "(502)583-1870",
+    "name": "Joseph Jones"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-26 08:40:17",
+    "encounter_number": "95646"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "95646",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-08-26 04:05:01",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-26 04:20:01",
+    "reported_datetime": "2025-08-26 04:50:01",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 122.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

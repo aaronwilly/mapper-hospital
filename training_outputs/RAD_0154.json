@@ -1,0 +1,29 @@
+{
+  "patient": {
+    "patient_id": "MR668046",
+    "name": "John Moore",
+    "dob": "2025-11-18",
+    "gender": "M"
+  },
+  "visit": {
+    "visit_type": "Outpatient"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "ORD095333154",
+    "lab_test_ordered": "Neck (NM)",
+    "collection_datetime": "2025-11-18 05:49:45",
+    "ordering_provider": "Dr. Reporting (ID: Radiologist)",
+    "cpt_loinc_code": "NM"
+  },
+  "lab_results": [
+    {
+      "test_name": "Radiology Report",
+      "notes": "Findings suspicious for acute appendicitis."
+    },
+    {
+      "test_name": "Impression",
+      "notes": "Impression: Findings suspicious for acute appendicitis."
+    }
+  ]
+}

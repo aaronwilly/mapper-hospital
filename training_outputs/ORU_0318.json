@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "6277781",
+    "dob": "1999-06-05",
+    "gender": "F",
+    "address": "5066 Main St, Madison, Wi 47015",
+    "phone": "(607)712-4192",
+    "name": "Mary Johnson"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-16 08:31:21",
+    "encounter_number": "56640"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "56640",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-08-19 04:24:38",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-19 04:39:38",
+    "reported_datetime": "2025-08-19 05:09:38",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 219.54,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "H",
+      "notes": "High"
+    }
+  ]
+}

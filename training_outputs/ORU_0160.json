@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "1314067",
+    "dob": "1952-03-10",
+    "gender": "F",
+    "address": "5975 Hillcrest Rd, Arlington, In 52034",
+    "phone": "(938)264-9830",
+    "name": "Nancy Garcia"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DAISY DUCK (ID: 44)",
+    "admission_datetime": "2025-10-04 03:39:53",
+    "encounter_number": "99551"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "99551",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Thyroid Stimulating Hormone (TSH)",
+    "collection_datetime": "2025-09-04 11:00:00",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-04 11:15:00",
+    "reported_datetime": "2025-09-04 11:45:00",
+    "cpt_loinc_code": "3016-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "TSH",
+      "value": 2.55,
+      "units": "uIU/mL",
+      "reference_range": "0.4-4.5",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

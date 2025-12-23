@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "2373555",
+    "dob": "1960-08-23",
+    "gender": "M",
+    "address": "7329 3Rd St, Oakland, Mn 20237",
+    "phone": "(777)314-2011",
+    "name": "Daniel Harris"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "admission_datetime": "2025-09-12 04:20:28",
+    "encounter_number": "36497"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "36497",
+    "ordering_provider": "Dr. DOC MCSTUFFINS (ID: 55)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-08-30 03:48:01",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-08-30 04:03:01",
+    "reported_datetime": "2025-08-30 04:33:01",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 85.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 107.31,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "H",
+      "notes": "High"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 143.0,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 4.4,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

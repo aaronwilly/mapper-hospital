@@ -1,0 +1,32 @@
+{
+  "patient": {
+    "patient_id": "PAT000378",
+    "name": "First378 Last378",
+    "dob": "1970-01-01",
+    "gender": "M",
+    "address": "378 Main St, City378, ST 80000",
+    "phone": "5550378"
+  },
+  "visit": {
+    "visit_type": "Inpatient",
+    "encounter_number": "WARD8",
+    "referring_provider": "Dr. PHYSICIAN378 (ID: 1234)",
+    "admission_datetime": "2025-01-01 14:18:00"
+  },
+  "order": {
+    "order_control": "ADT Event (Update)",
+    "collection_datetime": "2025-01-01 14:18:00"
+  },
+  "insurance_results": [],
+  "message": {
+    "sending_application": "SENDAPP",
+    "sending_facility": "SENDFAC",
+    "receiving_application": "RECVAPP",
+    "receiving_facility": "RECVFAC",
+    "message_datetime": "2025-01-01 14:18:00",
+    "message_type": "ADT^A08",
+    "message_control_id": "MSG000378",
+    "processing_id": "P",
+    "version": "2.3"
+  }
+}

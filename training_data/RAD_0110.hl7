@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054901||ORU^R01|MSG754465110|P|2.5.1
+PID|1||MR026495^^^HospitalMRN||Gonzalez^Mia||20251118|F||||||PH5260954545
+PV1|1|O
+ORC|RE|ORD819018110
+OBR|1|ORD115351110|ACC46088960|US^Abdomen|||20251118054901|||||||||Radiologist^Reporting||||||||||20251118054901
+OBX|1|TX|RADREPORT||Findings suspicious for acute appendicitis.||||||F
+OBX|2|TX|IMPRESSION||Impression: Findings suspicious for acute appendicitis.||||||C

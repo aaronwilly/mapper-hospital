@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "3388393",
+    "dob": "1946-01-23",
+    "gender": "M",
+    "address": "3722 Cedar Ln, Fairview, Id 27067",
+    "phone": "(280)635-2830",
+    "name": "Michael Jones"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. DONALD DUCK (ID: 71)",
+    "admission_datetime": "2025-10-10 05:06:51",
+    "encounter_number": "66524"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "66524",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-07-01 04:03:01",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-07-01 04:18:01",
+    "reported_datetime": "2025-07-01 04:48:01",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 13.39,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 6.25,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "H",
+      "notes": "High"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 255.0,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 5.4,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

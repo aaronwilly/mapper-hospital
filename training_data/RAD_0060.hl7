@@ -1,0 +1,7 @@
+MSH|^~\&|RADISYS|RAD_DEPT|EHR|HOSPITAL|20251118054811||ORU^R01|MSG28179360|P|2.5.1
+PID|1||MR290447^^^HospitalMRN||Martinez^Mary||20251118|M||||||PH0171072146
+PV1|1|O
+ORC|RE|ORD90590960
+OBR|1|ORD58306160|ACC41983041|MR^Extremity|||20251118054811|||||||||Radiologist^Reporting||||||||||20251118054811
+OBX|1|TX|RADREPORT||Mild degenerative changes without acute osseous abnormality.||||||F
+OBX|2|TX|IMPRESSION||Impression: Mild degenerative changes without acute osseous abnormality.||||||F

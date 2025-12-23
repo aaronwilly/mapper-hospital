@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "3487325",
+    "dob": "2002-11-06",
+    "gender": "M",
+    "address": "5728 Main St, Fairview, Az 97424",
+    "phone": "(791)817-5889",
+    "name": "John Garcia"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. MICKEY MOUSE (ID: 31)",
+    "admission_datetime": "2025-09-11 19:33:08",
+    "encounter_number": "16426"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "16426",
+    "ordering_provider": "Dr. DONALD DUCK (ID: 71)",
+    "lab_test_ordered": "Comprehensive Metabolic Panel (CMP)",
+    "collection_datetime": "2025-07-16 12:23:29",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-07-16 12:38:29",
+    "reported_datetime": "2025-07-16 13:08:29",
+    "cpt_loinc_code": "2823-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "GLUCOSE",
+      "value": 93.0,
+      "units": "mg/dL",
+      "reference_range": "70-99",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "CHLORIDE",
+      "value": 96.0,
+      "units": "mmol/L",
+      "reference_range": "96-106",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "SODIUM",
+      "value": 134.13,
+      "units": "mmol/L",
+      "reference_range": "135-145",
+      "flag": "L",
+      "notes": "Low"
+    },
+    {
+      "test_name": "POTASSIUM",
+      "value": 3.61,
+      "units": "mmol/L",
+      "reference_range": "3.5-5.1",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

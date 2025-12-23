@@ -1,0 +1,8 @@
+MSH|^~\&|SENDAPP|SENDFAC|RECVAPP|RECVFAC|20250301103800||ADT^A03|MSG000038|P|2.3
+EVN|A03|20250301103800
+PID|1||PAT000038||Last38^First38||19700101|M|||38 Main St^^City38^ST^80000||5550038
+PV1|1|I|WARD8^8^3|ICU||||1234^Physician38^Test|||||||||||V
+OBX|1|TX|DSUM^DischargeSummary||Patient treated for COPD. Treatment provided: Rest. Condition improved and the patient was discharged.
+IN1|1|PPO|PLN00038|Humana|100 Health Ln^^Denver^CO^80202|3035550038|Humana Support|Humana Group|20250301103800|20250301103800|PAT000038|Self|20250301103800|Active
+IN2|38|SUB000038|SubscriberLast38^SubscriberFirst38|19700101|M|123 Employer Rd^^Denver^CO^80203|EMP00038|EmployerName38
+IN3|38|CERT00038|20250301103800|20250301103800|Humana Certification|Eligible|Full Coverage|PPO

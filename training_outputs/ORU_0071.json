@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "1058272",
+    "dob": "1939-12-13",
+    "gender": "M",
+    "address": "382 Cedar Ln, Clinton, Tx 81361",
+    "phone": "(634)744-7214",
+    "name": "Matthew Davis"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-10-03 05:58:28",
+    "encounter_number": "55371"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "55371",
+    "ordering_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-10-06 07:28:53",
+    "special_note": "Fasting: No",
+    "received_datetime": "2025-10-06 07:43:53",
+    "reported_datetime": "2025-10-06 08:13:53",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 12.55,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 6.24,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "H",
+      "notes": "High"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 477.07,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "H",
+      "notes": "High"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 5.52,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

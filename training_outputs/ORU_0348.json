@@ -1,0 +1,61 @@
+{
+  "patient": {
+    "patient_id": "5865999",
+    "dob": "1981-10-27",
+    "gender": "M",
+    "address": "1648 4Th St, Clinton, Mn 97516",
+    "phone": "(481)600-7321",
+    "name": "Joseph Taylor"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "admission_datetime": "2025-09-15 18:50:15",
+    "encounter_number": "70812"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "70812",
+    "ordering_provider": "Dr. DAISY DUCK (ID: 44)",
+    "lab_test_ordered": "Complete Blood Count (CBC)",
+    "collection_datetime": "2025-09-04 06:06:13",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-04 06:21:13",
+    "reported_datetime": "2025-09-04 06:51:13",
+    "cpt_loinc_code": "6690-2"
+  },
+  "lab_results": [
+    {
+      "test_name": "HEMOGLOBIN",
+      "value": 11.37,
+      "units": "g/dL",
+      "reference_range": "12.0-17.5",
+      "flag": "L",
+      "notes": "Low"
+    },
+    {
+      "test_name": "ERYTHROCYTES",
+      "value": 5.24,
+      "units": "['10', '6/uL']",
+      "reference_range": "4.0-6.0",
+      "flag": "N",
+      "notes": "Normal"
+    },
+    {
+      "test_name": "PLATELETS",
+      "value": 493.88,
+      "units": "['10', '3/uL']",
+      "reference_range": "150-450",
+      "flag": "H",
+      "notes": "High"
+    },
+    {
+      "test_name": "LEUKOCYTES",
+      "value": 9.06,
+      "units": "['10', '3/uL']",
+      "reference_range": "4.0-11.0",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "patient": {
+    "patient_id": "1938483",
+    "dob": "1987-03-29",
+    "gender": "F",
+    "address": "535 Hillcrest Rd, Madison, Ms 45093",
+    "phone": "(267)416-6155",
+    "name": "Betty Harris"
+  },
+  "visit": {
+    "visit_type": "Outpatient",
+    "referring_provider": "Dr. GOOFY GOOF (ID: 22)",
+    "admission_datetime": "2025-09-20 04:34:08",
+    "encounter_number": "61856"
+  },
+  "order": {
+    "order_control": "Result (RE)",
+    "order_number": "61856",
+    "ordering_provider": "Dr. GREGORY HOUSE (ID: 88)",
+    "lab_test_ordered": "Lipid Panel (LIPID)",
+    "collection_datetime": "2025-09-23 13:45:58",
+    "special_note": "Fasting: Yes",
+    "received_datetime": "2025-09-23 14:00:58",
+    "reported_datetime": "2025-09-23 14:30:58",
+    "cpt_loinc_code": "2093-3"
+  },
+  "lab_results": [
+    {
+      "test_name": "CHOLESTEROL",
+      "value": 109.0,
+      "units": "mg/dL",
+      "reference_range": "0-200",
+      "flag": "N",
+      "notes": "Normal"
+    }
+  ]
+}
